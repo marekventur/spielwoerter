@@ -84212,8 +84212,15 @@
 {"word":"gelauert","description":"Partizip II von lauern","base":"lauern","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gelaufen","description":"Partizip II von laufen","base":"laufen","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gelaufene","description":"Partizip II von laufen, dekliniert (feminin/plural)","base":"laufen","corpus_sources":["wiktionary","hunspell","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"gelaufne","description":"Partizip II von laufen, adjektivisch dekliniert (mit e-Tilgung)","base":"laufen","corpus_sources":["ne_contracted"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"gelaufenem","description":"Dekl. Part. II von laufen","base":"laufen","source":"community","verified_by":"moderator"}
+{"word":"gelaufenen","description":"Dekl. Part. II von laufen","base":"laufen","source":"community","verified_by":"moderator"}
+{"word":"gelaufener","description":"Dekl. Part. II von laufen","base":"laufen","source":"community","verified_by":"moderator"}
+{"word":"gelaufenes","description":"Dekl. Part. II von laufen","base":"laufen","source":"community","verified_by":"moderator"}
+{"word":"gelaufne","description":"Dekl. Part.II von laufen mit e-Tilgung","base":"laufen","corpus_sources":["ne_contracted"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gelaufnem","description":"Partizip II von laufen, adjektivisch dekliniert (Dativ Mask./Neut. Sg., mit e-Tilgung)","base":"laufen","corpus_sources":["ne_contracted"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"gelaufnen","description":"Dekl. Part.II von laufen mit e-Tilgung","base":"laufen","source":"community","verified_by":"moderator"}
+{"word":"gelaufner","description":"Dekl. Part.II von laufen mit e-Tilgung","base":"laufen","source":"community","verified_by":"moderator"}
+{"word":"gelaufnes","description":"Dekl. Part.II von laufen mit e-Tilgung","base":"laufen","source":"community","verified_by":"moderator"}
 {"word":"gelaugt","description":"Partizip II von laugen — mit Lauge behandeln, reinigen","base":"laugen","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gelaugte","description":"Partizip II von laugen, dekliniert","base":"laugen","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gelaugtem","description":"Partizip II von laugen, dekliniert (mask./neut. Dativ)","base":"laugen","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -84950,9 +84957,9 @@
 {"word":"gelärmter","description":"Deklinierte Form des Partizips II (gelärmt)","base":"lärmen","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gelärmtes","description":"Deklinierte Form des Partizips II (gelärmt)","base":"lärmen","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gelästert","description":"Partizip II von lästern","base":"lästern","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"geläuf","description":"Subst., n. — Boden einer Rennbahn; Jägerspr.: Fußspuren von Federwild","base":null,"source":"community","verified_by":"moderator"}
-{"word":"geläufe","description":"Pl. von Geläuf","base":"geläuf","source":"community","verified_by":"moderator"}
-{"word":"geläufen","description":"Partizip Perfekt von laufen (mit sein)","base":"laufen","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"geläuf","description":"Subst., n. — 1. Boden einer Rennbahn oder eines Spielfeldes 2. Fußspuren von Federwild","base":null,"source":"community","verified_by":"moderator"}
+{"word":"geläufe","description":"Nom. Pl. von Geläuf","base":"geläuf","source":"community","verified_by":"moderator"}
+{"word":"geläufen","description":"Dat. Pl. von Geläuf","base":"geläuf","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"geläufes","description":"Gen. Sg. von Geläuf","base":"geläuf","source":"community","verified_by":"moderator"}
 {"word":"geläufig","description":"Adj. — bekannt, vertraut, flüssig (z.B. geläufige Wendung)","base":null,"corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"geläufige","description":"Deklinierte Form von geläufig","base":"geläufig","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -128254,7 +128261,6 @@
 {"word":"laufteam","description":"Subst. — Mannschaft von Läufern","base":null,"corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"lauftempo","description":"Subst. — Geschwindigkeit beim Laufen","base":null,"corpus_sources":["wiktionary","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"lauftempos","description":"Genitiv Singular, Plural von Lauftempo","base":"lauftempo","source":"morphology","verified_by":"wiktionary-de"}
-{"word":"lauften","description":"Präteritum von laufen (1. Person Plural, 3. Person Plural)","base":"laufen","corpus_sources":["gutenberg"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"lauftext","description":"Subst. — fortlaufender, nicht gegliederter Text","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"lauftreff","description":"Subst. — regelmäßiges Treffen von Läufern","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"laufuhr","description":"Subst. — Stoppuhr für Läufer","base":null,"corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
@@ -131079,9 +131085,9 @@
 {"word":"lieferung","description":"Subst. (f.) — das Liefern; gelieferte Ware","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"lieferungen","description":"Plural von Lieferung","base":"lieferung","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"liefest","description":"Konjunktiv II (2. Person Singular) von laufen","base":"laufen","corpus_sources":["wiktionary","hunspell","gutenberg"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"liefet","description":"Konjunktiv II, 2. Person Plural von liefern","base":"liefern","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"liefet","description":"2. Pers. Pl. Konj. II von laufen","base":"laufen","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"liefre","description":null,"base":"geliefert","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"liefst","description":"Verb — 2. Person Singular Präteritum von lieben","base":"lieben","corpus_sources":["wiktionary","hunspell","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"liefst","description":"2. Pers. Sg. Prät. von laufen","base":"laufen","corpus_sources":["wiktionary","hunspell","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"lieft","description":"2. Pers. Pl. Prät. von laufen","base":"laufen","source":"community","verified_by":"moderator"}
 {"word":"lieg","description":null,"base":"gelagen","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"liege","description":"Subst. (f.) — niedriges Sofa zum Liegen; auch Stadt in Belgien","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
