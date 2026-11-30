@@ -32010,7 +32010,7 @@
 {"word":"bernaise","description":"Subst. (Kochk.) — Kurzform für Sauce béarnaise","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"bernauer","description":"Subst. — Einwohner von Bernau","base":null,"corpus_sources":["hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"bernauers","description":"Genitiv Singular oder Nominativ Plural von Bernauer","base":"bernauer","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
-{"word":"bernd","description":"Eigenname, m. — männlicher Vorname","base":"bernt","source":"community","verified_by":"moderator"}
+{"word":"bernd","description":"Eigenname, m. — männlicher Vorname","base":null,"source":"community","verified_by":"moderator"}
 {"word":"bernde","description":"Nom. Pl. von Bernd (männlicher Vorname)","base":"bernd","source":"community","verified_by":"moderator"}
 {"word":"bernden","description":"Dat. Pl. von Bernd (männlicher Vorname)","base":"bernd","source":"community","verified_by":"moderator"}
 {"word":"bernds","description":"Gen. Sg. von Bernd (männlicher Vorname)","base":"bernd","source":"community","verified_by":"moderator"}
@@ -115497,7 +115497,10 @@
 {"word":"kedern","description":"Dat. Pl. von Keder","base":"keder","source":"community","verified_by":"moderator"}
 {"word":"keders","description":"Gen. Sg. von Keder","base":"keder","source":"community","verified_by":"moderator"}
 {"word":"keeper","description":"Subst., m. — Torhüter, Torwart (bes. österr., schweiz.)","base":null,"source":"community","verified_by":"moderator"}
-{"word":"keeperin","description":null,"base":"torhüter","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"keeperin","description":"Subst., f. — 1. Torhüterin 2. Barkeeperin","base":null,"corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"keeperinnen","description":"Pl. von Keeperin","base":"keeperin","source":"community","verified_by":"moderator"}
+{"word":"keepern","description":"Dat. Pl. von Keeper","base":"keeper","source":"community","verified_by":"moderator"}
+{"word":"keepers","description":"Gen. Sg. von Keeper","base":"keeper","source":"community","verified_by":"moderator"}
 {"word":"kees","description":"Subst. n. — Gletscher (österr., bayr.)","base":null,"source":"community","verified_by":"moderator"}
 {"word":"keese","description":"Nom. Pl. von Kees (Gletscher)","base":"kees","source":"community","verified_by":"moderator"}
 {"word":"keesen","description":"Dat. Pl. von Kees (Gletscher)","base":"kees","source":"community","verified_by":"moderator"}
@@ -160996,6 +160999,8 @@
 {"word":"prickten","description":"1. & 3. Pers. Pl. Prät. von pricken","base":"pricken","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"pricktest","description":"2. Pers. Sg. Prät. von pricken","base":"pricken","corpus_sources":["wiktionary","wikipedia","wortschatz"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"pricktet","description":"2. Pers. Pl. Prät. von pricken","base":"pricken","source":"community","verified_by":"moderator"}
+{"word":"pride","description":"Subst, f oder m, Umzug (2) oder öffentliche Veranstaltung der LGBTQ+-Community für ein selbstbewusstes und souveränes Selbstbild sowie gegen Diskriminierung; Bewegung für Gleichberechtigung und einen stolzen, selbstbewussten Umgang mit LGBTQ+; https://www.duden.de/rechtschreibung/Pride","base":null,"source":"community","verified_by":"moderator"}
+{"word":"prides","description":"Pl. von Pride, https://www.duden.de/rechtschreibung/Pride","base":null,"source":"community","verified_by":"moderator"}
 {"word":"priel","description":"Subst. (nordd.) — Gezeitenstrom, schmaler Wasserlauf im Watt","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"priele","description":null,"base":"priel","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"prielen","description":"Verb — (von Wasser) in Prielen fließen; sich schlängeln","base":null,"corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -166044,8 +166049,18 @@
 {"word":"rauhende","description":"dekl. Part. I von rauhen","base":"rauhen","source":"community","verified_by":"moderator"}
 {"word":"rauhens","description":"Gen. Sg. des substantivierten Verbs rauhen","base":"rauhen","source":"community","verified_by":"moderator"}
 {"word":"rauher","description":"Adj. — Komparativ von rauh/rau; uneben, nicht glatt","base":"rau","corpus_sources":["wiktionary","wikipedia","gutenberg","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"rauhere","description":"Komp. von rauh, flektiert","base":"rauh","source":"community","verified_by":"moderator"}
+{"word":"rauherem","description":"Komp., Dat. Sg. m./n. von rau (alte Schreibung rauh)","base":"rauh","source":"community","verified_by":"moderator"}
+{"word":"rauheren","description":"Komp. von rauh (veraltete Schreibung von rau), flektiert","base":"rauh","source":"community","verified_by":"moderator"}
+{"word":"rauherer","description":"Komp. von rauh, flektiert (Nom. Sg. m., stark)","base":"rauh","source":"community","verified_by":"moderator"}
+{"word":"rauheres","description":"veraltete Schreibung von raueres (Komp. von rauh)","base":"rauh","source":"community","verified_by":"moderator"}
 {"word":"rauhes","description":"Adj. — deklinierte Form von rauh/rau","base":"rau","corpus_sources":["wiktionary","gutenberg"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"rauhest","description":"Adj. — Superlativ von rauh/rau","base":"rau","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"rauheste","description":"Superl. von rauh","base":"rauh","source":"community","verified_by":"moderator"}
+{"word":"rauhestem","description":"Superl. von rauh, Dat. Sg. m./n.","base":"rauh","source":"community","verified_by":"moderator"}
+{"word":"rauhesten","description":"Superl. von rau (alte Schreibung von rauesten)","base":"rau","source":"community","verified_by":"moderator"}
+{"word":"rauhester","description":"Superl. von rauh (alte Schreibung von rau), stark flektiert (Nom. Sg. m.)","base":"rau","source":"community","verified_by":"moderator"}
+{"word":"rauhestes","description":"Superl. von rauh, flekt. (Nom./Akk. Sg. n.)","base":"rauh","source":"community","verified_by":"moderator"}
 {"word":"rauhet","description":"Verb — 2. Person Plural Konjunktiv I von rauhen/rauen","base":"rauen","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"rauhfaser","description":"Subst. — Tapete mit rauer Oberfläche","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"rauhheit","description":"Subst. (veraltet) — Rauheit, Unebenheit","base":null,"corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -166110,7 +166125,6 @@
 {"word":"raummiete","description":"Subst., f. — Miete für einen Raum oder Räumlichkeiten","base":null,"corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"raummitte","description":"Subst., f. — die Mitte eines Raumes","base":null,"corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"raummodul","description":"Subst. — Bauelement, das einen Raum definiert oder ausfüllt","base":null,"corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"raumname","description":"Subst., m. — Name eines Raumes oder Gebietes","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"raumnot","description":"Subst. — Mangel an verfügbarem Raum","base":null,"corpus_sources":["wiktionary","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"raumnöte","description":null,"base":"raumnot","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"raumnöten","description":null,"base":"raumnot","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
@@ -168129,7 +168143,6 @@
 {"word":"reitpost","description":"Subst. — historisches Postwesen mit berittenen Boten","base":null,"corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"reitprobe","description":"Subst. — Prüfung der Reitfertigkeiten","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"reitrecht","description":"Subst. — Gesamtheit der Rechtsvorschriften zum Reiten","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"reitring","description":"Subst. — kreisförmige Bahn zum Reiten","base":null,"corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"reitrock","description":"Subst. — spezieller Rock zum Reiten","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"reitsport","description":"Subst. — Sportart, bei der auf Pferden geritten wird","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"reitsporte","description":"Dativ Singular von Reitsport","base":"reitsport","source":"morphology","verified_by":"wiktionary-de"}
@@ -171024,6 +171037,7 @@
 {"word":"rosshäute","description":"Pl. von Rosshaut — Pferdehaut","base":"rosshaut","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"rossig","description":"Adj. — voller Pferde; von Pferden stammend oder sie betreffend; auch eine Stute während der Rosse","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"rossige","description":"Dekl. von rossig","base":"rossig","source":"community","verified_by":"moderator"}
+{"word":"rossigen","description":"flektierte Form von rossig","base":"rossig","source":"community","verified_by":"moderator"}
 {"word":"rossiges","description":"Dekl. von rossig","base":"rossig","source":"community","verified_by":"moderator"}
 {"word":"rosskam","description":"Subst. (veraltet) — Kamm zum Striegeln von Pferden","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"rosskamm","description":"Subst. — Kamm zum Striegeln von Pferden","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -177133,6 +177147,8 @@
 {"word":"schifften","description":"1./3. Person Plural Präteritum von schiffen","base":"schiffen","corpus_sources":["wiktionary","hunspell"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"schifftet","description":"2. Person Plural Präteritum von schiffen","base":"schiffen","corpus_sources":["wiktionary","hunspell"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"schihalle","description":null,"base":"skihalle","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"schihase","description":"Subst., m. — (ugs.) junge Skifahrerin, auch Skihase, https://www.dwds.de/lemma/flexion/Skihase%7CSchihase","base":null,"source":"community","verified_by":"moderator"}
+{"word":"schihasen","description":"Pl./Gen./Dat./Akk. Sg. von Schihase, https://www.dwds.de/lemma/flexion/Skihase%7CSchihase","base":"schihase","source":"community","verified_by":"moderator"}
 {"word":"schihelm","description":null,"base":"skihelm","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"schihose","description":null,"base":"skihose","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"schihütte","description":null,"base":"skihütte","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
@@ -178275,13 +178291,23 @@
 {"word":"schmolle","description":"Verb — 1./3. Person Sg. Konjunktiv II von schmollen","base":"schmollen","corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"schmollen","description":"Verb — beleidigt, verärgert schweigen","base":null,"corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"schmollend","description":"Partizip I von schmollen","base":"schmollen","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"schmollende","description":"dekl. Part. I von schmollen","base":"schmollen","source":"community","verified_by":"moderator"}
+{"word":"schmollendem","description":"dekl. Part. I von schmollen","base":"schmollen","source":"community","verified_by":"moderator"}
+{"word":"schmollenden","description":"dekl. Part. I von schmollen","base":"schmollen","source":"community","verified_by":"moderator"}
+{"word":"schmollender","description":"dekl. Part. I von schmollen","base":"schmollen","source":"community","verified_by":"moderator"}
+{"word":"schmollendes","description":"dekl. Part. I von schmollen","base":"schmollen","source":"community","verified_by":"moderator"}
+{"word":"schmollens","description":"Gen. Sg. von Schmollen (substantivierter Infinitiv)","base":"schmollen","source":"community","verified_by":"moderator"}
 {"word":"schmoller","description":"Subst. — jemand, der schmollt; Komparativ von schmoll (Adjektivform selten)","base":"schmoll","corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"schmollest","description":"Konj. I, 2. Pers. Sg. von schmollen","base":"schmollen","source":"community","verified_by":"moderator"}
 {"word":"schmollet","description":"Konjunktiv II (1./3. Person Plural) von schmollen","base":"schmollen","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"schmollis","description":"Interjektion — Trinkspruch, Brüderschaft","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"schmolln","description":"Infinitiv von schmollen (ugs. mit e-Tilgung)","base":"schmollen","corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"schmollst","description":"2. Person Singular Indikativ Präsens von schmollen","base":"schmollen","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"schmollt","description":"3. Person Singular Indikativ Präsens von schmollen","base":"schmollen","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"schmollte","description":"Präteritum (1./3. Person Singular) von schmollen","base":"schmollen","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"schmollten","description":"Prät. Pl. von schmollen","base":"schmollen","source":"community","verified_by":"moderator"}
+{"word":"schmolltest","description":"2. Pers. Sg. Prät. von schmollen","base":"schmollen","source":"community","verified_by":"moderator"}
+{"word":"schmolltet","description":"2. Pers. Pl. Prät. von schmollen","base":"schmollen","source":"community","verified_by":"moderator"}
 {"word":"schmolz","description":"Präteritum von schmelzen","base":"schmelzen","corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"schmolze","description":"Konjunktiv II von schmelzen","base":"schmelzen","corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"schmolzen","description":"Partizip Perfekt von schmelzen","base":"schmelzen","corpus_sources":["wiktionary","hunspell","gutenberg","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -181408,6 +181434,7 @@
 {"word":"seebühne","description":"Subst. — Bühne, die auf einem See errichtet ist","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"seeclub","description":"Subst. — Verein für Wassersport am See","base":null,"corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"seedamm","description":"Subst. — Damm am oder im See","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"seedorn","description":"Subst., m. — Sanddorn","base":null,"source":"community","verified_by":"moderator"}
 {"word":"seefahrer","description":"Subst. — Person, die zur See fährt, Seemann","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"seefahrern","description":"Dativ Plural von Seefahrer","base":"seefahrer","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"seefahrers","description":"Genitiv Singular von Seefahrer","base":"seefahrer","source":"morphology","verified_by":"wiktionary-de"}
@@ -183434,7 +183461,6 @@
 {"word":"sharet","description":"Konj. I, 2. Pers. Pl. von sharen","base":"sharen","source":"community","verified_by":"moderator"}
 {"word":"shareware","description":"Subst. (Fachsprache) — Software, die zunächst kostenlos getestet werden kann","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sharewares","description":"Plural von Shareware","base":"shareware","source":"morphology","verified_by":"wiktionary-de"}
-{"word":"sharia","description":"Subst. (Rel.) — das islamische Rechtssystem","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"shariah","description":"Subst. (religiös) — das islamische Recht, die islamische Gesetzgebung","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sharif","description":"Subst. (arab. Lehnwort) — Nachkomme des Propheten Mohammed; Ehrentitel","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sharing","description":"Subst. (engl. Lehnwort) — das Teilen, gemeinsame Nutzen (von Daten, Ressourcen)","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","wortschatz"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
@@ -184965,6 +184991,8 @@
 {"word":"skigästen","description":"Dativ Plural von Skigast","base":"skigast","corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"skihalle","description":"Subst. — überdachte Halle zum Skifahren auf künstlicher Piste","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"skihallen","description":"Pl. von Skihalle","base":"skihalle","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"skihase","description":"Subst., m. — ugs. scherzhaft für eine (junge) Skiläuferin, https://www.dwds.de/lemma/flexion/Skihase%7CSchihase","base":null,"source":"community","verified_by":"moderator"}
+{"word":"skihasen","description":"Pl. sowie Gen./Dat./Akk. Sg. von Skihase","base":"skihase","source":"community","verified_by":"moderator"}
 {"word":"skihelm","description":"Subst. — Schutzhelm für Skifahrer","base":null,"corpus_sources":["wiktionary","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"skihelme","description":"Pl. von Skihelm","base":"skihelm","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"skihelmen","description":null,"base":"skihelm","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
@@ -186364,6 +186392,7 @@
 {"word":"sotte","description":"Dat. Sg. von Sott (Ruß)","base":"sott","source":"community","verified_by":"moderator"}
 {"word":"sotten","description":"Verb — (veraltet/landschaftl.) sieden, kochen; auch: im Sott (Pökellake) einlegen","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sottes","description":"Gen. Sg. von Sott (Ruß)","base":"sott","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"sottet","description":"2. Pers. Pl. Prät. von sieden","base":"sieden","source":"community","verified_by":"moderator"}
 {"word":"sottise","description":"Subst. (frz. Lehnwort) — Dummheit, Albernheit","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sottisen","description":null,"base":"sottise","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"sotto","description":"Adv. (ital. Lehnwort, Musik) — leise, gedämpft","base":null,"corpus_sources":["wiktionary","wikipedia"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -186885,6 +186914,10 @@
 {"word":"spazieren","description":"Verb — gemächlich, zum Vergnügen gehen","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"spazierend","description":"Partizip I von spazieren","base":"spazieren","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"spazieret","description":"Verb — 2. Person Plural Konjunktiv I Präsens von spazieren","base":"spazieren","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"spaziergang","description":"Subst., m. — gemütliches Gehen im Freien zur Erholung","base":null,"source":"community","verified_by":"moderator"}
+{"word":"spazierganges","description":"Gen. Sg. von Spaziergang","base":"spaziergang","source":"community","verified_by":"moderator"}
+{"word":"spaziergangs","description":"Gen. Sg. von Spaziergang","base":"spaziergang","source":"community","verified_by":"moderator"}
+{"word":"spaziergänge","description":"Pl. von Spaziergang","base":"spaziergang","source":"community","verified_by":"moderator"}
 {"word":"spazierst","description":"Verb — 2. Person Singular Indikativ Präsens von spazieren","base":"spazieren","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"spaziert","description":"Verb — 3. Person Singular Indikativ Präsens / 2. Person Plural Imperativ von spazieren","base":"spazieren","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"spazierte","description":"Verb — Präteritum (1./3. Person Singular) von spazieren","base":"spazieren","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -186968,7 +187001,6 @@
 {"word":"speckten","description":"Verb — 1./3. Person Plural Präteritum von speck(en)","base":"specken","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"specktest","description":"Verb — 2. Person Singular Präteritum von speck(en)","base":"specken","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"specktet","description":"Verb — 2. Person Plural Präteritum von speck(en)","base":"specken","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"specola","description":"Subst. (f.) — Sternwarte, Observatorium","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"spectator","description":"Subst. (m.) — Zuschauer, Beobachter","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"spectra","description":"Pl. von Spektrum — Erscheinungsbild, Bandbreite","base":"spektrum","corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"spectral","description":"Adj. — das Spektrum betreffend; geisterhaft","base":"spektral","corpus_sources":["wiktionary","wikipedia","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -189266,7 +189298,7 @@
 {"word":"stammen","description":"Verb — seinen Ursprung haben, abstammen","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"stammend","description":"Partizip I von stammen, adjektivisch verwendbar","base":"stammen","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"stammende","description":"Deklinierte Form des Partizips I (stammend)","base":"stammen","corpus_sources":["wiktionary","hunspell","gutenberg","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"stammer","description":null,"base":"stammere","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"stammer","description":"Imper. Sg. & 1. Pers. Sg. mit e-Tilgung von stammern","base":"stammern","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"stammere","description":"Verb — 1. Person Singular Konjunktiv I von stammeln oder verkürzte Form (stamm[e]re)","base":"stammeln","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"stammern","description":"Verb — mit Unterbrechungen, stockend sprechen; stottern","base":null,"corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"stammernd","description":"Partizip I von stammern, adjektivisch verwendbar","base":"stammern","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -191437,8 +191469,6 @@
 {"word":"stoischster","description":"Superlativ, dekliniert von stoisch","base":"stoisch","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"stoischstes","description":"Superlativ, dekliniert von stoisch","base":"stoisch","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"stoiser","description":"Adj. — Komparativ von stoisch; gelassener, gleichmütiger","base":"stoisch","corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
-{"word":"stoker","description":"Subst. — Heizer (bes. auf Dampfschiffen); Person, die ein Feuer schürt","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
-{"word":"stokers","description":"Genitiv Singular oder Nominativ Plural von Stoker","base":"stoker","corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"stokes","description":"Subst., n. — veraltete Einheit für die Zähigkeit eines Stoffes","base":null,"corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"stola","description":"Subst. (f.) — langes, schmales, meist liturgisches Obergewand","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"stolbur","description":"Subst. (Bot.) — Pflanzenkrankheit bei Nachtschattengewächsen","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
@@ -200795,8 +200825,8 @@
 {"word":"torfmoors","description":"Genitiv Singular von Torfmoor","base":"torfmoor","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"torfmoos","description":"Subst. (n.) — Moosart, die Torf bildet (Sphagnum)","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"torfmoose","description":"Pl. von Torfmoos","base":"torfmoos","corpus_sources":["wikipedia","gutenberg","wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"torfrau","description":null,"base":"torhüter","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"torfrauen","description":null,"base":"tormann","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"torfrau","description":"Subst., f. — Torhüterrin","base":null,"corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"torfrauen","description":"Pl. von Torfrau","base":"torfrau","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"torfs","description":"Genitiv Singular von Torf","base":"torf","corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"torfsegge","description":"Subst. — eine Seggenart (Pflanze) in Mooren","base":null,"corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"torfstich","description":"Subst. — Stelle, an der Torf gestochen wird","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
