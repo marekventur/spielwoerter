@@ -38,9 +38,9 @@ Als Maßstab für die Zulässigkeit von Wörtern auf spielwoerter.de dienen folg
 
 ## II. Beugungsregeln
 
-Die Beugungsregeln von Wörtern richten sich nach den „Erläuterungen zur Grammatik“ aus den [„Offiziellen Regeln zur Zulässigkeit von Wörtern bei Scrabble“](https://scrabble-info.de/wp-content/uploads/2026/03/ORZ-20260315.pdf) des Scrabble Deutschland e. V., Stand 15.03.2026. Maßgeblich ist der dortige Text.
+Die Beugungsregeln von Wörtern richten sich bis auf wenige Ausnahmen nach den „Erläuterungen zur Grammatik“ aus den [„Offiziellen Regeln zur Zulässigkeit von Wörtern bei Scrabble“](https://scrabble-info.de/wp-content/uploads/2026/03/ORZ-20260315.pdf) des Scrabble Deutschland e. V., Stand 15.03.2026, im Folgenden zitiert als „Scrabble-Regeln“.
 
-Die folgende Übersicht fasst die wichtigsten Punkte in eigenen Worten zusammen. Sie dient nur der Orientierung; bei Abweichungen gelten die verlinkten Erläuterungen.
+Die folgende Übersicht fasst die wichtigsten Punkte und Ausnahmen in eigenen Worten zusammen. Sie dient nur der Orientierung; bei Abweichungen gelten die verlinkten Erläuterungen, sofern sie nicht durch die Ausnahmen aufgehoben oder ergänzt werden.
 
 ### Verben
 
@@ -66,6 +66,34 @@ Die folgende Übersicht fasst die wichtigsten Punkte in eigenen Worten zusammen.
 - **Dativ-e**: Zulässig, wenn Genitiv -es möglich UND Stamm nicht auf Vokal oder Vokal+h endet. NICHT bei Fremdwörtern — AUSSER der Stammvokal wurde umgelautet (= Eindeutschung).
 - **Zusammengesetzte Substantive**: Dativ-e richtet sich nach dem Einzeleintrag des letzten Bestandteils.
 
+#### Eigennamen, Vor- und Familiennamen
+
+Da die Regeln für die Beugung von Eigennamen, Vor- und Familiennamen in den „Scrabble-Regeln“ nicht ausführlich behandelt werden, ihre korrekte Anwendung jedoch nicht ohne Schwierigkeiten ist, werden sie im Folgenden kurz angesprochen.
+
+**Genitiv**
+
+- Eigennamen und Vornamen bilden den Genitiv gemeinhin mit -s. Beispiele: Peter, Peters; Maria, Marias.
+- Enden sie auf -s, -ß, -x, -z, -tz oder -ce, wird entweder keine Genitivform verwendet oder die noch gebräuchliche Genitivendung -ens. Beispiele: Hans, Hansens; Fritz, Fritzens; Beatrix, Beatrixens; Alice, Alicens.
+- Bei antiken Personennamen auf -s kann der Genitiv auch durch Weglassen der Endung und nachfolgende normale Genitivbeugung gebildet werden. Beispiele: Priamus, Priams; Herkules, Herkuls; Achilles, Achills.
+
+**Plural männlicher Eigennamen und Vornamen**
+
+- Endung auf Konsonant (außer -s): Plural mit -e und umgangssprachlich auch mit -s. Beispiele: Bernd, die Bernde und die Bernds; Karl, die Karle und die Karls.
+- Endung auf Vokal und -y: Plural mit -s. Beispiele: Benno, die Bennos; Jimmy, die Jimmys.
+- Endung auf -s: Plural auch mit -se. Beispiele: Andreas, die Andreasse; Thomas, die Thomasse.
+
+**Plural weiblicher Vornamen**
+
+- Endung auf -e: Plural mit -n. Beispiel: Grete, die Greten.
+- Endung auf Konsonant (außer -s): Plural mit -en oder -s. Beispiel: Margit, die Margiten und die Margits.
+- Endung auf -s: im Plural unverändert. Beispiel: Doris, die Doris.
+- Endung auf -a, -o, -i, -y oder Umlaut bzw. Trema: Plural mit -s. Beispiele: Anna, die Annas; Mary, die Marys; Chloe, die Chloes.
+
+**Plural von Familiennamen**
+
+- Endung auf Konsonant (außer -s und Zischlaut): Plural mit -s.
+- Endung auf Zischlaut: Plural mit -ens. Beispiele: Schulz, die Schulzens; Marx, die Marxens; Hertz, die Hertzens; Fox, die Foxens.
+
 ### Adjektive
 
 - Alle Deklinationsformen zulässig. Steigerung nur, wenn sinngemäß vergleichbar.
@@ -74,7 +102,7 @@ Die folgende Übersicht fasst die wichtigsten Punkte in eigenen Worten zusammen.
 - **Fremdwörtliche Adjektive**: Grundsätzlich deklinier- und steigerbar, AUSSER als indeklinabel gekennzeichnet (z.B. clean, crazy, halal, haram).
 - **trendy, happy, sexy, unsexy**: Steigerung erlaubt (trendyer, sexysten), aber KEINE Deklination in keiner Stufe.
 - **Farbadjektive**: Nur blau, blond, braun, gelb, grau, grün, rot, schwarz, weiß dürfen gesteigert werden. Fremdwörtliche und zusammengesetzte Farbadjektive nicht.
-- **Elativformen**: Nur gültig als eigenständiges Stichwort (z.B. höchst, tunlichst, ehest).
+- **Elativformen**: Der absolute Superlativ kann für alle Adjektive, die steigerbar sind, gebildet werden. Dies ist eine Ausnahme von den „Scrabble-Regeln“.
 - **Zahlenadjektive**: Ordinalzahlen von jeder Kardinalzahl ableitbar; Zusammensetzungen mit -fach, -jährig, -mal, -malig, -teilig für 2–12; Zehner 20–90 substantivierbar; Adverbien mit -tens/-stens gültig.
 
 ### e-Tilgung bei Adjektiven
