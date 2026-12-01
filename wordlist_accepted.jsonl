@@ -45145,7 +45145,8 @@
 {"word":"coiffeurs","description":"Pl. von Coiffeur","base":"coiffeur","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"coiffeuse","description":"Subst. — weibliche Friseurin","base":null,"corpus_sources":["wikipedia","kaikki_forms"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"coiffure","description":"Subst. — Frisur; Friseursalon","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"coin","description":"Münze, Jeton","base":null,"source":"community","verified_by":"moderator"}
+{"word":"coin","description":"Subst., m. od. f. — Münze, Jeton","base":null,"source":"community","verified_by":"moderator"}
+{"word":"coins","description":"Pl. und Gen. Sg. von Coin","base":"coin","source":"community","verified_by":"moderator"}
 {"word":"coir","description":"Subst., f. od. n. — Kokosfaser, Fasermaterial aus der Kokosnussschale","base":null,"source":"community","verified_by":"moderator"}
 {"word":"coitus","description":"Subst. (Med., Biol.) — Geschlechtsverkehr","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"coitusse","description":null,"base":"coitus","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
