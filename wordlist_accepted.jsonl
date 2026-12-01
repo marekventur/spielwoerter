@@ -45035,6 +45035,7 @@
 {"word":"coalition","description":"Subst. (f.) — Bündnis, politische Vereinigung","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"coaster","description":"Subst. (Anglizismus) — 1. Untersetzer für Gläser. 2. Achterbahn. 3. Küstenschiff","base":null,"corpus_sources":["wikipedia","gutenberg","wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"coasters","description":"Pl. von Coaster","base":"coaster","corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"coat","description":"Subst., m. — dreiviertellanger Mantel","base":null,"source":"community","verified_by":"moderator"}
 {"word":"coaten","description":"Verb (Anglizismus) — mit einer Schicht überziehen, beschichten","base":null,"corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"coating","description":"Subst. (n.) — (engl.) Überzug, Beschichtung; als Fachbegriff im Deutschen gebräuchlich","base":null,"corpus_sources":["wiktionary","wikipedia","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"coautor","description":null,"base":"koautor","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
@@ -136538,6 +136539,7 @@
 {"word":"marburger","description":"Subst. — Einwohner von Marburg","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"marburgern","description":"Dativ Plural von Marburger","base":"marburger","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"marburgers","description":"Genitiv Singular von Marburger","base":"marburger","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"marc","description":"Substantiv (Maskulinum), starker Branntwein aus den Rückständen der Trauben beim Keltern","base":null,"source":"community","verified_by":"moderator"}
 {"word":"marcato","description":"Adj. (Musik) — markiert, betont hervorgehoben","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"marches","description":"Verb — 3. Person Sg. Präsens von marchen (veraltet für marschieren)","base":"marchen","corpus_sources":["wiktionary","wikipedia"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"marchesa","description":"Subst. (ital.) — Fürstin, Markgräfin","base":null,"corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
@@ -194453,6 +194455,10 @@
 {"word":"superkurzen","description":"deklinierte Form von superkurz","base":"superkurz","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"superkurzer","description":"deklinierte Form von superkurz","base":"superkurz","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"superkurzes","description":"deklinierte Form von superkurz","base":"superkurz","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"superlativ","description":"Subst., m. — höchste Steigerungsstufe eines Adjektivs; auch übertragen: etwas Unübertreffliches","base":null,"source":"community","verified_by":"moderator"}
+{"word":"superlative","description":"Pl. von Superlativ","base":"superlativ","source":"community","verified_by":"moderator"}
+{"word":"superlativen","description":"Dat. Pl. von Superlativ","base":"superlativ","source":"community","verified_by":"moderator"}
+{"word":"superlativs","description":"Gen. Sg. von Superlativ","base":"superlativ","source":"community","verified_by":"moderator"}
 {"word":"superliga","description":"Subst. (f.) — höchste Spielklasse in einer Sportart, bes. Fußball","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"supermoto","description":"Subst. — Motorsportdisziplin, die Elemente aus Motocross und Straßenrennsport kombiniert","base":null,"corpus_sources":["hunspell","wikipedia","wortschatz"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"supernase","description":"Subst. (ugs.) — besonders schlauer oder einflussreicher Mensch","base":null,"corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -198991,7 +198997,6 @@
 {"word":"textworte","description":null,"base":"textwort","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"textworts","description":null,"base":"textwort","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"textzeile","description":"Subst. — Zeile eines Textes","base":null,"corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"tezamen","description":"Adv. (veraltet) — zusammen, beisammen","base":null,"corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"thai","description":"Subst., m. od. f. od. n. — 1. Einwohner Thailands 2. Einwohnerin Thailands 3. südostasiatische Sprache","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"thaiboxen","description":"Subst. — thailändische Kampfsportart (Muay Thai)","base":null,"corpus_sources":["hunspell","wikipedia","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"thaiboxer","description":"Subst. — Sportler, der Thaiboxen ausübt","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -203557,7 +203562,6 @@
 {"word":"tröget","description":"2. Person Plural Konjunktiv II von trügen (betrügen)","base":"trügen","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"trögst","description":null,"base":"trögest","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"trögt","description":null,"base":"tröget","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"tröja","description":"Subst. (nordd., schwed. Lehnwort) — Pullover, Strickjacke","base":null,"corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"tröllchen","description":null,"base":"troll","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"tröpfchen","description":"Subst., Neutr. — kleines Tröpfchen; Diminutiv von Tropfen","base":null,"corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"tröpfchens","description":"Genitiv Singular von Tröpfchen","base":"tröpfchen","source":"morphology","verified_by":"wiktionary-de"}
@@ -225424,7 +225428,6 @@
 {"word":"wenigsten","description":"Adj. — Superlativ von wenig, Dativ Plural/versch. Kasus","base":"wenig","corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"wenigster","description":"Adj. — Superlativ von wenig, Genitiv/Dativ Fem. oder Genitiv Plural","base":"wenig","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"wenigstes","description":"Adj. — Superlativ von wenig, Nominativ/Akkusativ Singular Neut","base":"wenig","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"wenken","description":"Verb — (veraltet, seemännisch) winken, ein Zeichen geben","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"wenn","description":"Konjunktion — unter der Bedingung, dass; falls","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"wennen","description":"Verb (veraltet/landschaftl.) — gewöhnen, an etwas gewöhnen","base":null,"corpus_sources":["gutenberg"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"wenns","description":"Verschmelzung — wenn es","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
