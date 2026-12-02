@@ -113715,7 +113715,6 @@
 {"word":"kamellen","description":"Deklinierte Form von Kamelle (ugs., rheinisch) — Süßigkeiten","base":"kamelle","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kamels","description":"Genitiv Singular von Kamel","base":"kamel","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kamen","description":"Präteritum von kommen","base":"kommen","corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"kamener","description":"Subst. — Einwohner von Kamen (Stadt in Nordrhein-Westfalen)","base":null,"corpus_sources":["hunspell","wortschatz"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kamenzer","description":"Subst. — Einwohner von Kamenz","base":null,"corpus_sources":["hunspell","wikipedia","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kameo","description":"Subst. — Schmuckstein mit erhaben geschnittenem Relief","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kamera","description":"Subst. (f.) — Gerät zur Aufnahme von Bildern oder Filmen","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -136398,6 +136397,7 @@
 {"word":"mannsweibs","description":"Genitiv Singular von Mannsweib","base":"mannsweib","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"mannt","description":null,"base":"gemannt","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"mannte","description":null,"base":"gemannt","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"mannten","description":"1. & 3. Pers. Pl. Prät. von mannen","base":"mannen","source":"community","verified_by":"moderator"}
 {"word":"mannweib","description":"Subst. (veraltet/abwertend) — eine männlich wirkende oder auftretende Frau","base":null,"corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"mannweibe","description":null,"base":"mannsweib","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"mannweibs","description":"Genitiv Singular von Mannweib","base":"mannweib","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -146845,7 +146845,6 @@
 {"word":"nargileh","description":null,"base":"nargile","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"nargilehs","description":null,"base":"nargile","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"naringin","description":"Subst. — Bitterstoff in Grapefruits und anderen Zitrusfrüchten","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
-{"word":"narke","description":"Subst. (fachspr.) — Zitterrochen (Fischgattung)","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"narkoman","description":"Subst. (veraltet/fachspr.) — Drogenabhängiger, Rauschgiftsüchtiger","base":null,"corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"narkomane","description":"Subst. — Drogenabhängiger, Rauschgiftsüchtiger","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"narkomanen","description":"Genitiv/Dativ/Akkusativ Singular, Plural von Narkomane","base":"narkomane","source":"morphology","verified_by":"wiktionary-de"}
@@ -173117,9 +173116,7 @@
 {"word":"röschester","description":"Superlativ, dekliniert von rösch","base":"rösch","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"röschestes","description":"Superlativ, dekliniert von rösch","base":"rösch","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"röschti","description":"Subst. (schweiz.) — in Butter gebratene, geriebene Kartoffeln (Rösti)","base":null,"corpus_sources":["wikipedia","kaikki_forms"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"röseler","description":null,"base":"rössler","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"röslein","description":null,"base":"rose","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"rösler","description":null,"base":"rössler","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"röspe","description":"Subst. (landsch., veraltet) — Hülle, Schote, Blütenhülle","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"rösrather","description":"Adj. — Einwohner von Rösrath betreffend; von Rösrath stammend","base":null,"corpus_sources":["hunspell","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"rössel","description":"Subst., n. — kleines Pferd (bes. in der Schweiz); auch: Rüssel (veraltet)","base":"ross","source":"community","verified_by":"moderator"}
@@ -173130,8 +173127,6 @@
 {"word":"rössiger","description":"Adj. — Komparativ von rössig (rossähnlich, stark wie ein Ross)","base":"rössig","corpus_sources":[],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"rössle","description":"Subst. (südd., alem., schwäb.) — Verkleinerungsform von Ross; kleines Pferd, Pferdchen","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"rösslein","description":"Subst. (veraltend, poet.) — Verkleinerungsform von Ross; kleines Pferd","base":null,"corpus_sources":["wikipedia","kaikki_forms"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"rössler","description":"Subst. — Berufsname für Pferdehändler oder -führer","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
-{"word":"rösslers","description":null,"base":"rössler","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"rössln","description":"Plur. von Rössl","base":"rössl","source":"community","verified_by":"moderator"}
 {"word":"rössls","description":"Gen. Sg. von Rössl","base":"rössl","source":"community","verified_by":"moderator"}
 {"word":"röst","description":null,"base":"geröstet","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
@@ -173248,9 +173243,6 @@
 {"word":"röttetet","description":"2. Pers. Pl. Prät. von rötten","base":"rötten","source":"community","verified_by":"moderator"}
 {"word":"rötung","description":"Subst. — Vorgang oder Zustand des Rötens; rötliche Färbung","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"rötungen","description":"Pl. von Rötung","base":"rötung","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"rößeler","description":null,"base":"rössler","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"rößler","description":null,"base":"rössler","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"rößlers","description":null,"base":"rössler","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"rübchen","description":"Subst., Diminutiv von Rübe","base":"rübe","corpus_sources":["gutenberg","kaikki_forms"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"rübe","description":"Subst. — Wurzelgemüse, z.B. Rote Bete oder Futterrübe","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"rübelei","description":"Subst. — umgangssprachlich für unnützes, zeitraubendes Tun; Herumfummelei","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -175329,8 +175321,6 @@
 {"word":"sarmatin","description":null,"base":"sarmate","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"sarong","description":"Subst. — Wickelrock, traditionelle Kleidung in Südostasien","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sarongs","description":"Pl. von Sarong","base":"sarong","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"sarouel","description":"Subst. — weite, orientalische Hose mit tiefem Schritt","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
-{"word":"sarouels","description":null,"base":"sarouel","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"sartor","description":"Subst. (veraltet) — Schneider, Schneidermeister","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","wortschatz"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sartore","description":"Dativ Singular von Sartor (veraltet für Schneider)","base":"sartor","corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sartorius","description":"Subst. (Anat.) — Schneidermuskel (Musculus sartorius)","base":null,"corpus_sources":["wikipedia","gutenberg","wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -184697,8 +184687,6 @@
 {"word":"sirupe","description":null,"base":"sirup","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"sirupen","description":null,"base":"sirup","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"sirups","description":"Genitiv Singular von Sirup","base":"sirup","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"sirwal","description":null,"base":"sarouel","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"sirwals","description":null,"base":"sarouel","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"sisal","description":"Subst. — Faser aus den Blättern der Agave, auch die Pflanze selbst","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sisals","description":"Pl. von Sisal — Faser der Agave","base":null,"corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sistier","description":null,"base":"sistieret","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
@@ -185074,8 +185062,10 @@
 {"word":"skiliften","description":null,"base":"skilift","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"skiliftes","description":null,"base":"skilift","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"skilifts","description":null,"base":"skilift","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"skill","description":"Subst., m. od. n. — Fähigkeit, Fertigkeit","base":null,"source":"community","verified_by":"moderator"}
 {"word":"skilling","description":"Subst. (hist.) — alte skandinavische Währungseinheit","base":null,"corpus_sources":["wiktionary","wikipedia"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"skillinge","description":"Plural von Skilling (alte Währungseinheit)","base":"skilling","corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"skills","description":"Pl. / Gen. Sg. von Skill","base":"skill","source":"community","verified_by":"moderator"}
 {"word":"skimaske","description":"Subst. — Gesichtsmaske für den Wintersport","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"skimmer","description":"Subst. — 1. Gerät zum Abschöpfen; 2. Vogelart (Seeschwalbe)","base":null,"corpus_sources":["hunspell","wikipedia","wortschatz"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"skimmia","description":"Subst. — immergrüner Zierstrauch der Gattung Skimmia","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
@@ -195238,7 +195228,12 @@
 {"word":"sänget","description":"2. Person Plural Konjunktiv II von singen","base":"singen","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sängst","description":"2. Person Singular Konjunktiv II von singen (verkürzte Form)","base":"singen","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sängt","description":null,"base":"sänget","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"sänk","description":"Imperativ Sg. von sänken","base":"sänken","source":"community","verified_by":"moderator"}
 {"word":"sänke","description":null,"base":"gesunken","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"sänken","description":"Konj. II Pl. von sinken","base":"sinken","source":"community","verified_by":"moderator"}
+{"word":"sänkest","description":"Konj. I, 2. Pers. Sg. von sänken","base":"sänken","source":"community","verified_by":"moderator"}
+{"word":"sänkt","description":"3. Pers. Sg. / 2. Pers. Pl. Präs. von sänken","base":"sänken","source":"community","verified_by":"moderator"}
+{"word":"sänktest","description":"2. Pers. Sg. Prät. von sänken","base":"sänken","source":"community","verified_by":"moderator"}
 {"word":"sänne","description":"Konjunktiv II (1./3. Person Sg.) von sinnen (nachdenken)","base":"sinnen","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sännen","description":"Konjunktiv II (1./3. Person Pl.) von sinnen (nachdenken)","base":"sinnen","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sännest","description":"Konjunktiv II (2. Person Sg.) von sinnen (nachdenken)","base":"sinnen","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
