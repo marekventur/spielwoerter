@@ -96728,6 +96728,7 @@
 {"word":"hagada","description":"Subst. (relig.) — Erzählung der Pessach-Nacht; jüdische Schrift","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"hagazussa","description":"Subst. (veraltet, myth.) — Hexe, Zaunreiterin","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"hagdorn","description":"Subst. (regional) — Weißdorn (Crataegus)","base":null,"corpus_sources":["wikipedia","gutenberg"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"hage","description":"Dat. Sg. & Nom. Pl. von Hag (Dornenhecke, Wald)","base":"hag","source":"community","verified_by":"moderator"}
 {"word":"hageapfel","description":"Subst. (veraltet/regional) — Hagebutte, Frucht der Heckenrose","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"hagebuche","description":"Subst. (veraltet/landschaftl.) — Hainbuche","base":null,"corpus_sources":["hunspell","wikipedia"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"hagebutte","description":"Subst. — Frucht der Heckenrose","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -96761,6 +96762,7 @@
 {"word":"hagelten","description":"Präteritum (1./3. Person Plural) von hageln","base":"hageln","corpus_sources":["wiktionary","hunspell"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"hageltest","description":"Präteritum (2. Person Singular) von hageln","base":"hageln","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"hageltet","description":"Präteritum (2. Person Plural) von hageln","base":"hageln","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"hagen","description":"Dat. Pl. von Hag (Dornenhecke, Wald)","base":"gehagt","source":"community","verified_by":"moderator"}
 {"word":"hagener","description":"Subst. — Einwohner der Stadt Hagen","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"hageners","description":null,"base":"hagener","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"hagenia","description":"Subst. (Bot.) — Gattung der Rosengewächse (afrikanischer Baum)","base":null,"corpus_sources":["wikipedia","gutenberg"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
@@ -195220,6 +195222,8 @@
 {"word":"sänke","description":null,"base":"gesunken","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"sänken","description":"Konj. II Pl. von sinken","base":"sinken","source":"community","verified_by":"moderator"}
 {"word":"sänkest","description":"Konj. I, 2. Pers. Sg. von sänken","base":"sänken","source":"community","verified_by":"moderator"}
+{"word":"sänket","description":"2. Pers. Pl. Konj. II von sinken","base":"sinken","source":"community","verified_by":"moderator"}
+{"word":"sänkst","description":"2. Pers. Sg. Konj. II von sinken","base":"sinken","source":"community","verified_by":"moderator"}
 {"word":"sänkt","description":"3. Pers. Sg. / 2. Pers. Pl. Präs. von sänken","base":"sänken","source":"community","verified_by":"moderator"}
 {"word":"sänktest","description":"2. Pers. Sg. Prät. von sänken","base":"sänken","source":"community","verified_by":"moderator"}
 {"word":"sänne","description":"Konjunktiv II (1./3. Person Sg.) von sinnen (nachdenken)","base":"sinnen","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
@@ -211241,9 +211245,10 @@
 {"word":"usancen","description":"Pl. von Usance","base":"usance","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"usanz","description":"Subst., f. — (schweiz.) Usance (Handelsbrauch, Gepflogenheit)","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"usanzen","description":null,"base":"usanz","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"usbeke","description":"Subst. — Einwohnerin Usbekistans","base":null,"corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"usbeke","description":"Subst., m. — Einwohner Usbekistans","base":null,"corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"usbeken","description":"Pl. von Usbeke (Einwohner Usbekistans)","base":"usbeke","corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"usbekin","description":"Subst. — Einwohnerin Usbekistans (alternative Form zu Usbeke)","base":null,"corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"usbekin","description":"Subst., f. — Einwohnerin Usbekistans","base":null,"corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"usbekinnen","description":"Pl. von Usbekin","base":"usbekin","source":"community","verified_by":"moderator"}
 {"word":"usbekisch","description":"Adj. — zu Usbekistan, seine Sprache oder Kultur gehörend","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"usbekische","description":"deklinierte Form von usbekisch","base":"usbekisch","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"usbekischem","description":"deklinierte Form von usbekisch","base":"usbekisch","source":"morphology","verified_by":"wiktionary-de"}
