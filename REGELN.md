@@ -66,7 +66,7 @@ Die folgende Übersicht fasst die wichtigsten Punkte und Ausnahmen in eigenen Wo
 - **Dativ-e**: Zulässig, wenn Genitiv -es möglich UND Stamm nicht auf Vokal oder Vokal+h endet. NICHT bei Fremdwörtern — AUSSER der Stammvokal wurde umgelautet (= Eindeutschung).
 - **Zusammengesetzte Substantive**: Dativ-e richtet sich nach dem Einzeleintrag des letzten Bestandteils.
 
-#### Eigennamen, Vor- und Familiennamen
+#### **Eigennamen, Vor- und Familiennamen**
 
 Da die Regeln für die Beugung von Eigennamen, Vor- und Familiennamen in den Scrabble-Regeln nicht ausführlich behandelt werden, ihre korrekte Anwendung jedoch nicht ohne Schwierigkeiten ist, werden sie im Folgenden kurz angesprochen.
 
