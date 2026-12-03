@@ -68,12 +68,12 @@ Die folgende Übersicht fasst die wichtigsten Punkte und Ausnahmen in eigenen Wo
 
 #### Eigennamen, Vor- und Familiennamen
 
-Da die Regeln für die Beugung von Eigennamen, Vor- und Familiennamen in den „Scrabble-Regeln“ nicht ausführlich behandelt werden, ihre korrekte Anwendung jedoch nicht ohne Schwierigkeiten ist, werden sie im Folgenden kurz angesprochen.
+Da die Regeln für die Beugung von Eigennamen, Vor- und Familiennamen in den Scrabble-Regeln nicht ausführlich behandelt werden, ihre korrekte Anwendung jedoch nicht ohne Schwierigkeiten ist, werden sie im Folgenden kurz angesprochen.
 
 **Genitiv**
 
-- Eigennamen und Vornamen bilden den Genitiv gemeinhin mit -s. Beispiele: Peter, Peters; Maria, Marias.
-- Enden sie auf -s, -ß, -x, -z, -tz oder -ce, wird entweder keine Genitivform verwendet oder die noch gebräuchliche Genitivendung -ens. Beispiele: Hans, Hansens; Fritz, Fritzens; Beatrix, Beatrixens; Alice, Alicens.
+- Eigennamen, Vor- und Familiennamen bilden den Genitiv gemeinhin mit -s. Beispiele: Peter, Peters; Maria, Marias; Grzimek, Grzimeks; Curie, Curies.
+- Enden sie auf -s, -ß, -x, -z, -tz oder -ce, wird entweder keine Genitivform verwendet oder die Genitivendung -ens. Beispiele: Hans, Hansens; Fritz, Fritzens; Beatrix, Beatrixens; Alice, Alicens.
 - Bei antiken Personennamen auf -s kann der Genitiv auch durch Weglassen der Endung und nachfolgende normale Genitivbeugung gebildet werden. Beispiele: Priamus, Priams; Herkules, Herkuls; Achilles, Achills.
 
 **Plural männlicher Eigennamen und Vornamen**
@@ -102,7 +102,7 @@ Da die Regeln für die Beugung von Eigennamen, Vor- und Familiennamen in den „
 - **Fremdwörtliche Adjektive**: Grundsätzlich deklinier- und steigerbar, AUSSER als indeklinabel gekennzeichnet (z.B. clean, crazy, halal, haram).
 - **trendy, happy, sexy, unsexy**: Steigerung erlaubt (trendyer, sexysten), aber KEINE Deklination in keiner Stufe.
 - **Farbadjektive**: Nur blau, blond, braun, gelb, grau, grün, rot, schwarz, weiß dürfen gesteigert werden. Fremdwörtliche und zusammengesetzte Farbadjektive nicht.
-- **Elativformen**: Der absolute Superlativ kann für alle Adjektive, die steigerbar sind, gebildet werden. Dies ist eine Ausnahme von den „Scrabble-Regeln“.
+- **Elativformen**: Der unflektierte, absolute Superlativ kann für alle Adjektive, die steigerbar sind, gebildet werden. Beispiele: finsterst, brutalst. **Achtung: Dies ist eine Ausnahme von den Scrabble-Regeln!**
 - **Zahlenadjektive**: Ordinalzahlen von jeder Kardinalzahl ableitbar; Zusammensetzungen mit -fach, -jährig, -mal, -malig, -teilig für 2–12; Zehner 20–90 substantivierbar; Adverbien mit -tens/-stens gültig.
 
 ### e-Tilgung bei Adjektiven
