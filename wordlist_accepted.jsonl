@@ -9707,6 +9707,7 @@
 {"word":"ampelmänner","description":"Nominativ/Genitiv/Akkusativ Plural von Ampelmann","base":"ampelmann","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"ampelmännern","description":"Dativ Plural von Ampelmann","base":"ampelmann","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"ampeln","description":"Verb — (von Ampeln) die Farbe wechseln; auch Subst. Pl. von Ampel","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"amper","description":"Subst., f. — Fluss in Bayern","base":null,"source":"community","verified_by":"moderator"}
 {"word":"ampere","description":"Subst., Neutr. — Einheit der elektrischen Stromstärke","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"amperem","description":"Dativ Singular von Ampere (deklinierte Form)","base":"ampere","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"amperen","description":"Dativ Plural von Ampere (deklinierte Form)","base":"ampere","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -9849,7 +9850,6 @@
 {"word":"amtseids","description":"Genitiv Singular von Amtseid","base":"amtseid","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"amtsende","description":"Subst. — Zeitpunkt des Endes einer Amtszeit","base":null,"corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"amtsfrau","description":"Subst. — weibliche Amtsträgerin, Beamtin","base":null,"corpus_sources":["kaikki_forms"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"amtsfrei","description":"Adj. — ohne Amt, nicht im Amt befindlich","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"amtsfreie","description":"Adjektiv — ohne Amt, nicht im Amt befindlich","base":"amtsfrei","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"amtsfreiem","description":"deklinierte Form von amtsfrei","base":"amtsfrei","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"amtsfreien","description":"deklinierte Form von amtsfrei","base":"amtsfrei","source":"morphology","verified_by":"wiktionary-de"}
@@ -16352,7 +16352,6 @@
 {"word":"arenda","description":"Subst., f. — veraltet: Pachtvertrag, Pachtrecht","base":null,"source":"community","verified_by":"moderator"}
 {"word":"arenden","description":"Pl. von Arenda","base":"arenda","source":"community","verified_by":"moderator"}
 {"word":"arenen","description":"Pl. von Arena","base":"arena","source":"community","verified_by":"moderator"}
-{"word":"arenga","description":"Subst. (Bot.) — Gattung der Palmengewächse (Zuckerpalme)","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"arenit","description":"Subst. (Geol.) — Sandstein, klastisches Sedimentgestein","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"arens","description":null,"base":"arene","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"areola","description":"Subst. (Med., Biol.) — kleine Fläche, z.B. Brustwarzenhof","base":null,"corpus_sources":["wiktionary","wikipedia","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -32842,6 +32841,8 @@
 {"word":"besonderen","description":"deklinierte Form von besondere","base":"besondere","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"besonderer","description":"deklinierte Form von besondere","base":"besondere","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"besonderes","description":"deklinierte Form von besondere","base":"besondere","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"besonderheit","description":"Subst., f. — besonderes, charakteristisches Merkmal; Eigenart","base":null,"source":"community","verified_by":"moderator"}
+{"word":"besonderheiten","description":"Pl. von Besonderheit","base":"besonderheit","source":"community","verified_by":"moderator"}
 {"word":"besondern","description":"Verb — (veraltet) unterscheiden, auszeichnen","base":null,"corpus_sources":["gutenberg","wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"besonders","description":"Adverb — in besonderer Weise, sehr","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"besondre","description":"Adjektiv — Deklinierte Form von besonder (veraltet) mit e-Tilgung","base":"besonder","corpus_sources":["gutenberg","kaikki_forms"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -94421,7 +94422,6 @@
 {"word":"groschens","description":"Genitiv Singular von Groschen","base":"groschen","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"grosches","description":"Genitiv Singular von Grosche","base":"grosche","corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"groselle","description":"Subst., Fem. — regional für Stachelbeere","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
-{"word":"groser","description":"Adj. — Komparativ von groß (veraltete Schreibweise)","base":"groß","corpus_sources":["gutenberg","wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"groses","description":"Subst., Neutr. — Genitiv Singular von Gros","base":"gros","corpus_sources":["gutenberg"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"grossart","description":"Adj. — hervorragend, bewundernswert","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"grossbass","description":"Subst. (Musik) — tiefste Bassstimme","base":null,"corpus_sources":[],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -116303,6 +116303,9 @@
 {"word":"kerzchens","description":"Genitiv Singular von Kerzchen","base":"kerzchen","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kerze","description":"Subst. — Stange aus Wachs mit Docht zum Leuchten","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kerzen","description":"Pl. von Kerze; auch Verb (kerzen) — mit Kerzen beleuchten","base":"kerze","corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"kerzenschein","description":"Subst., m. — Licht, das von einer oder mehreren brennenden Kerzen ausgeht","base":null,"source":"community","verified_by":"moderator"}
+{"word":"kerzenscheines","description":"Gen. Sg. von Kerzenschein","base":"kerzenschein","source":"community","verified_by":"moderator"}
+{"word":"kerzenscheins","description":"Gen. Sg. von Kerzenschein","base":"kerzenschein","source":"community","verified_by":"moderator"}
 {"word":"kerzenuhr","description":"Subst. — historische Zeitmessung mittels abbrennender Kerze","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kescher","description":"Subst. (m.) — Netz zum Fischfang oder zum Auffangen von Insekten","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"keschere","description":null,"base":"kescher","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
@@ -148879,6 +148882,12 @@
 {"word":"nikkels","description":"Pl. von Nikkel (veraltet, regional) — Nickel","base":"nikkel","corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"nikolait","description":"Subst. — Anhänger einer frühchristlichen Sekte","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"nikolaiten","description":"Genitiv Singular, Plural von Nikolait","base":"nikolait","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"nikolaus","description":"Subst., m. — 1. katholischer Heiliger 2. männlicher Vorname","base":"klos","source":"community","verified_by":"moderator"}
+{"word":"nikolauses","description":"Gen. Sg. von Nikolaus","base":"nikolaus","source":"community","verified_by":"moderator"}
+{"word":"nikolaustag","description":"Subst., m. — Gedenktag des heiligen Nikolaus am 6. Dezember","base":null,"source":"community","verified_by":"moderator"}
+{"word":"nikolaustage","description":"Pl. von Nikolaustag","base":"nikolaustag","source":"community","verified_by":"moderator"}
+{"word":"nikolaustages","description":"Gen. Sg. von Nikolaustag","base":"nikolaustag","source":"community","verified_by":"moderator"}
+{"word":"nikolaustags","description":"Gen. Sg. von Nikolaustag","base":"nikolaustag","source":"community","verified_by":"moderator"}
 {"word":"nikoläuse","description":"Pl. von Nikolaus","base":"nikolaus","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"nikotin","description":"Subst. (n.) — giftiger, farbloser Wirkstoff der Tabakpflanze","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"nikotine","description":"Deklinierte Form von Nikotin (Dativ Singular)","base":"nikotin","corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -168119,7 +168128,6 @@
 {"word":"reiskäfer","description":"Subst. — Vorratsschädling, der u.a. Reis befällt","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"reiskörner","description":"Nominativ/Genitiv/Akkusativ Plural von Reiskorn","base":"reiskorn","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"reiskörnern","description":"Dativ Plural von Reiskorn","base":"reiskorn","source":"morphology","verified_by":"wiktionary-de"}
-{"word":"reisling","description":"Subst. — Weißweinrebe bzw. daraus gekelterter Wein","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"reismalz","description":"Subst. — aus Reis hergestelltes Malz (z.B. für Bier)","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"reismarkt","description":"Subst. — Markt, auf dem Reis gehandelt wird","base":null,"corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"reismehl","description":"Subst. — aus Reis gemahlenes Mehl","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -176009,6 +176017,14 @@
 {"word":"saxophonen","description":"Dativ Plural von Saxophon","base":"saxophon","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"saxophons","description":"Genitiv Singular von Saxophon","base":"saxophon","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sayonara","description":"Interjektion — japanisches Abschiedswort, im Deutschen als Stichwort verzeichnet","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"sazerdotal","description":"Adj. — (bildungsspr.) priesterlich, das Priestertum betreffend","base":null,"source":"community","verified_by":"moderator"}
+{"word":"sazerdotale","description":"flekt. Form von sazerdotal","base":"sazerdotal","source":"community","verified_by":"moderator"}
+{"word":"sazerdotalem","description":"flekt. Form von sazerdotal","base":"sazerdotal","source":"community","verified_by":"moderator"}
+{"word":"sazerdotalen","description":"flekt. Form von sazerdotal","base":"sazerdotal","source":"community","verified_by":"moderator"}
+{"word":"sazerdotaler","description":"flekt. Form von sazerdotal","base":"sazerdotal","source":"community","verified_by":"moderator"}
+{"word":"sazerdotales","description":"flekt. Form von sazerdotal","base":"sazerdotal","source":"community","verified_by":"moderator"}
+{"word":"sazerdotium","description":"Subst., n. — 1. Priestertum 2. im Mittelalter die päpstliche Gewalt","base":null,"source":"community","verified_by":"moderator"}
+{"word":"sazerdotiums","description":"Gen. Sg. von Sazerdotium","base":"sazerdotium","source":"community","verified_by":"moderator"}
 {"word":"saß","description":"Verb — Prät. von sitzen","base":null,"source":"community","verified_by":"moderator"}
 {"word":"saßen","description":null,"base":"sassen","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"saßest","description":null,"base":"sassest","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
@@ -188210,6 +188226,10 @@
 {"word":"spotten","description":"Verb — sich über jemanden/etwas lustig machen, verhöhnen","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"spottend","description":"Partizip I von spotten — höhnend","base":"spotten","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"spottende","description":"Deklinierte Form des Partizips I (spottend)","base":"spotten","corpus_sources":["wiktionary","hunspell","gutenberg"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"spottendem","description":"dekl. Part. I von spotten","base":"spotten","source":"community","verified_by":"moderator"}
+{"word":"spottenden","description":"flekt. Form von spottend (Part. I von spotten)","base":"spotten","source":"community","verified_by":"moderator"}
+{"word":"spottender","description":"flekt. Form von spottend (Part. I von spotten)","base":"spotten","source":"community","verified_by":"moderator"}
+{"word":"spottendes","description":"flekt. Form von spottend (Part. I von spotten), Nom./Akk. Sg. n.","base":"spotten","source":"community","verified_by":"moderator"}
 {"word":"spottens","description":"Substantivierter Infinitiv Genitiv — des Spottens","base":"spotten","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"spotter","description":"Subst. — jemand, der spottet; Person, die etwas beobachtet (z.B. Vogelspotter)","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"spottes","description":"Genitiv Singular von Spott","base":"spott","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -188217,6 +188237,7 @@
 {"word":"spottet","description":"3. Person Singular Indikativ Präsens von spotten","base":"spotten","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"spottete","description":"1./3. Person Singular Präteritum von spotten","base":"spotten","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"spotteten","description":"1./3. Person Plural Präteritum von spotten","base":"spotten","corpus_sources":["wiktionary","hunspell","gutenberg"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"spottetest","description":"2. Pers. Sg. Prät. von spotten","base":"spotten","source":"community","verified_by":"moderator"}
 {"word":"spottetet","description":"2. Person Plural Präteritum von spotten","base":"spotten","corpus_sources":["wiktionary","hunspell"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"spottlied","description":"Subst., Neutr. — Lied, das sich über jemanden oder etwas lustig macht","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"spottliede","description":"Dativ Singular von Spottlied","base":"spottlied","source":"morphology","verified_by":"wiktionary-de"}
@@ -191627,6 +191648,7 @@
 {"word":"stomas","description":null,"base":"stoma","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"stomata","description":"Pl. von Stoma — Spaltöffnungen bei Pflanzen","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"stomp","description":"Subst. (Musik) — stampfender Rhythmus, Tanz","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"stoned","description":"Adj. — (nur prädikativ) unter Drogeneinfluss stehend, besonders nach Haschisch- oder Marihuanakonsum","base":null,"source":"community","verified_by":"moderator"}
 {"word":"stop","description":"Interjektion — Kommando zum Anhalten","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"stopf","description":"Imperativ Singular von stopfen (z.B. ein Loch stopfen)","base":"stopfen","corpus_sources":["wiktionary","gutenberg","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"stopfe","description":"Verb — 1./3. Person Singular Konjunktiv I oder umgangssprachlich Indikativ Präsens von stopfen","base":"stopfen","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -238129,7 +238151,6 @@
 {"word":"öffnungs","description":"Genitiv Singular von Öffnung","base":"öffnung","corpus_sources":["hunspell","gutenberg"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"öffters","description":"Adv. (veraltet, landschaftl.) — öfter, mehrmals","base":null,"corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"öflein","description":null,"base":"ofen","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"öfnet","description":"3. Person Sg. Präsens von öffnen","base":"öffnen","corpus_sources":["gutenberg"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"öfter","description":"Adv. — Komparativ von oft; mehrmals, wiederholt","base":"oft","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"öftere","description":"Deklinierte Form des Komparativs von oft","base":"oft","corpus_sources":["hunspell","gutenberg"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"öfterem","description":"Deklinierte Form des Komparativs von oft (Dativ Singular Mask./Neut.)","base":"oft","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
