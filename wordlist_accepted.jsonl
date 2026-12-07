@@ -10107,6 +10107,10 @@
 {"word":"anangeln","description":"Verb — zum ersten Mal in der Saison gemeinsam angeln","base":null,"corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"anangelnd","description":"Verb — Partizip I von anangeln","base":"anangeln","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"anangelnde","description":"dekl. Part. I von anangeln","base":"anangeln","source":"community","verified_by":"moderator"}
+{"word":"anangelndem","description":"dekl. Part. I von anangeln","base":"anangeln","source":"community","verified_by":"moderator"}
+{"word":"anangelnden","description":"dekl. Part. I von anangeln","base":"anangeln","source":"community","verified_by":"moderator"}
+{"word":"anangelnder","description":"dekl. Part. I von anangeln","base":"anangeln","source":"community","verified_by":"moderator"}
+{"word":"anangelndes","description":"dekl. Part. I von anangeln","base":"anangeln","source":"community","verified_by":"moderator"}
 {"word":"anangelns","description":"Gen. Sg. des subst. Infinitivs von anangeln","base":"anangeln","source":"community","verified_by":"moderator"}
 {"word":"anangelst","description":"Verb — 2. Person Singular Indikativ Präsens von anangeln","base":"anangeln","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"anangelt","description":"Verb — 3. Person Singular Indikativ Präsens von anangeln","base":"anangeln","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -43467,8 +43471,8 @@
 {"word":"camera","description":"Subst. — Fotoapparat, Filmkamera; (veraltet) Gerichtssaal","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"camgirl","description":"Subst. (ugs.) — Frau, die sich vor einer Webcam zeigt","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"camgirls","description":"Pl. von Camgirl","base":"camgirl","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
-{"word":"camion","description":"Subst. (schweiz., süddt.) — Lastkraftwagen, LKW","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
-{"word":"camions","description":"Pl. von Camion","base":"camion","corpus_sources":["wiktionary","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"camion","description":"Subst., m. — (schweiz.) Lastkraftwagen, LKW","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"camions","description":"Pl. von Camion (LKW)","base":"camion","corpus_sources":["wiktionary","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"camorra","description":"Subst. — italienische Geheim- und Verbrechergesellschaft","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"camouflet","description":"Subst. — 1. Militär: unterirdische Sprengung. 2. übertragen: scharfe Zurückweisung","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"camp","description":"Subst. (ugs., engl. Lehnwort) — Lager, Zeltplatz; (Sport) Trainingslager","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -58192,7 +58196,6 @@
 {"word":"eiskellern","description":"Dativ Plural von Eiskeller","base":"eiskeller","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"eiskellers","description":"Genitiv Singular von Eiskeller","base":"eiskeller","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"eiskern","description":"Subst. — Bohrkern aus Eis (z.B. aus Gletschern)","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"eiskiste","description":"Subst. — Kiste zur Aufbewahrung oder zum Transport von Eis","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"eisklar","description":"Adj. — (von Gewässern) frei von Eis, eisfrei","base":null,"corpus_sources":["gutenberg"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"eisklasse","description":"Subst. — Klassifizierung der Eisverhältnisse für Schiffe","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"eisklotz","description":"Subst. — großer, massiver Block aus Eis","base":null,"corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -79361,6 +79364,7 @@
 {"word":"gartners","description":"Subst. — Genitiv Singular von Gartner (veraltet für Gärtner)","base":"gartner","corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"garuda","description":"Subst. — mythischer Vogel im Hinduismus und Buddhismus","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"garung","description":"Subst., f. — (Metallurgie) Metall reinigen, um es gießfertig zu machen","base":null,"source":"community","verified_by":"moderator"}
+{"word":"garungen","description":"Pl. von Garung (Metallreinigung)","base":"garung","source":"community","verified_by":"moderator"}
 {"word":"garve","description":"Subst. (veraltet, landschaftl.) — Garbenbündel, Getreidegarbe","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gas","description":"Subst. (n.) — Aggregatzustand; brennbares Gemisch","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gasanlage","description":"Subst. — technische Einrichtung zur Gasversorgung","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -112767,7 +112771,7 @@
 {"word":"juwelieren","description":"Dativ Plural von Juwelier","base":"juwelier","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"juweliers","description":"Genitiv Singular von Juwelier","base":"juwelier","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"juwels","description":null,"base":"juwel","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"jux","description":"Subst. (ugs.) — Scherz, Spaß","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"jux","description":"Subst., m. — Scherz, Spaß","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"juxe","description":"Pl. von Jux","base":"jux","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"juxen","description":"Verb (ugs.) — scherzen, Spaß machen","base":null,"corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"juxend","description":null,"base":"gejuxt","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
@@ -112776,7 +112780,7 @@
 {"word":"juxenden","description":"dekl. Part. I von juxen","base":"juxen","source":"community","verified_by":"moderator"}
 {"word":"juxender","description":"dekl. Part. I von juxen","base":"juxen","source":"community","verified_by":"moderator"}
 {"word":"juxendes","description":"dekl. Part. I von juxen","base":"juxen","source":"community","verified_by":"moderator"}
-{"word":"juxens","description":"Gen. Sg. von Jux","base":"jux","source":"community","verified_by":"moderator"}
+{"word":"juxens","description":"Gen. Sg. des subst. Infinitivs von juxen","base":"juxen","source":"community","verified_by":"moderator"}
 {"word":"juxes","description":"Genitiv Singular von Jux","base":"jux","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"juxest","description":"Konj. I, 2. Pers. Sg. von juxen","base":"juxen","source":"community","verified_by":"moderator"}
 {"word":"juxet","description":null,"base":"gejuxt","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
