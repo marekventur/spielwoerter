@@ -43274,7 +43274,7 @@
 {"word":"büttner","description":"Subst. (veraltet) — Böttcher, Fassbinder","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"büttnern","description":"Verb — die Tätigkeit eines Böttchers ausüben","base":null,"corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"büttners","description":"Genitiv Singular von Büttner","base":"büttner","corpus_sources":["wiktionary","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"bütz","description":"Subst. (rhein., süddt.) — Kuss","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"bütz","description":"Imper. Sg. von bützen (küssen)","base":"bützen","corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"bütze","description":"1. Pers. Sg. Präs. von bützen","base":"bützen","source":"community","verified_by":"moderator"}
 {"word":"bützen","description":"Verb — (landschaftl., bes. rheinisch) küssen, einen Kuss geben","base":"buetzen","source":"community","verified_by":"moderator"}
 {"word":"bützend","description":"Part. I von bützen","base":"bützen","source":"community","verified_by":"moderator"}
@@ -71417,6 +71417,7 @@
 {"word":"fickern","description":null,"base":"ficker","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"fickers","description":null,"base":"ficker","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"fickest","description":"Verb — 2. Person Singular Konjunktiv I von ficken","base":"ficken","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"ficket","description":"2. Pers. Pl. Konj. I von ficken","base":"ficken","source":"community","verified_by":"moderator"}
 {"word":"fickrig","description":null,"base":"fickerig","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"fickrige","description":null,"base":"fickerig","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"fickrigem","description":"Deklinierte Form von fickrig","base":"fickrig","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
