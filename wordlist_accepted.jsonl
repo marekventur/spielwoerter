@@ -75871,7 +75871,9 @@
 {"word":"freiräume","description":"1. Person Singular Konjunktiv I von freiräumen. 2. Imperativ Singular von freiräumen","base":"freiräumen","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"freiräumen","description":"Dativ Plural von Freiraum","base":"freiraum","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"freiräumt","description":"3. Person Singular Indikativ Präsens von freiräumen. Partizip II von freiräumen","base":"freiräumen","corpus_sources":["wiktionary","hunspell"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"freisasse","description":"Subst. (hist.) — freier Bauer, Grundbesitzer ohne Lehnspflicht","base":null,"corpus_sources":["hunspell","wikipedia"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"freisass","description":"Subst., m. — (historisch) Bauer, der von bestimmten Abgaben befreit ist","base":null,"source":"community","verified_by":"moderator"}
+{"word":"freisasse","description":"Subst., m. — (historisch) Bauer, der von bestimmten Abgaben befreit ist","base":null,"corpus_sources":["hunspell","wikipedia"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"freisassen","description":"Gen., Dat., Akk. Sg. und Pl. von Freisass","base":"freisass","source":"community","verified_by":"moderator"}
 {"word":"freischar","description":"Subst. (hist., veraltet) — Freikorps, Freischar","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"freischaren","description":"Plural von Freischar","base":"freischar","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"freisetze","description":"Verb — 1. Person Singular Konjunktiv I von freisetzen","base":"freisetzen","corpus_sources":["wiktionary","hunspell","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -86557,6 +86559,10 @@
 {"word":"gepicktes","description":"Partizip II von picken, dekliniert (Nominativ/Akkusativ Singular Neutrum)","base":"picken","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gepiekst","description":"Partizip II von pieksen (ugs. für stechen, piksen)","base":"pieksen","corpus_sources":["wiktionary","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gepiekste","description":"Partizip II von pieksen, adjektivisch dekliniert","base":"pieksen","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"gepiekstem","description":"dekl. Part. II von pieksen","base":"pieksen","source":"community","verified_by":"moderator"}
+{"word":"gepieksten","description":"dekl. Part. II von pieksen","base":"pieksen","source":"community","verified_by":"moderator"}
+{"word":"gepiekster","description":"dekl. Part. II von pieksen","base":"pieksen","source":"community","verified_by":"moderator"}
+{"word":"gepiekstes","description":"dekl. Part. II von pieksen","base":"pieksen","source":"community","verified_by":"moderator"}
 {"word":"gepiekt","description":"Partizip II von pieken","base":"pieken","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gepiekte","description":"Partizip II von pieken, adjektivisch dekliniert","base":"pieken","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gepiektem","description":"Partizip II von pieken, adjektivisch dekliniert (Dativ)","base":"pieken","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -86578,8 +86584,13 @@
 {"word":"gepiercte","description":"Partizip II von piercen, dekliniert (z.B. die gepiercte Nase)","base":"piercen","corpus_sources":["wiktionary","hunspell"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gepiesackt","description":"Partizip II von piesacken","base":"piesacken","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"gepieselt","description":"Partizip II von pieseln (ugs. für: leicht regnen)","base":"pieseln","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"gepikst","description":null,"base":"pieksen","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"gepikt","description":"Partizip II von piken (Fechten: einen Stoß ausführen; Tennis: Ball kurz schlagen)","base":"piken","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"gepikst","description":"Part. II von piksen","base":"piksen","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"gepikste","description":"dekl. Part. II von piksen","base":"piksen","source":"community","verified_by":"moderator"}
+{"word":"gepikstem","description":"dekl. Part. II von piksen","base":"piksen","source":"community","verified_by":"moderator"}
+{"word":"gepiksten","description":"dekl. Part. II von piksen","base":"piksen","source":"community","verified_by":"moderator"}
+{"word":"gepikster","description":"dekl. Part. II von piksen","base":"piksen","source":"community","verified_by":"moderator"}
+{"word":"gepikstes","description":"dekl. Part. II von piksen","base":"piksen","source":"community","verified_by":"moderator"}
+{"word":"gepikt","description":"Part. II von piken","base":"piken","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gepikte","description":"Partizip II von piken (mit Nadel stechen, stoßen), adjektivisch dekliniert","base":"piken","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gepiktem","description":"Partizip II von piken, adjektivisch dekliniert (Dativ Mask./Neutr.)","base":"piken","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gepikten","description":"Partizip II von piken, adjektivisch dekliniert (Gen./Dat./Akk. versch. Kasus)","base":"piken","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -126196,8 +126207,8 @@
 {"word":"kühlkost","description":"Subst. (f.) — Leichte, kühl zu verzehrende Speisen","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kühllager","description":"Subst. (n.) — Lagerraum mit Kühlung","base":null,"corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kühllast","description":"Subst. (f.) — Techn. — Wärmemenge, die einem Raum entzogen werden muss","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"kühlpack","description":"Subst. — Kühlkompresse, Kühlkissen","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
-{"word":"kühlpacks","description":"Subst. — Genitiv Singular oder Nominativ Plural von Kühlpack","base":"kühlpack","corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"kühlpack","description":"Subst., n. — Kühlkompresse, Kühlkissen","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"kühlpacks","description":"Gen. Sg. & Pl. von Kühlpack","base":"kühlpack","corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kühlraum","description":"Subst. — Raum zur Kühlung von Waren","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kühlraume","description":"Dativ Singular von Kühlraum","base":"kühlraum","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kühlraumes","description":"Genitiv Singular von Kühlraum","base":"kühlraum","source":"morphology","verified_by":"wiktionary-de"}
@@ -157696,6 +157707,7 @@
 {"word":"piekenden","description":"Deklinierte Form des Partizips I von pieken (Gen./Dat./Akk. Sg. Fem., alle Pl.-Kasus)","base":"pieken","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"piekender","description":"Genitiv Singular Femininum/Plural oder Nominativ Singular Maskulinum des Partizips I von pieken","base":"pieken","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"piekendes","description":"Nominativ/Akkusativ Singular Neutrum des Partizips I von pieken","base":"pieken","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"piekens","description":"Gen. Sg. des subst. Infinitivs von pieken","base":"pieken","source":"community","verified_by":"moderator"}
 {"word":"piekest","description":"2. Person Singular Konjunktiv I von pieken","base":"pieken","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"pieket","description":"2. Pers. Pl. Konj. I Präs. von pieken","base":"pieken","source":"community","verified_by":"moderator"}
 {"word":"piekfein","description":"Adj. — umgangssprachlich für sehr fein, elegant, tadellos","base":null,"corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -157709,9 +157721,15 @@
 {"word":"pieksen","description":"Verb (ugs.) — leicht stechen, piksen","base":null,"corpus_sources":["wiktionary","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"pieksend","description":"Partizip I von pieksen","base":"pieksen","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"pieksende","description":"Deklinierte Form des Partizips I (pieksend)","base":"pieksen","corpus_sources":["wiktionary","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"pieksendem","description":"dekl. Part. I von pieksen","base":"pieksen","source":"community","verified_by":"moderator"}
+{"word":"pieksenden","description":"dekl. Part. I von pieksen","base":"pieksen","source":"community","verified_by":"moderator"}
+{"word":"pieksender","description":"dekl. Part. I von pieksen","base":"pieksen","source":"community","verified_by":"moderator"}
+{"word":"pieksendes","description":"dekl. Part. I von pieksen","base":"pieksen","source":"community","verified_by":"moderator"}
+{"word":"pieksens","description":"Gen. Sg. des subst. Infinitivs von pieksen","base":"pieksen","source":"community","verified_by":"moderator"}
 {"word":"piekser","description":"Subst. (ugs.) — Person oder Sache, die piekst","base":null,"corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"piekses","description":"Gen. Sg. von Pieks (Stich)","base":"pieks","source":"community","verified_by":"moderator"}
 {"word":"pieksest","description":"2. Person Sg. Konjunktiv I von pieksen","base":"pieksen","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"piekset","description":"dekl. Part. II von pieksen","base":"pieksen","source":"community","verified_by":"moderator"}
 {"word":"pieksig","description":"Adj. — mit kleinen Pieksen versehen; leicht stechend","base":null,"corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"pieksige","description":"Deklinierte Form von pieksig","base":"pieksig","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"pieksigem","description":"Deklinierte Form von pieksig","base":"pieksig","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -157892,13 +157910,17 @@
 {"word":"pikenden","description":"Deklinierte Form des Partizips I (pikend)","base":"piken","corpus_sources":["wiktionary","hunspell"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"pikender","description":"Deklinierte Form des Partizips I (pikend)","base":"piken","corpus_sources":["wiktionary","hunspell"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"pikendes","description":"Deklinierte Form des Partizips I (pikend)","base":"piken","corpus_sources":["wiktionary","hunspell"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"pikens","description":"Gen. Sg. des subst. Infinitivs von piken (stechen)","base":"piken","source":"community","verified_by":"moderator"}
 {"word":"pikes","description":null,"base":"pik","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"piket","description":"Subst. (Sport, Militär) — Posten, Wache; Sperre beim Tennis","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"pikett","description":"Subst. (veraltet) — Posten, Wache; auch im Schach","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"pikette","description":"Subst. (veraltet) — kleine militärische Vorpostenabteilung","base":null,"corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
-{"word":"piketten","description":"Pl. von Pikette","base":"pikette","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
-{"word":"pikettes","description":null,"base":"pikett","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"piketts","description":null,"base":"pikett","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"pikest","description":"Konj. I, 2. Pers. Sg. von piken","base":"piken","source":"community","verified_by":"moderator"}
+{"word":"piket","description":"2. Pers. Pl. Konj. I von piken","base":"piken","corpus_sources":["wiktionary","wikipedia","gutenberg"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"pikett","description":"Subst., n. — 1. (schweiz.) Bereitschaft 2. (schweiz.) in Bereitschaft befindliche Einheit (Militär, Feuerwehr) 2. Kartenspiel","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"pikette","description":"Nom. Pl. von Pikett","base":"pikett","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"piketten","description":"Dat. Pl. von Pikett","base":"pikett","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"pikettes","description":"Gen. Sg. von Pikett","base":"pikett","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"piketts","description":"Gen. Sg. von Pikett","base":"pikett","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"pikettstellung","description":"Subst., f. — (schweiz.) Versetzung in Einsatzbereitschaft, z. B. von Truppen oder Rettungskräften","base":null,"source":"community","verified_by":"moderator"}
+{"word":"pikettstellungen","description":"Pl. von Pikettstellung","base":"pikettstellung","source":"community","verified_by":"moderator"}
 {"word":"pikeur","description":"Subst. — Jockey, Reiter (bes. im Galopprennsport)","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"pikier","description":null,"base":"pikiere","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"pikiere","description":"1. Person Singular Konjunktiv I / Imperativ Singular von pikieren","base":"pikieren","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -157938,7 +157960,7 @@
 {"word":"pikrin","description":"Adj. — in Pikrinsäure (chem. Verbindung)","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"pikrit","description":"Subst. (Mineral.) — basisches Ergussgestein","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"piks","description":"Subst., m. — Pieks; auch Pl. von Pik (Spielkartenfarbe)","base":null,"corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"pikse","description":"Verb (ugs.) — piksen, stechen; 1./3. Person Sg. Konj. I oder Imperativ Sg","base":"piksen","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"pikse","description":"1. & 3. Pers. Sg. Präs. oder Imper. Sg. von piksen","base":"piksen","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"piksen","description":"Verb — leicht mit einer Spitze stechen, zwicken","base":null,"corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"piksend","description":"Partizip I von piksen","base":"piksen","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"piksende","description":"Deklinierte Form des Partizips I (piksend)","base":"piksen","corpus_sources":["wiktionary","hunspell"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -157951,14 +157973,16 @@
 {"word":"pikses","description":"Gen. Sg. von Piks (Stich)","base":"piks","source":"community","verified_by":"moderator"}
 {"word":"piksest","description":"2. Pers. Sg. Konj. I von piksen","base":"piksen","source":"community","verified_by":"moderator"}
 {"word":"pikset","description":null,"base":"pikst","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"pikst","description":"Verb — 2./3. Person Singular Indikativ Präsens von piksen (stechen, zwicken)","base":"piksen","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"pikst","description":"2. & 3. Pers. Sg. Präs. von piksen (stechen)","base":"piksen","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"pikste","description":"Verb — 1./3. Person Singular Präteritum von piksen","base":"piksen","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"piksten","description":"Verb — 1./3. Person Plural Präteritum von piksen","base":"piksen","corpus_sources":["wiktionary","hunspell"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
-{"word":"pikstest","description":"Verb — 2. Person Singular Präteritum von piksen","base":"piksen","corpus_sources":["wiktionary","hunspell"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"pikstest","description":"2. Pers. Sg. Prät. von piksen","base":"piksen","corpus_sources":["wiktionary","hunspell"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"pikstet","description":"Verb — 2. Person Plural Präteritum von piksen","base":"piksen","corpus_sources":["wiktionary","hunspell"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"pikt","description":null,"base":"gepikt","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"pikte","description":null,"base":"gepikt","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"pikten","description":"Pl. sowie Gen., Dat. und Akk. Sg. von Pikte","base":"pikte","source":"community","verified_by":"moderator"}
+{"word":"pikten","description":"1. & 3. Pers. Pl. Prät. von piken","base":"piken","source":"community","verified_by":"moderator"}
+{"word":"piktest","description":"2. Pers. Sg. Prät. von piken","base":"piken","source":"community","verified_by":"moderator"}
+{"word":"piktet","description":"2. Pers. Pl. Prät. von piken","base":"piken","source":"community","verified_by":"moderator"}
 {"word":"piköre","description":null,"base":"pikör","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"pikören","description":null,"base":"pikör","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"pikörs","description":null,"base":"pikör","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
