@@ -45020,7 +45020,9 @@
 {"word":"clubber","description":"Subst. — Person, die häufig in Clubs geht; Clubgänger","base":null,"corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"clubbing","description":"Subst. — das Ausgehen in Nachtclubs; auch Verbalsubstantiv zu clubben","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"clubbings","description":"Pl. von Clubbing","base":"clubbing","corpus_sources":["wiktionary","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"clubchef","description":"Subst. — Leiter eines Clubs oder Vereins","base":null,"corpus_sources":["kaikki_forms","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"clubchef","description":"Subst., m. — 1. (österr.) Fraktionschef 2. Vereinsvorsitzender","base":null,"corpus_sources":["kaikki_forms","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"clubchefin","description":"Subst., f. — 1. (österr.) Fraktionschefin 2. Vereinsvorsitzende","base":null,"source":"community","verified_by":"moderator"}
+{"word":"clubchefinnen","description":"Pl. von Clubchefin","base":"clubchefin","source":"community","verified_by":"moderator"}
 {"word":"clubchefs","description":"Pl. von Clubchef","base":"clubchef","corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"clubhaus","description":"Subst. — Gebäude, das einem Verein/Club als Versammlungsort dient","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"clubhause","description":null,"base":"clubhaus","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
@@ -83912,6 +83914,7 @@
 {"word":"geknöchelt","description":"Partizip II von knöcheln","base":"knöcheln","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"geknöpft","description":"Partizip II von knöpfen","base":"knöpfen","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"geknöpfte","description":"Deklinierte Form des Partizips II von knöpfen","base":"knöpfen","corpus_sources":["wiktionary","hunspell","gutenberg","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"geknört","description":"Part. II von knören","base":"knören","source":"community","verified_by":"moderator"}
 {"word":"geknüllt","description":"Partizip II von knüllen","base":"knüllen","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"geknüllte","description":"Adjektiv — Partizip II von knüllen, dekliniert (z.B. die geknüllte Zeitung)","base":"knüllen","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"geknüpft","description":"Partizip II von knüpfen (z.B. ein Band geknüpft)","base":"knüpfen","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -86223,6 +86226,11 @@
 {"word":"genörgels","description":"Genitiv Singular von Genörgel","base":"genörgel","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"genörgelt","description":"Partizip II von nörgeln","base":"nörgeln","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"genört","description":null,"base":"nörte","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"genörte","description":"dekl. Part. II von nören","base":"nören","source":"community","verified_by":"moderator"}
+{"word":"genörtem","description":"dekl. Part. II von nören","base":"nören","source":"community","verified_by":"moderator"}
+{"word":"genörten","description":"dekl. Part. II von nören","base":"nören","source":"community","verified_by":"moderator"}
+{"word":"genörter","description":"dekl. Part. II von nören","base":"nören","source":"community","verified_by":"moderator"}
+{"word":"genörtes","description":"dekl. Part. II von nören","base":"nören","source":"community","verified_by":"moderator"}
 {"word":"genösse","description":"1./3. Person Sg. Konjunktiv II von genießen","base":"genießen","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"genössen","description":"1./3. Person Pl. Konjunktiv II von genießen","base":"genießen","corpus_sources":["wiktionary","hunspell"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"genössest","description":"2. Person Sg. Konjunktiv II von genießen","base":"genießen","corpus_sources":["wiktionary","hunspell"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
@@ -118756,7 +118764,9 @@
 {"word":"kloße","description":null,"base":"kloss","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"kloßes","description":null,"base":"kloss","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"klub","description":"Subst. (m.) — Verein, Gesellschaft, geselliger Zusammenschluss; alternative Schreibweise von Club","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"klubchef","description":"Subst. (m.) — Leiter, Vorsitzender eines Klubs/Vereins","base":null,"corpus_sources":["wiktionary","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"klubchef","description":"Subst., m. — 1. (österr.) Fraktionschef 2. Vereinsvorsitzender","base":null,"corpus_sources":["wiktionary","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"klubchefin","description":"Subst., f. — 1. (österr.) Fraktionschefin 2. Vereinsvorsitzende","base":null,"source":"community","verified_by":"moderator"}
+{"word":"klubchefinnen","description":"Pl. von Klubchefin","base":"klubchefin","source":"community","verified_by":"moderator"}
 {"word":"klubchefs","description":"Pl. von Klubchef; Genitiv Singular von Klubchef","base":"klubchef","corpus_sources":["wiktionary","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"klubhaus","description":"Subst. — Gebäude, das einem Klub als Versammlungsort dient","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"klubhause","description":null,"base":"clubhaus","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
@@ -119956,8 +119966,26 @@
 {"word":"knöpftest","description":"2. Person Singular Präteritum von knöpfen","base":"knöpfen","corpus_sources":["wiktionary","hunspell"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"knöpftet","description":"2. Person Plural Präteritum von knöpfen","base":"knöpfen","corpus_sources":["wiktionary","hunspell"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"knöppel","description":"Subst. (ugs., regional) — Knüppel, Stock; auch für einen dicken Knopf","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"knör","description":"Imperativ Sg. von knören","base":"knören","source":"community","verified_by":"moderator"}
+{"word":"knöre","description":"1. Pers. Sg. Präs. von knören","base":"knören","source":"community","verified_by":"moderator"}
+{"word":"knören","description":"Verb — leise röhren","base":null,"source":"community","verified_by":"moderator"}
+{"word":"knörend","description":"Part. I von knören","base":"knören","source":"community","verified_by":"moderator"}
+{"word":"knörende","description":"dekl. Part. I von knören","base":"knören","source":"community","verified_by":"moderator"}
+{"word":"knörendem","description":"dekl. Part. I von knören","base":"knören","source":"community","verified_by":"moderator"}
+{"word":"knörenden","description":"dekl. Part. I von knören","base":"knören","source":"community","verified_by":"moderator"}
+{"word":"knörender","description":"dekl. Part. I von knören","base":"knören","source":"community","verified_by":"moderator"}
+{"word":"knörendes","description":"dekl. Part. I von knören","base":"knören","source":"community","verified_by":"moderator"}
+{"word":"knörens","description":"Gen. Sg. des subst. Infinitivs von knören","base":"knören","source":"community","verified_by":"moderator"}
+{"word":"knörest","description":"Konj. I, 2. Pers. Sg. von knören","base":"knören","source":"community","verified_by":"moderator"}
+{"word":"knöret","description":"Konj. I, 2. Pers. Pl. von knören","base":"knören","source":"community","verified_by":"moderator"}
 {"word":"knörr","description":null,"base":"knorr","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"knörrlein","description":null,"base":"knorr","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"knörst","description":"2. Pers. Sg. Präs. von knören","base":"knören","source":"community","verified_by":"moderator"}
+{"word":"knört","description":"3. Pers. Sg. / 2. Pers. Pl. Präs. von knören","base":"knören","source":"community","verified_by":"moderator"}
+{"word":"knörte","description":"1. & 3. Pers. Sg. Prät. von knören","base":"knören","source":"community","verified_by":"moderator"}
+{"word":"knörten","description":"1. & 3. Pers. Pl. Prät. von knören","base":"knören","source":"community","verified_by":"moderator"}
+{"word":"knörtest","description":"2. Pers. Sg. Prät. von knören","base":"knören","source":"community","verified_by":"moderator"}
+{"word":"knörtet","description":"2. Pers. Pl. Prät. von knören","base":"knören","source":"community","verified_by":"moderator"}
 {"word":"knöschen","description":"Subst. (ugs.) — Koseform für Knöchel oder kleines Knöchelchen","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"knötchen","description":"Subst. (Diminutiv) — kleines Knötchen, kleine Verdickung","base":null,"corpus_sources":["hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"knötchens","description":"Genitiv Singular von Knötchen","base":"knötchen","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -129881,6 +129909,11 @@
 {"word":"leihweise","description":"Adv. — durch Leihen, als Leihgabe","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"leihwägen","description":null,"base":"leihwagen","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"leihzeit","description":"Subst. — Zeitdauer einer Ausleihe","base":null,"corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"leik","description":"Subst., n. — Tauwerk als Segeleinfassung; Liek","base":null,"source":"community","verified_by":"moderator"}
+{"word":"leike","description":"Dat. Sg. von Leik (Tauwerk)","base":"leik","source":"community","verified_by":"moderator"}
+{"word":"leiken","description":"Pl. von Leik (Tauwerk)","base":"leik","source":"community","verified_by":"moderator"}
+{"word":"leikes","description":"Gen. Sg. von Leik (Tauwerk)","base":null,"source":"community","verified_by":"moderator"}
+{"word":"leiks","description":"Gen. Sg. von Leik","base":"leik","source":"community","verified_by":"moderator"}
 {"word":"leim","description":"Subst. — klebrige Masse zum Verbinden","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"leimartig","description":"Adj. — die Beschaffenheit von Leim habend","base":null,"corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"leime","description":"Verb — 1./3. Person Sg. Konj. I von leimen; Subst. — Pl. von Leim","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -131258,6 +131291,11 @@
 {"word":"liehet","description":"2. Person Plural Konjunktiv II von leihen","base":"leihen","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"liehst","description":"Präteritum, 2. Person Singular von leihen","base":"leihen","corpus_sources":["wiktionary","hunspell"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"lieht","description":"2. Pers. Pl. Prät. von leihen","base":"leihen","source":"community","verified_by":"moderator"}
+{"word":"liek","description":"Subst., n. — Tauwerk als Segeleinfassung; Leik","base":null,"source":"community","verified_by":"moderator"}
+{"word":"lieke","description":"Dat. Sg. von Liek (Tauwerk)","base":"liek","source":"community","verified_by":"moderator"}
+{"word":"lieken","description":"Pl. von Liek  (Tauwerk)","base":"liek","source":"community","verified_by":"moderator"}
+{"word":"liekes","description":"Gen. Sg. von Liek (Tauwerk)","base":"liek","source":"community","verified_by":"moderator"}
+{"word":"lieks","description":"Gen. Sg. von Liek (Tauwerk)","base":"liek","source":"community","verified_by":"moderator"}
 {"word":"lien","description":"Subs. maskulin - medizinisch Milz","base":"lien","corpus_sources":["wiktionary","wikipedia","gutenberg","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"lienes","description":"Gen. von Lien","base":"lien","source":"community","verified_by":"moderator"}
 {"word":"lienzer","description":"Subst. — Einwohner von Lienz (Österreich)","base":null,"corpus_sources":["hunspell","wortschatz"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
@@ -150568,6 +150606,14 @@
 {"word":"nöre","description":null,"base":"nörte","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"nören","description":null,"base":"nörte","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"nörend","description":null,"base":"nörte","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"nörende","description":"dekl. Part. I von nören","base":"nören","source":"community","verified_by":"moderator"}
+{"word":"nörendem","description":"dekl. Part. I von nören","base":"nören","source":"community","verified_by":"moderator"}
+{"word":"nörenden","description":"dekl. Part. I von nören","base":"nören","source":"community","verified_by":"moderator"}
+{"word":"nörender","description":"dekl. Part. I von nören","base":"nören","source":"community","verified_by":"moderator"}
+{"word":"nörendes","description":"dekl. Part. I von nören","base":"nören","source":"community","verified_by":"moderator"}
+{"word":"nörens","description":"Gen. Sg. des subst. Infinitivs von nören","base":"nören","source":"community","verified_by":"moderator"}
+{"word":"nörest","description":"Konj. I, 2. Pers. Sg. von nören","base":"nören","source":"community","verified_by":"moderator"}
+{"word":"nöret","description":"Konj. I, 2. Pers. Pl. von nören","base":"nören","source":"community","verified_by":"moderator"}
 {"word":"nörgel","description":"Verb — Imperativ Singular von nörgeln","base":"nörgeln","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"nörgele","description":"Verb — 1./3. Person Singular Konjunktiv I von nörgeln","base":"nörgeln","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"nörgelei","description":"Subst. (f.) — anhaltendes, kleinliches Nörgeln","base":null,"corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -177467,6 +177513,8 @@
 {"word":"schinke","description":"Subst. (landsch., veraltet) — Schinken","base":"schinken","corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"schinken","description":"Subst. — gepökelter und geräucherter Oberschenkel vom Schwein","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"schinkens","description":"Genitiv Singular von Schinken","base":"schinken","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"schinn","description":"Subst., m. — (norddt.) Kopfschuppe, meist im Pl.","base":null,"source":"community","verified_by":"moderator"}
+{"word":"schinns","description":"Gen. Sg. von Schinn","base":"schinn","source":"community","verified_by":"moderator"}
 {"word":"schipass","description":null,"base":"pass","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"schipiste","description":null,"base":"skipiste","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"schipmann","description":null,"base":"schiffer","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
@@ -228011,7 +228059,7 @@
 {"word":"wojwoda","description":"Subst. (hist.) — alternative Schreibweise von Wojewode","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"wojwode","description":"Subst. (hist.) — alternative Schreibweise von Wojewode","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"wok","description":"Subst. — asiatische Bratpfanne","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"woke","description":"Adj. (ugs., aus dem Engl.) — politisch wach, sensibel für soziale Ungerechtigkeit","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"woke","description":"Adj. — politisch wach, engagiert gegen Ungerechtigkeiten","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"wokem","description":null,"base":"woke","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"woken","description":null,"base":"woke","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"woker","description":null,"base":"woke","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
