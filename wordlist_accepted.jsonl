@@ -58193,11 +58193,6 @@
 {"word":"eiskarten","description":"Pl. von Eiskarte","base":"eiskarte","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"eiskasten","description":"Subst., m. — Kasten zur Kühlung mit Eis; alter Kühlschrank","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"eiskastens","description":"Genitiv Singular von Eiskasten","base":"eiskasten","source":"morphology","verified_by":"wiktionary-de"}
-{"word":"eiskeil","description":"Subst., m. — Keil aus Eis; Werkzeug/Element in der Glaziologie","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"eiskeile","description":"Pl. von Eiskeil","base":"eiskeil","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"eiskeilen","description":null,"base":"eiskeil","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"eiskeiles","description":null,"base":"eiskeil","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"eiskeils","description":null,"base":"eiskeil","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"eiskeller","description":"Subst. — Kellerraum zur Aufbewahrung von Eis oder zur Kühlung","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"eiskellern","description":"Dativ Plural von Eiskeller","base":"eiskeller","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"eiskellers","description":"Genitiv Singular von Eiskeller","base":"eiskeller","source":"morphology","verified_by":"wiktionary-de"}
@@ -108013,7 +108008,9 @@
 {"word":"hücheln","description":"Verb (landsch., bes. südd.) — heucheln, vortäuschen","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"hüchelten","description":"1./3. Person Plural Präteritum von hücheln","base":"hücheln","corpus_sources":["gutenberg"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"hüf","description":"Interjektion- Zuruf (des Fuhrmanns) für „Zurück“","base":null,"corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"curated","verified_by":"manual"}
-{"word":"hüfen","description":null,"base":"gehuft","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"hüfen","description":"Verb — das Rückwärtsgehen eines Huftiers (auf den Ruf des Fuhrmanss hin)","base":null,"corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"hüfendem","description":"dekl. Part. I von hüfen (zurückgehen)","base":"hüfen","source":"community","verified_by":"moderator"}
+{"word":"hüfest","description":"2. Pers. Sg. Konj. I von hüfen (rückwärtsgehen)","base":"hüfen","source":"community","verified_by":"moderator"}
 {"word":"hüfnern","description":null,"base":"hufner","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"hüfners","description":null,"base":"hufner","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"hüftbein","description":"Subst. (Anat.) — Knochen der Hüfte","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -108029,6 +108026,7 @@
 {"word":"hüftbreites","description":"deklinierte Form von hüftbreit","base":"hüftbreit","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"hüfte","description":"Subst. — Körperteil zwischen Rumpf und Oberschenkel","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"hüften","description":"Pl. von Hüfte","base":"hüfte","corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"hüftest","description":"2. Pers. Sg. Prät. von hüfen (rückwärtsgehen)","base":"hüfen","source":"community","verified_by":"moderator"}
 {"word":"hüftgold","description":"Subst. (ugs.) — Fettpolster an den Hüften","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"hüftgolde","description":"Dativ Singular von Hüftgold","base":"hüftgold","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"hüftgoldes","description":"Genitiv Singular von Hüftgold","base":"hüftgold","source":"morphology","verified_by":"wiktionary-de"}
@@ -110482,6 +110480,8 @@
 {"word":"ions","description":"Genitiv Singular von Ion","base":"ion","corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"iota","description":"Subst. — neunter Buchstabe des griechischen Alphabets","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"iotas","description":"Pl. von Iota — der neunte Buchstabe des griechischen Alphabets","base":"iota","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"iphone","description":"Subst., n. — Smartphone der Firma Apple","base":null,"source":"community","verified_by":"moderator"}
+{"word":"iphones","description":"Pl. und Gen. Sg. von iPhone","base":"iphone","source":"community","verified_by":"moderator"}
 {"word":"ippig","description":"Adj. (ugs., regional) — üppig, reichlich, kräftig","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"iraker","description":"Subst. — Einwohner des Irak","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"irakere","description":"Deklinierte Form von Iraker (z.B. Akk. Sg., Dat. Sg. mit -e)","base":"iraker","corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
