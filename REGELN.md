@@ -79,6 +79,7 @@ Da die Regeln für die Beugung von Eigennamen, Vor- und Familiennamen in den Scr
 **Plural männlicher Eigennamen und Vornamen**
 
 - Endung auf Konsonant (außer -s und -r): Plural mit -e und umgangssprachlich auch mit -s. Beispiele: Bernd, die Bernde und die Bernds; Karl, die Karle und die Karls.
+- Endung auf -r: Plural umgangssprachlich mit -s. Beispiele: Peter, die Peters; Holger, die Holgers; Frieder, die Frieders.
 - Endung auf Vokal und -y: Plural mit -s. Beispiele: Benno, die Bennos; Jimmy, die Jimmys.
 - Endung auf -s: Plural auch mit -se. Beispiele: Andreas, die Andreasse; Thomas, die Thomasse.
 
@@ -86,7 +87,7 @@ Da die Regeln für die Beugung von Eigennamen, Vor- und Familiennamen in den Scr
 
 - Endung auf -e: Plural mit -n. Beispiel: Grete, die Greten.
 - Endung auf Konsonant (außer -s): Plural mit -en oder -s. Beispiel: Margit, die Margiten und die Margits.
-- Endung auf -s: im Plural unverändert. Beispiel: Doris, die Doris.
+- Endung auf -s: im Plural unverändert. Beispiel: Doris, die Doris; Agnes, die Agnes; Iris, die Iris.
 - Endung auf -a, -o, -i, -y oder Umlaut bzw. Trema: Plural mit -s. Beispiele: Anna, die Annas; Mary, die Marys; Chloe, die Chloes.
 
 **Plural von Familiennamen**
