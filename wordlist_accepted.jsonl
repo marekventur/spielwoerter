@@ -41478,7 +41478,6 @@
 {"word":"buchwörter","description":"Nominativ/Genitiv/Akkusativ Plural von Buchwort","base":"buchwort","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"buchwörtern","description":"Dativ Plural von Buchwort","base":"buchwort","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"buckaroo","description":"Subst. (engl. Lehnwort) — Cowboy","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"bucke","description":"Verb (ugs./regional) — sich bücken, sich ducken","base":"bucken","corpus_sources":["wiktionary","wikipedia","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"buckel","description":"Subst. (ugs.) — Rücken, Erhebung; auch: Buckel (Höcker)","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"buckele","description":"Verb (ugs./regional) — sich bücken, sich ducken; 1. Person Sg. Konj. I oder Imperativ Sg","base":"buckeln","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"buckelig","description":"Adj. — mit Buckeln, uneben, holprig","base":null,"corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -41501,7 +41500,6 @@
 {"word":"buckelwalen","description":"Dativ Plural von Buckelwal","base":"buckelwal","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"buckelwales","description":"Genitiv Singular von Buckelwal","base":"buckelwal","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"buckelwals","description":"Genitiv Singular von Buckelwal","base":"buckelwal","source":"morphology","verified_by":"wiktionary-de"}
-{"word":"bucken","description":"Verb — (regional) sich bücken, sich ducken","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"buckfisch","description":"Subst. (veraltet) — junger, unerfahrener Mensch; Neuling","base":null,"corpus_sources":["gutenberg"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"buckl","description":null,"base":"buckel","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"buckle","description":null,"base":"buckel","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
@@ -78615,7 +78613,11 @@
 {"word":"füßeln","description":"Verb — 1. (landschaftl.) mit den Füßen unter dem Tisch Berührung mit anderen suchen 2. (österr.) ein Bein stellen 3. schnell laufen, trippeln","base":null,"corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"füßelnd","description":null,"base":"füsseln","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"füßelnde","description":null,"base":"füsselnde","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"füßelns","description":null,"base":"füsseln","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"füßelndem","description":"dekl. Part. I von füßeln","base":"füßeln","source":"community","verified_by":"moderator"}
+{"word":"füßelnden","description":"dekl. Part. I von füßeln","base":"füßeln","source":"community","verified_by":"moderator"}
+{"word":"füßelnder","description":"dekl. Part. I von füßeln","base":"füßeln","source":"community","verified_by":"moderator"}
+{"word":"füßelndes","description":"dekl. Part. I von füßeln","base":"füßeln","source":"community","verified_by":"moderator"}
+{"word":"füßelns","description":"Gen. Sg. des subst. Infinitivs von füßeln","base":"füßeln","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"füßelst","description":"2. Pers. Sg. Präs. von füßeln","base":"füßeln","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"füßelt","description":null,"base":"füsseln","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"füßelte","description":"1. & 3. Pers. Sg. Prät. von füßeln","base":"füßeln","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
