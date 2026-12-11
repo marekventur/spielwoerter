@@ -78633,7 +78633,8 @@
 {"word":"füßeltet","description":"2. Pers. Pl. Prät. von füßeln","base":"füßeln","source":"community","verified_by":"moderator"}
 {"word":"füßen","description":null,"base":"fuss","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"füßle","description":"Imper. Sg. & 1. Pers. Sg. Präs. von füßeln","base":"füßeln","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"füßlein","description":null,"base":"fuss","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"füßlein","description":"Subst., n. — 1. kleiner Fuß 2. Verniedlichung von Fuß","base":null,"corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"füßleins","description":"Gen. Sg. von Füßlein","base":"füßlein","source":"community","verified_by":"moderator"}
 {"word":"füßles","description":null,"base":"fuss","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"füßlin","description":null,"base":"fuss","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"füßling","description":null,"base":"füssling","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
@@ -110066,6 +110067,8 @@
 {"word":"instant","description":"Adj. — sofortig, augenblicklich; auch Subst. (Instantprodukt)","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"instanz","description":"Subst. (f.) — Gerichts- oder Verwaltungsstelle; Entscheidungsinstanz","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"instanzen","description":"Pl. von Instanz","base":"instanz","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"inste","description":"Subst., m. — (norddt.) Landarbeiter, Gutstagelöhner","base":null,"source":"community","verified_by":"moderator"}
+{"word":"insten","description":"Gen./Dat./Akk. Sg. und Pl. von Inste","base":"inste","source":"community","verified_by":"moderator"}
 {"word":"instinkt","description":"Subst. — angeborenes Verhaltensmuster, Trieb","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"instinkte","description":"Pl. von Instinkt","base":"instinkt","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"instinkten","description":"Dativ Plural von Instinkt","base":"instinkt","source":"morphology","verified_by":"wiktionary-de"}
@@ -163176,10 +163179,17 @@
 {"word":"purrend","description":null,"base":"gepurrt","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"purrende","description":"Partizip I von purren, dekliniert (z.B. die purrende Hand)","base":"purren","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"purrendem","description":"Partizip I von purren, dekliniert (Dativ Mask./Neutr. Sg.)","base":"purren","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"purrenden","description":"dekl. Part. I von purren","base":"purren","source":"community","verified_by":"moderator"}
+{"word":"purrender","description":"dekl. Part. I von purren","base":"purren","source":"community","verified_by":"moderator"}
+{"word":"purrendes","description":"dekl. Part. I von purren","base":"purren","source":"community","verified_by":"moderator"}
+{"word":"purrens","description":"Gen. Sg. des subst. Infinitivs von purren","base":"purren","source":"community","verified_by":"moderator"}
+{"word":"purrest","description":"Konj. I, 2. Pers. Sg. von purren","base":"purren","source":"community","verified_by":"moderator"}
 {"word":"purret","description":null,"base":"gepurrt","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"purrst","description":null,"base":"gepurrt","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"purrt","description":null,"base":"gepurrt","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"purrte","description":null,"base":"gepurrt","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"purrten","description":"1. & 3. Pers. Pl. Prät. von purren","base":"purren","source":"community","verified_by":"moderator"}
+{"word":"purrtest","description":"2. Pers. Sg. Prät. von purren","base":"purren","source":"community","verified_by":"moderator"}
 {"word":"purrtet","description":"2. Pers. Pl. Prät. von purren","base":"purren","source":"community","verified_by":"moderator"}
 {"word":"purste","description":null,"base":"pur","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"purstem","description":null,"base":"pur","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
@@ -174086,8 +174096,6 @@
 {"word":"sachdaten","description":"Subst. (Pl.) — sachbezogene Daten, Fakten","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sache","description":"Subst. (f.) — Angelegenheit, Gegenstand, Vorgang","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sachen","description":"Pl. von Sache","base":"sache","corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"sacher","description":"Adj. — Deklinierte Form von sach (z.B. sacher Grund)","base":"sach","corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"sacherer","description":"Adj. — Komparativ von sach (z.B. sacherer Ton)","base":"sach","corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sacherl","description":null,"base":"sacher","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"sachers","description":null,"base":"sacher","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"sachfach","description":"Subst. — Fach für Sachakten, spezielles Fachgebiet","base":null,"corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
