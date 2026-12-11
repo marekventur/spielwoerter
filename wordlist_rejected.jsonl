@@ -267,6 +267,7 @@
 {"word":"acephalie","description":"Bei der Prüfung der nur aus Wörterbüchern bekannten Wörter gestrichen (Moderation, 2026-10). Vorher: Subst. (Med.) — angeborenes Fehlen des Kopfes","base":null,"corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"acer","description":"Subst. (Bot.) — Ahorn, Gattung der Ahorngewächse","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"acers","description":null,"base":"acer","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"acesulfam","description":"Subst. (Chem.) — Süßstoff (Acesulfam-Kalium)","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"acetylid","description":"Bei der Prüfung der nur aus Wörterbüchern bekannten Wörter gestrichen (Moderation, 2026-10). Vorher: -","base":"azetylid","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"achen","description":null,"base":"ach","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"achene","description":"Subst. (Bot.) — einsamige, nicht aufspringende Schließfrucht","base":"achäne","corpus_sources":["kaikki_forms"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -3695,6 +3696,16 @@
 {"word":"dornlos","description":"Adj. — ohne Dornen","base":null,"corpus_sources":["kaikki_forms"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"dorp","description":"Subst. (veraltet, regional) — Dorf","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"dorper","description":"Subst. — südafrikanische Schafrasse","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"dorsalere","description":"Komparativform von dorsal (deklinierte Form)","base":"dorsal","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"dorsalerem","description":"Komparativ, dekliniert von dorsal","base":"dorsal","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"dorsaleren","description":"Komparativ, dekliniert von dorsal","base":"dorsal","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"dorsalerer","description":"Komparativ, dekliniert von dorsal","base":"dorsal","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"dorsaleres","description":"Komparativ, dekliniert von dorsal","base":"dorsal","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"dorsalste","description":"Adj. — Superlativ von dorsal (am rückseitigsten)","base":"dorsal","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"dorsalstem","description":"Superlativ, dekliniert von dorsal","base":"dorsal","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"dorsalsten","description":"Superlativ, dekliniert von dorsal","base":"dorsal","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"dorsalster","description":"Superlativ, dekliniert von dorsal","base":"dorsal","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"dorsalstes","description":"Superlativ, dekliniert von dorsal","base":"dorsal","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"dorso","description":"Subst. (Med., Anat.) — Rücken, Rückseite","base":null,"corpus_sources":["wiktionary","wikipedia"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"dorst","description":"Subst. (veraltet, landschaftlich) — Durst","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"dorste","description":"Subst. — veraltet für Durst","base":"dorst","corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
@@ -6253,6 +6264,8 @@
 {"word":"goji","description":"Subst. — Kurzform für Gojibeere, eine Frucht","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gojte","description":null,"base":"goi","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"gojtes","description":null,"base":"goi","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"goldberg","description":"Subst. — Berg, in dem Gold gefunden wird; auch Familienname","base":null,"corpus_sources":["wiktionary","wikipedia","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"goldbergs","description":null,"base":"goldberg","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"golder","description":"Subst. (veraltet, regional) — Goldmünze, Goldstück","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"goldern","description":"Verb — golden schimmern, glänzen","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"golderz","description":"Subst. — goldhaltiges Erz","base":null,"corpus_sources":["wiktionary","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -7477,6 +7490,7 @@
 {"word":"hofmann","description":null,"base":"hofer","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"hofmanns","description":null,"base":"hofer","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"hofrath","description":"Subst. — Alte Rechtschreibung von Hofrat","base":"hofrat","corpus_sources":["wikipedia","gutenberg"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"hofstube","description":"Subst. — Stube in einem Bauernhaus oder Gutshof","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"hoft","description":"3. Person Singular Präsens von hofen (veraltet für hofieren)","base":"hofen","corpus_sources":["gutenberg"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"hoger","description":null,"base":"holle","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"hoheits","description":"Genitiv Singular von Hoheit","base":"hoheit","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -8388,6 +8402,7 @@
 {"word":"juline","description":null,"base":"juli","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"julius","description":null,"base":"juli","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"jumar","description":"Subst. (Klettern) — Steigklemme, Kletterhilfe","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"jumpy","description":"Adj. (engl. Lehnwort) — nervös, zappelig","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"junco","description":"Subst. — Bezeichnung für verschiedene Riedgräser (Botanik)","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"juncus","description":"Subst. (bot.) — Gattung der Simsen oder Binsen","base":null,"corpus_sources":["wikipedia","gutenberg"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"jupp","description":null,"base":"jo","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
