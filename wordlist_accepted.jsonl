@@ -38475,7 +38475,6 @@
 {"word":"bodenwert","description":"Subst. — Wert eines Grundstücks oder Bodens","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"bodenzins","description":"Subst. — Grundzins, Pachtzins für ein Grundstück","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"bodenzone","description":"Subst. — Bereich des Bodens, Schicht im Erdreich","base":null,"corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
-{"word":"bodhi","description":"Subst. (Buddhismus) — Erleuchtung, Erwachen","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"bodhisattwa","description":"Subst., m. — Bezeichnung für einen erleuchteten Menschen im Buddhismus","base":null,"source":"community","verified_by":"moderator"}
 {"word":"bodhisattwas","description":"Pl. von Bodhisattwa (erleuchteter Mensch)","base":"bodhisattwa","source":"community","verified_by":"moderator"}
 {"word":"bodhran","description":"Subst. — Irische Rahmentrommel","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
@@ -38959,7 +38958,6 @@
 {"word":"bootfähigen","description":"deklinierte Form von bootfähig","base":"bootfähig","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"bootfähiger","description":"deklinierte Form von bootfähig","base":"bootfähig","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"bootfähiges","description":"deklinierte Form von bootfähig","base":"bootfähig","source":"morphology","verified_by":"wiktionary-de"}
-{"word":"booths","description":"Pl. von Booth (engl. Lehnwort) — Verkaufs-/Ausstellungsstand","base":"booth","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"bootlader","description":"Subst. (IT) — Programm, das das Betriebssystem startet","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"bootleg","description":"Subst. (engl. Lehnwort) — Schwarzkopie, Raubkopie; illegale Aufnahme","base":null,"corpus_sources":["wiktionary","wikipedia","wortschatz"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"bootlegs","description":"Pl. von Bootleg","base":"bootleg","corpus_sources":["wiktionary","wikipedia"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
@@ -177596,7 +177594,6 @@
 {"word":"schirmten","description":"Präteritum (1./3. Person Plural) von schirmen","base":"schirmen","corpus_sources":["wiktionary","hunspell","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"schirmtet","description":"Präteritum (2. Person Plural) von schirmen","base":"schirmen","corpus_sources":["wiktionary","hunspell"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"schirmung","description":"Subst. — das Schirmen; Schutz, Abdeckung","base":null,"corpus_sources":["hunspell","wikipedia"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
-{"word":"schirn","description":"Subst. (regional, veraltet) — Scheune, Schuppen","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"schirokko","description":null,"base":"scirocco","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"schiroute","description":null,"base":"skiroute","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"schirr","description":"Subst. — Geschirr (für Zugtiere)","base":null,"corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
@@ -226455,7 +226452,7 @@
 {"word":"widrigstes","description":"Superlativ, dekliniert von widrig","base":"widrig","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"wie","description":"Adv. — auf welche Art; Fragewort","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"wiebel","description":"Subst., m. — Kornkäfer","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
-{"word":"wiebele","description":"1. Person Singular Konjunktiv I von wiebeln (Verb — wackeln)","base":"wibeln","corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"wiebele","description":"1. Person Singular Konjunktiv I von wiebeln (Verb — wackeln)","base":"wiebeln","corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"wiebeln","description":"Verb — vernähen, stopfen; wiefeln","base":null,"source":"community","verified_by":"moderator"}
 {"word":"wiebelnd","description":"Part. I von wiebeln","base":"wiebeln","source":"community","verified_by":"moderator"}
 {"word":"wiebelnde","description":"dekl. Part. I von wiebeln","base":"wiebeln","source":"community","verified_by":"moderator"}
