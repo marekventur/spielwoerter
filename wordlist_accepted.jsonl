@@ -52569,6 +52569,7 @@
 {"word":"duquesa","description":"Subst. f. — Herzogin (spanisch)","base":null,"source":"community","verified_by":"moderator"}
 {"word":"duquesas","description":"Pl. von Duquesa","base":"duquesa","source":"community","verified_by":"moderator"}
 {"word":"dur","description":"Subs., n. — Tongeschlecht","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"dura","description":"Subst., f. — kurz für Dura mater, die äußere, harte Hirnhaut","base":"dural","source":"community","verified_by":"moderator"}
 {"word":"durabel","description":"Adj. — haltbar, langlebig, beständig","base":null,"corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"durabelst","description":"abs. Superl. (Elativ) von durabel","base":"durabel","source":"community","verified_by":"moderator"}
 {"word":"durabelste","description":"Dekl. Form des Superl. von durabel","base":"durabel","source":"community","verified_by":"moderator"}
@@ -52591,8 +52592,8 @@
 {"word":"durakkorden","description":"Dat. Pl. von Durakkord","base":"durakkord","source":"community","verified_by":"moderator"}
 {"word":"durakkordes","description":"Gen. Sg. von Durakkord","base":"durakkord","source":"community","verified_by":"moderator"}
 {"word":"durakkords","description":"Gen. Sg. von Durakkord","base":"durakkord","source":"community","verified_by":"moderator"}
-{"word":"dural","description":"Subst. (Med.) — harte Hirnhaut (Dura mater)","base":"dura","corpus_sources":["wiktionary","wikipedia","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"durale","description":"Adjektiv — zur harten Hirnhaut (Dura mater) gehörend","base":"dural","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"dural","description":"Adj. — (Med.) zur harten Hirnhaut gehörend","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"durale","description":"dekl. von dural","base":"dural","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"duralem","description":"Deklinierte Form (mask./neutr. Dat. Sg.) von dural","base":"dural","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"duralen","description":"Deklinierte Form (Dat./Gen. Pl., mask./neutr. Dat. Sg.) von dural","base":"dural","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"duraler","description":"Deklinierte Form (Gen. Sg. fem., Gen. Pl., Nom. Sg. mask.) von dural","base":"dural","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
@@ -181581,7 +181582,7 @@
 {"word":"secretin","description":"Subst. (Med.) — Hormon des Dünndarms","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"security","description":"Subst. (engl. Lehnwort) — Sicherheit, Schutz","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"securitys","description":null,"base":"security","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"seda","description":null,"base":"sedum","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"seda","description":"Pl. von Sedum (Fetthenne)","base":"sedum","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"sedat","description":"Adj. — ruhig, gelassen, beruhigt","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sedate","description":"Adj. — ruhig, gelassen, besonnen","base":null,"corpus_sources":["wiktionary","gutenberg"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sedates","description":"3. Person Sg. Präsens von sedaten — beruhigen, sedieren","base":"sedaten","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
@@ -181622,7 +181623,7 @@
 {"word":"sedimenten","description":"Dativ Plural von Sediment","base":"sediment","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"sedimentes","description":"Genitiv Singular von Sediment","base":"sediment","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"sediments","description":null,"base":"sediment","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"sedum","description":"Subst. (Bot.) — Fetthenne, Mauerpfeffer (Gattung der Dickblattgewächse)","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"sedum","description":"Subst., n. — Fetthenne, Mauerpfeffer (Gattung der Dickblattgewächse)","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sedums","description":"Genitiv Singular von Sedum (Fetthenne)","base":"sedum","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"see","description":"Subst. — großes stehendes Gewässer","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"seeaal","description":"Subst. — ein Meeresfisch (Conger)","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
