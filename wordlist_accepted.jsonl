@@ -24268,7 +24268,6 @@
 {"word":"bads","description":"Pl. von Bad","base":"bad","corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"badstube","description":"Subst. (hist., veraltet) — Raum zum Baden, Badehaus","base":null,"corpus_sources":["wikipedia","kaikki_forms"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"badstuben","description":"Pl. von Badstube","base":"badstube","corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"badulf","description":null,"base":"bardo","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"badzimmer","description":"Subst., Neutr. — Zimmer mit Badewanne oder Dusche; Badezimmer","base":null,"corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"badzimmern","description":"Dativ Plural von Badzimmer","base":"badzimmer","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"badzimmers","description":"Genitiv Singular von Badzimmer","base":"badzimmer","source":"morphology","verified_by":"wiktionary-de"}
@@ -70103,6 +70102,7 @@
 {"word":"felsener","description":"Deklinierte Form des Adjektivs felsen (aus Fels bestehend)","base":"felsen","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"felsenes","description":"Deklinierte Form des Adjektivs felsen (aus Fels bestehend)","base":"felsen","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"felsens","description":"Genitiv Singular von Felsen","base":"felsen","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"felses","description":"Gen. Sg. von Fels","base":"fels","source":"community","verified_by":"moderator"}
 {"word":"felsgrus","description":"Subst. — durch Verwitterung entstandener Felsschutt","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"felshang","description":"Subst. — an einem Felsen gelegener Hang","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"felshange","description":null,"base":"felshang","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
