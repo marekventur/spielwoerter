@@ -50746,6 +50746,7 @@
 {"word":"dortortig","description":null,"base":"dortig","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"dortorts","description":"Adv. — veraltet für an jenem Ort, dortselbst","base":null,"corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"dos","description":"Subst. f. - (Rechtspr.) Mitgift","base":"dos","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"curated","verified_by":"manual"}
+{"word":"dosage","description":"Subst., f. — Zuckerzugabe bei der Herstellung von Schaumwein (Fachsprache)","base":null,"source":"community","verified_by":"moderator"}
 {"word":"dose","description":"Subst. — Behälter, meist aus Metall oder Kunststoff","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"dosen","description":"Verb — in Dosen abfüllen, konservieren; auch: sich in einer Dose befinden","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"dosenbier","description":"Subst. (n.) — Bier, das in Dosen abgefüllt ist","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -127932,7 +127933,6 @@
 {"word":"larmoyanter","description":"deklinierte Form von larmoyant","base":"larmoyant","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"larmoyantes","description":"deklinierte Form von larmoyant","base":"larmoyant","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"lars","description":"Gen. Sg. von Lar (Langarmaffe)","base":"lar","source":"community","verified_by":"moderator"}
-{"word":"larus","description":"Subst. (Zool.) — wissenschaftlicher Gattungsname für Möwen","base":null,"corpus_sources":["wiktionary","wikipedia"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"larva","description":"Subst. (Zool.) — Larve, Entwicklungsstadium von Insekten","base":null,"corpus_sources":["wiktionary","wikipedia","wortschatz"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"larvae","description":"Pl. von Larva","base":"larva","corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"larval","description":"Adj. — die Larve betreffend, in der Art einer Larve","base":null,"corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -194768,7 +194768,6 @@
 {"word":"sur","description":"Subst. f. - Pökel","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"surah","description":"Subst. m. — Seidengewebe für Tücher","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"surahs","description":"Gen. Sg. & Pl. von Surah (Seidengewebe)","base":"surah","source":"community","verified_by":"moderator"}
-{"word":"sural","description":"Adj. (Anat.) — zur Wade gehörig","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"suramin","description":"Subst. (Pharm.) — Arzneistoff gegen Parasiten","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sure","description":"Sub. - Kapitel im Koran","base":"sure","corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"suren","description":"Verb (südd. & österr.) - pökeln","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
@@ -198299,7 +198298,6 @@
 {"word":"tefillin","description":"Subst. (Pl.) — jüdische Gebetsriemen","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"teflon","description":"Subst., n. — Markenname für Polytetrafluorethylen, ein Kunststoff mit Antihaft-Eigenschaften","base":null,"source":"community","verified_by":"moderator"}
 {"word":"teflons","description":"Gen. Sg. von Teflon","base":"teflon","source":"community","verified_by":"moderator"}
-{"word":"tefra","description":"Subst. (Geol.) — Gesamtheit der bei einem Vulkanausbruch ausgeworfenen Lockermassen","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"tefs","description":"Gen. von Tef","base":"tef","source":"community","verified_by":"moderator"}
 {"word":"tefsir","description":"Subst., m. — islamische Koranexegese, Kommentar zum Koran","base":null,"source":"community","verified_by":"moderator"}
 {"word":"tefsirs","description":"Gen. Sg. von Tefsir","base":"tefsir","source":"community","verified_by":"moderator"}
