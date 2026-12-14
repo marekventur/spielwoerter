@@ -88548,6 +88548,11 @@
 {"word":"gesonnen","description":"Partizip II von sinnen — nachgedacht, beabsichtigt","base":"sinnen","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gesonnene","description":"Partizip II von sinnen, adjektivisch dekliniert — nachgedacht, beabsichtigt","base":"sinnen","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gesonnt","description":"Partizip II von sonnen (sich der Sonne aussetzen)","base":"sonnen","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"gesonnte","description":"dekl. Part. II von sonnen","base":"sonnen","source":"community","verified_by":"moderator"}
+{"word":"gesonntem","description":"dekl. Part. II von sonnen","base":"sonnen","source":"community","verified_by":"moderator"}
+{"word":"gesonnten","description":"dekl. Part. II von sonnen","base":"sonnen","source":"community","verified_by":"moderator"}
+{"word":"gesonnter","description":"dekl. Part. II von sonnen","base":"sonnen","source":"community","verified_by":"moderator"}
+{"word":"gesonntes","description":"dekl. Part. II von sonnen","base":"sonnen","source":"community","verified_by":"moderator"}
 {"word":"gesorgt","description":"Partizip II von sorgen","base":"sorgen","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gesotten","description":"Partizip II von sieden (veraltet für kochen)","base":"sieden","corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gesottene","description":"Deklinierte Form von gesotten (Partizip II von sieden)","base":"sieden","corpus_sources":["wiktionary","hunspell"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -186426,6 +186431,7 @@
 {"word":"sonnenöles","description":"Genitiv Singular von Sonnenöl","base":"sonnenöl","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"sonnenöls","description":"Genitiv Sg. von Sonnenöl","base":"sonnenöl","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sonnerie","description":"Subst. (frz. Lehnwort) — Glockenspiel, Wecker","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"sonnest","description":"2. Pers. Sg. Konj. I von sonnen","base":"sonnen","source":"community","verified_by":"moderator"}
 {"word":"sonnet","description":"2. Pers. Pl. Konj. I von sonnen","base":"sonnen","source":"community","verified_by":"moderator"}
 {"word":"sonnig","description":"Adj. — von Sonne erfüllt, heiter","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sonnige","description":"Deklinierte Form von sonnig","base":"sonnig","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -192625,6 +192631,7 @@
 {"word":"stromata","description":"Pl. von Stroma — fachsprachlich für Grundgewebe oder Gerüstsubstanz","base":"stroma","corpus_sources":["hunspell","wikipedia","gutenberg"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"stromauf","description":"Adv. — in Richtung zur Quelle eines Flusses, gegen die Strömung","base":null,"corpus_sources":["wiktionary","hunspell","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"stromausfall","description":"Subst., m. — Unterbrechung der Stromversorgung","base":null,"source":"community","verified_by":"moderator"}
+{"word":"stromausfalle","description":"Dat. Sg. von Stromausfall","base":"stromausfall","source":"community","verified_by":"moderator"}
 {"word":"stromausfalles","description":"Gen. Sg. von Stromausfall","base":"stromausfall","source":"community","verified_by":"moderator"}
 {"word":"stromausfalls","description":"Gen. Sg. von Stromausfall","base":"stromausfall","source":"community","verified_by":"moderator"}
 {"word":"stromausfälle","description":"Pl. von Stromausfall","base":"stromausfall","source":"community","verified_by":"moderator"}
@@ -195458,10 +195465,10 @@
 {"word":"sänkt","description":"3. Pers. Sg. / 2. Pers. Pl. Präs. von sänken","base":"sänken","source":"community","verified_by":"moderator"}
 {"word":"sänne","description":"Konjunktiv II (1./3. Person Sg.) von sinnen (nachdenken)","base":"sinnen","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sännen","description":"Konjunktiv II (1./3. Person Pl.) von sinnen (nachdenken)","base":"sinnen","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
-{"word":"sännest","description":"Konjunktiv II (2. Person Sg.) von sinnen (nachdenken)","base":"sinnen","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"sännest","description":"2. Pers. Sg. Konj. II von sinnen","base":"sinnen","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sännet","description":"Konjunktiv II (2. Person Pl.) von sinnen (nachdenken)","base":"sinnen","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
-{"word":"sännst","description":null,"base":"sännest","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"sännt","description":null,"base":"sännet","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"sännst","description":"2. Pers. Sg. Konj. II mit e-Tilgung von sinnen","base":"sinnen","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"sännt","description":"2. Pers. Pl. Konj. II mit e-Tilgung von sinnen","base":"sinnen","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"särge","description":"Pl. von Sarg","base":"sarg","corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"särgen","description":"Dativ Pl. von Sarg","base":"sarg","corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sässe","description":"1./3. Person Sg. Konjunktiv II von sitzen","base":"sitzen","corpus_sources":["gutenberg","kaikki_forms"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -195724,7 +195731,9 @@
 {"word":"sömmerten","description":"Präteritum 1./3. Person Plural von sömmern","base":"sömmern","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sömmertet","description":"Präteritum 2. Person Plural von sömmern","base":"sömmern","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sömmre","description":"Imperativ Singular von sömmern (e-Tilgung bei -er-Verben)","base":"sömmern","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
-{"word":"sönnst","description":null,"base":"sännest","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"sönnest","description":"2. Pers. Sg. Konj. II von sinnen","base":"sinnen","source":"community","verified_by":"moderator"}
+{"word":"sönnet","description":"2. Pers. Pl. Konj. II mit e-Tilgung von sinnen","base":"sinnen","source":"community","verified_by":"moderator"}
+{"word":"sönnst","description":"2. Pers. Sg. Konj. II mit e-Tilgung von sinnen","base":"sinnen","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"sönnt","description":null,"base":"sännet","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"sötte","description":null,"base":"gesiedet","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"söttet","description":"2. Pers. Pl. Konj. II von sieden","base":"sieden","source":"community","verified_by":"moderator"}
@@ -197039,6 +197048,11 @@
 {"word":"tannat","description":"Subst. — Rotweinsorte aus Südwestfrankreich","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"tanne","description":"Subst. f. — Nadelbaum der Gattung Abies; Tannenbaum","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"tannen","description":"Pl. von Tanne oder Genitiv Plural","base":"tanne","corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"tannenbaum","description":"Subst., m. — Tanne; oft als geschmückter Weihnachtsbaum","base":null,"source":"community","verified_by":"moderator"}
+{"word":"tannenbaumes","description":"Gen. Sg. von Tannenbaum","base":"tannenbaum","source":"community","verified_by":"moderator"}
+{"word":"tannenbaums","description":"Gen. Sg. von Tannenbaum","base":"tannenbaum","source":"community","verified_by":"moderator"}
+{"word":"tannenbäume","description":"Nom. Pl. von Tannenbaum","base":"tannenbaum","source":"community","verified_by":"moderator"}
+{"word":"tannenbäumen","description":"Dat. Pl. von Tannenbaum","base":"tannenbaum","source":"community","verified_by":"moderator"}
 {"word":"tannene","description":"Deklinierte Form des Adjektivs tannen (aus Tannenholz)","base":"tannen","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"tannenem","description":"Deklinierte Form des Adjektivs tannen (Dativ Mask./Neutr. Sg.)","base":"tannen","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"tannenen","description":"Deklinierte Form des Adjektivs tannen (Akk. Mask. Sg., Dat./Gen. Pl.)","base":"tannen","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -225652,7 +225666,7 @@
 {"word":"wenigstes","description":"Adj. — Superlativ von wenig, Nominativ/Akkusativ Singular Neut","base":"wenig","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"wenn","description":"Konjunktion — unter der Bedingung, dass; falls","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"wennen","description":"Verb (veraltet/landschaftl.) — gewöhnen, an etwas gewöhnen","base":null,"corpus_sources":["gutenberg"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"wenns","description":"Verschmelzung — wenn es","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"wenns","description":"Gen. Sg. & Pl. von Wenn","base":"wenn","corpus_sources":["wiktionary","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"wennschon","description":"Adv. — in jedem Fall; jedenfalls","base":null,"corpus_sources":["hunspell","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"wenz","description":"Subst. (Kartenspiel) — Bezeichnung für den Unter im Schafkopf","base":null,"corpus_sources":["wikipedia","gutenberg","wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"wenzel","description":null,"base":"witzel","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
