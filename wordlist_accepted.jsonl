@@ -117061,6 +117061,7 @@
 {"word":"kindelein","description":null,"base":"kind","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"kinder","description":"Pl. von Kind","base":"kind","corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kinderbuch","description":"Subst., n. — für Kinder geschriebenes und oft illustriertes Buch","base":null,"source":"community","verified_by":"moderator"}
+{"word":"kinderbuche","description":"Dat. Sg. von Kinderbuch","base":"kinderbuch","source":"community","verified_by":"moderator"}
 {"word":"kinderbuches","description":"Gen. Sg. von Kinderbuch","base":"kinderbuch","source":"community","verified_by":"moderator"}
 {"word":"kinderbuchs","description":"Gen. Sg. von Kinderbuch","base":"kinderbuch","source":"community","verified_by":"moderator"}
 {"word":"kinderbücher","description":"Pl. von Kinderbuch","base":"kinderbuch","source":"community","verified_by":"moderator"}
@@ -151897,12 +151898,21 @@
 {"word":"olivtöne","description":"Pl. von Olivton","base":"olivton","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"olivtönen","description":"Dativ Pl. von Olivton","base":"olivton","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"oll","description":"Adj. — alt, abgenutzt, verbraucht (norddeutsch umgangssprachlich)","base":null,"corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"curated","verified_by":"manual"}
-{"word":"olle","description":"Subst., f. — umgangssprachlich für alte Frau oder alte Sache","base":null,"source":"community","verified_by":"moderator"}
-{"word":"ollem","description":"Dat. Sg. Mask./Neutr. von oll","base":"oll","source":"community","verified_by":"moderator"}
+{"word":"olle","description":"Subst., f. — (ugs). 1. Alte Frau 2. Mutter 3. Freundin, Ehefrau 4. Vorgesetzte, Chefin","base":null,"source":"community","verified_by":"moderator"}
+{"word":"ollem","description":"Dekl. von oll (alt)","base":"oll","source":"community","verified_by":"moderator"}
 {"word":"ollen","description":"Pl. von Olle","base":"olle","source":"community","verified_by":"moderator"}
-{"word":"oller","description":"Nominativ Maskulinum","base":"oll","source":"community","verified_by":"moderator"}
+{"word":"oller","description":"Dekl. von oll (alt)","base":"oll","source":"community","verified_by":"moderator"}
 {"word":"ollere","description":"Dekl. von oll (alt)","base":"oll","source":"community","verified_by":"moderator"}
-{"word":"olles","description":"Nom./Akk. Sg. Neutrum von oll","base":"oll","source":"community","verified_by":"moderator"}
+{"word":"ollerem","description":"Dekl. Komp. von oll (alt)","base":"oll","source":"community","verified_by":"moderator"}
+{"word":"olleren","description":"Dekl. Komp. von oll (alt)","base":"oll","source":"community","verified_by":"moderator"}
+{"word":"ollerer","description":"Dekl. Komp. von oll (alt)","base":"oll","source":"community","verified_by":"moderator"}
+{"word":"olles","description":"Dekl. von oll (alt)","base":"oll","source":"community","verified_by":"moderator"}
+{"word":"ollst","description":"Absol. Superl. (Elativ) von oll (alt)","base":"oll","source":"community","verified_by":"moderator"}
+{"word":"ollste","description":"Dekl. Superl. von oll (alt)","base":"oll","source":"community","verified_by":"moderator"}
+{"word":"ollstem","description":"Dekl. Superl. von oll (alt)","base":"oll","source":"community","verified_by":"moderator"}
+{"word":"ollsten","description":"Dekl. Superl. von oll (alt)","base":"oll","source":"community","verified_by":"moderator"}
+{"word":"ollster","description":"Dekl. Superl. von oll (alt)","base":"oll","source":"community","verified_by":"moderator"}
+{"word":"ollstes","description":"Dekl. Superl. von oll (alt)","base":"oll","source":"community","verified_by":"moderator"}
 {"word":"olm","description":null,"base":"olms","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"olme","description":null,"base":"olms","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"olmekisch","description":"Adj. — die Olmeken betreffend (präkolumbische Kultur)","base":null,"corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
