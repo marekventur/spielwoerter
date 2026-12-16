@@ -25156,7 +25156,7 @@
 {"word":"baraban","description":"Subst. (veraltet, fachsprachl.) — große Trommel, Pauke","base":null,"corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"baracke","description":"Subst. — einfaches, provisorisches Gebäude","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"baracken","description":"Pl. von Baracke","base":"baracke","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"baraka","description":"Subst. (aus dem Arab.) — Segen, Glück","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"baraka","description":"Subst., f. — (islam.) überirdische Kraft in der Natur und den Nachkommen Mohammeds","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"barakuda","description":"Subst. (f.) — Raubfisch aus der Familie der Hechte (auch Barrakuda)","base":null,"corpus_sources":["wiktionary","wikipedia"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"baralgin","description":"Subst. — Markenname eines Schmerzmittels (Metamizol)","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"baratin","description":"Subst. (aus dem Franz.) — leeres Gerede, Schwindel","base":null,"corpus_sources":["wiktionary","wikipedia"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
@@ -39461,7 +39461,6 @@
 {"word":"boßle","description":"1. Pers. Sg. Präs. & Imper. Sg. mit e-Tilgung von boßeln (eine Boßel werfen)","base":"boßeln","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"boßlest","description":null,"base":"bosselst","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"boßlet","description":null,"base":"bosselt","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"braak","description":"Adj. (veraltet, regional) — unfruchtbar, öde, ungepflügt","base":null,"corpus_sources":["wikipedia","gutenberg","wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"braake","description":"Verb (landsch., veraltet) — pflügen, brechen (von Brachland)","base":"braaken","corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"braasem","description":"Subst. — Fischart (Brasse, Blei)","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"brabancon","description":"Subst. — Einwohner von Brabant; Hunderasse (Brabantiner)","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
@@ -45535,7 +45534,6 @@
 {"word":"cortisons","description":null,"base":"cortison","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"corundum","description":"Subst. (Mineralogie) — sehr hartes Mineral, Aluminiumoxid; Schmuckstein","base":"korund","corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"corvette","description":"Subst. (f.) — kleines, schnelles Kriegsschiff","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"coryphee","description":"Subst. (frz. Lehnwort) — Solotänzerin im Ballett","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"cosekans","description":"Subst. (Math.) — Kehrwert des Sinus (alternative Schreibweise zu Cosecans)","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"cosinus","description":"Subst. (Math.) — Kosinus, trigonometrische Funktion","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"cosinusse","description":null,"base":"cosinus","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
@@ -186130,7 +186128,26 @@
 {"word":"solidster","description":"Superlativ von solid, deklinierte Form (Genitiv/Dativ Femininum, Genitiv Plural)","base":"solid","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"solidstes","description":"Superlativ von solid, deklinierte Form","base":"solid","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"solidus","description":"Subst. — römische Goldmünze; Schrägstrich","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"solier","description":"Imperativ Sg. von solieren","base":"solieren","source":"community","verified_by":"moderator"}
 {"word":"solieren","description":"Verb — als Solist auftreten, ein Solo spielen","base":null,"source":"community","verified_by":"moderator"}
+{"word":"solierend","description":"Part. I von solieren","base":"solieren","source":"community","verified_by":"moderator"}
+{"word":"solierende","description":"dekl. Part. I von solieren","base":"solieren","source":"community","verified_by":"moderator"}
+{"word":"solierendem","description":"dekl. Part. I von solieren","base":"solieren","source":"community","verified_by":"moderator"}
+{"word":"solierenden","description":"dekl. Part. I von solieren","base":"solieren","source":"community","verified_by":"moderator"}
+{"word":"solierender","description":"dekl. Part. I von solieren","base":"solieren","source":"community","verified_by":"moderator"}
+{"word":"solierendes","description":"dekl. Part. I von solieren","base":"solieren","source":"community","verified_by":"moderator"}
+{"word":"solierens","description":"Gen. Sg. des subst. Infinitivs von solieren","base":"solieren","source":"community","verified_by":"moderator"}
+{"word":"solierest","description":"2. Pers. Sg. Konj. I von solieren","base":"solieren","source":"community","verified_by":"moderator"}
+{"word":"solieret","description":"2. Pers. Pl. Konj. I von solieren","base":"solieren","source":"community","verified_by":"moderator"}
+{"word":"solierst","description":"2. Pers. Sg. Präs. von solieren","base":"solieren","source":"community","verified_by":"moderator"}
+{"word":"soliert","description":"3. Pers. Sg. Präs. von solieren; Part. II von solieren","base":"solieren","source":"community","verified_by":"moderator"}
+{"word":"solierte","description":"1. & 3. Pers. Sg. Prät. von solieren","base":"solieren","source":"community","verified_by":"moderator"}
+{"word":"soliertem","description":"dekl. Part. II von solieren","base":"solieren","source":"community","verified_by":"moderator"}
+{"word":"solierten","description":"1. & 3. Pers. Pl. Prät. von solieren","base":"solieren","source":"community","verified_by":"moderator"}
+{"word":"solierter","description":"dekl. Part. II von solieren","base":"solieren","source":"community","verified_by":"moderator"}
+{"word":"soliertes","description":"dekl. Part. II von solieren","base":"solieren","source":"community","verified_by":"moderator"}
+{"word":"soliertest","description":"2. Pers. Sg. Prät. von solieren","base":"solieren","source":"community","verified_by":"moderator"}
+{"word":"soliertet","description":"2. Pers. Pl. Prät. von solieren","base":"solieren","source":"community","verified_by":"moderator"}
 {"word":"soliflore","description":"Subst. — Vase für eine einzelne Blume","base":null,"corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"solinger","description":"Subst. — Einwohner der Stadt Solingen","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"solingern","description":null,"base":"solinger","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
