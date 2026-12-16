@@ -45677,9 +45677,10 @@
 {"word":"cracks","description":"Pl. von Crack (Riss, Spalt; auch Droge)","base":"crack","corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"cranberry","description":"Subst. — nordamerikanische Beerenfrucht, Moosbeere","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"cranberrys","description":"Plural von Cranberry","base":"cranberry","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"crania","description":"Pl. von Cranium (Schädel)","base":"cranium","source":"community","verified_by":"moderator"}
 {"word":"cranial","description":"Adj. (Med.) — den Schädel betreffend, zum Schädel gehörig","base":null,"corpus_sources":["wiktionary","wikipedia"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"cranien","description":null,"base":"cranium","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"cranium","description":"Subst. (med., lat. Lehnwort) — Schädel, Hirnschale","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"cranium","description":"Subst., n. — Schädel beim Menschen und Wirbeltieren","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"craniums","description":"Pl. von Cranium","base":"cranium","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"crash","description":"Subst. (m.) — lauter Zusammenstoß, Unfall; plötzlicher Zusammenbruch (z.B. Börsencrash)","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"crashdiät","description":"Subst. (f.) — radikale, schnelle Schlankheitskur","base":null,"corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -89804,6 +89805,7 @@
 {"word":"geuzten","description":"Dekl. Part. II von uzen","base":"uzen","source":"community","verified_by":"moderator"}
 {"word":"geuzter","description":"Dekl. Part. II von uzen","base":"uzen","source":"community","verified_by":"moderator"}
 {"word":"geuztes","description":"Dekl. Part. II von uzen","base":"uzen","source":"community","verified_by":"moderator"}
+{"word":"gevaped","description":"dekl. Part. II von vapen (Nebenform zu gevapt, nicht adjektivisch deklinierbar)","base":"vapen","source":"community","verified_by":"moderator"}
 {"word":"gevapt","description":"Part. II von vapen","base":"vapen","source":"community","verified_by":"moderator"}
 {"word":"gevapte","description":"dekl. Part. II von vapen","base":"vapen","source":"community","verified_by":"moderator"}
 {"word":"gevaptem","description":"dekl. Part. II von vapen","base":"vapen","source":"community","verified_by":"moderator"}
@@ -122715,6 +122717,7 @@
 {"word":"kranest","description":"2. Pers. Sg. Konj. I von kranen","base":"kranen","source":"community","verified_by":"moderator"}
 {"word":"kranet","description":"Konj. I, 2. Pers. Pl. von kranen","base":"kranen","source":"community","verified_by":"moderator"}
 {"word":"kranhaken","description":"Subst. — Haken eines Krans","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"krania","description":"Pl. von Kranium (Schädel)","base":"kranium","source":"community","verified_by":"moderator"}
 {"word":"kranial","description":"Adj. (med.) — zum Schädel gehörend, schädelwärts","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kraniale","description":"Deklinierte Form von kranial (z.B. Nominativ/Akkusativ Femininum Singular oder Nominativ/Akkusativ Plural)","base":"kranial","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kranialem","description":"Deklinierte Form von kranial (Dativ Maskulinum/Neutrum Singular)","base":"kranial","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -122735,8 +122738,8 @@
 {"word":"kraniche","description":"Pl. von Kranich; auch deklinierte Form (z.B. Gen. Sg. oder Nom./Akk. Pl.)","base":"kranich","corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kranichen","description":"Dativ Plural von Kranich","base":"kranich","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kranichs","description":"Genitiv Singular von Kranich","base":"kranich","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"kranien","description":null,"base":"cranium","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"kranium","description":"Subst. (Med., Anat.) — der Schädel, Hirnschale","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"kranien","description":"Gen. Sg. von Kranium (Schädel)","base":"kranium","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"kranium","description":"Subst., n. — Schädel beim Menschen und Wirbeltieren","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kraniums","description":"Genitiv Singular von Kranium","base":"kranium","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"krank","description":"Adj. — nicht gesund, leidend","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kranke","description":"Deklinierte Form von krank (Nom./Akk. Sg. Fem., Nom./Akk. Pl.)","base":"krank","corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -149279,6 +149282,8 @@
 {"word":"noema","description":"Subst., n. — (philos.) Gegenstand des Denkens, gedanklicher Inhalt eines Bewusstseinsaktes","base":null,"source":"community","verified_by":"moderator"}
 {"word":"noemas","description":"Gen. Sg. von Noema","base":"noema","source":"community","verified_by":"moderator"}
 {"word":"noemata","description":"Pl. von Noema","base":"noema","source":"community","verified_by":"moderator"}
+{"word":"noematik","description":"Subst., f. — Lehre von kleinsten sprachlichen Bedeutungselementen","base":null,"source":"community","verified_by":"moderator"}
+{"word":"noematiken","description":"Pl. von Noematik","base":"noematik","source":"community","verified_by":"moderator"}
 {"word":"noeme","description":"Pl. von Noem","base":"noem","source":"community","verified_by":"moderator"}
 {"word":"noemen","description":"Dat. Pl. von Noem","base":"noem","source":"community","verified_by":"moderator"}
 {"word":"noems","description":"Gen. Sg. von Noem","base":"noem","source":"community","verified_by":"moderator"}
