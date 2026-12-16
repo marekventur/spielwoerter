@@ -729,6 +729,7 @@
 {"word":"abcasht","description":"3. Pers. Sg. Präs. von abcashen","base":"abcashen","source":"community","verified_by":"moderator"}
 {"word":"abcashte","description":"1. & 3. Pers. Sg. Prät. von abcashen","base":"abcashen","source":"community","verified_by":"moderator"}
 {"word":"abcashten","description":"1. & 3. Pers. Pl. Prät. von abcashen","base":"abcashen","source":"community","verified_by":"moderator"}
+{"word":"abcashtest","description":"2. Pers. Sg. Prät. von abcashen","base":"abcashen","source":"community","verified_by":"moderator"}
 {"word":"abcashtet","description":"2. Pers. Pl. Prät. von abcashen","base":"abcashen","source":"community","verified_by":"moderator"}
 {"word":"abchecke","description":"Verb — 1. Person Sg. Ind. Präsens von abchecken; überprüfen, kontrollieren","base":"abchecken","corpus_sources":["wiktionary","hunspell"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"abchecken","description":"Verb — (ugs.) überprüfen, kontrollieren, testen","base":null,"corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -1743,6 +1744,11 @@
 {"word":"abgebüsst","description":"Partizip II von abbüssen (schweiz.) — eine Schuld begleichen, bezahlen","base":"abbüssen","corpus_sources":["kaikki_forms"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"abgebüßt","description":null,"base":"abgebüsst","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"abgecasht","description":"Part. II von abcashen","base":"abcashen","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"abgecashte","description":"dekl. Part. II von abcashen","base":"abcashen","source":"community","verified_by":"moderator"}
+{"word":"abgecashtem","description":"dekl. Part. II von abcashen","base":"abcashen","source":"community","verified_by":"moderator"}
+{"word":"abgecashten","description":"dekl. Part. II von abcashen","base":"abcashen","source":"community","verified_by":"moderator"}
+{"word":"abgecashter","description":"dekl. Part. II von abcashen","base":"abcashen","source":"community","verified_by":"moderator"}
+{"word":"abgecashtes","description":"dekl. Part. II von abcashen","base":"abcashen","source":"community","verified_by":"moderator"}
 {"word":"abgecheckt","description":"Partizip II von abchecken","base":"abchecken","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"abgedacht","description":"Partizip II von abdachen — mit einem Dach versehen oder abschüssig machen","base":"abdachen","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"abgedampft","description":"Partizip II von abdampfen","base":"abdampfen","source":"morphology","verified_by":"wiktionary-de"}
@@ -5964,6 +5970,11 @@
 {"word":"abzubügeln","description":"Infinitiv mit zu von abbügeln","base":"abbügeln","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"abzubürsten","description":"Infinitiv mit zu von abbürsten","base":"abbürsten","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"abzucashen","description":"Inf. mit zu von abcashen","base":"abcashen","source":"community","verified_by":"moderator"}
+{"word":"abzucashend","description":"Gerundivum von abcashen","base":"abcashen","source":"community","verified_by":"moderator"}
+{"word":"abzucashende","description":"dekl. Gerundivum von abcashen","base":"abcashen","source":"community","verified_by":"moderator"}
+{"word":"abzucashendem","description":"dekl. Gerundivum von abcashen","base":"abcashen","source":"community","verified_by":"moderator"}
+{"word":"abzucashenden","description":"dekl. Gerundivum von abcashen","base":"abcashen","source":"community","verified_by":"moderator"}
+{"word":"abzucashender","description":"dekl. Gerundivum von abcashen","base":"abcashen","source":"community","verified_by":"moderator"}
 {"word":"abzuchecken","description":"Infinitiv mit zu von abchecken","base":"abchecken","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"abzudachen","description":"Infinitiv mit zu von abdachen","base":"abdachen","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"abzudanken","description":"Infinitiv mit zu von abdanken","base":"abdanken","source":"morphology","verified_by":"wiktionary-de"}
@@ -12507,7 +12518,6 @@
 {"word":"anker","description":"Subst. — Vorrichtung zum Festmachen von Schiffen; Magnet in Elektromotoren","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"ankerboje","description":"Subst. (f.) — eine Boje, die mit einem Anker am Grund befestigt ist","base":null,"corpus_sources":["wikipedia","gutenberg"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"ankere","description":"Verb — 1. Person Sg. Konjunktiv I von ankern oder Imperativ Sg. von ankern","base":"ankern","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"ankeren","description":"Verb — (ein Schiff) mit einem Anker festmachen; ankern","base":null,"corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"ankerit","description":"Subst. (Mineral.) — Mineral, Kalzium-Eisen-Magnesium-Karbonat","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"ankermast","description":"Subst. — Mast zum Aufhängen oder Verstauen eines Ankers","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"ankern","description":"Verb — einen Anker auswerfen; festmachen","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -43750,6 +43760,9 @@
 {"word":"cashflow","description":"Subst. (Wirtschaft) — Geldfluss, Kapitalfluss","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"cashflows","description":null,"base":"cashflow","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"cashmere","description":"Subst. — feine Wolle der Kaschmirziege; daraus gefertigter Stoff","base":null,"corpus_sources":["wiktionary","wikipedia"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"cashst","description":"2. Pers. Sg. Präs. des trennbaren Verbbestandteils von abcashen","base":"abcashen","source":"community","verified_by":"moderator"}
+{"word":"casht","description":"3. Pers. Sg. & 2. Pers. Pl. Präs. des trennbaren Verbbestandteils von abcashen","base":"abcashen","source":"community","verified_by":"moderator"}
+{"word":"cashte","description":"1. & 3. Pers. Pl. Prät. des trennbaren Verbbestandteils von abcashen","base":"abcashen","source":"community","verified_by":"moderator"}
 {"word":"cashten","description":"2. & 3. Pers. Pl. Prät. des trennbaren Verbbestandteils von abcashen","base":"abcashen","source":"community","verified_by":"moderator"}
 {"word":"cashtest","description":"2. Pers. Sg. Prät. des trennbaren Verbbestandteils von abcashen","base":"abcashen","source":"community","verified_by":"moderator"}
 {"word":"cashtet","description":"2. Pers. Pl. Prät. des trennbaren Verbbestandteils von abcashen","base":"abcashen","source":"community","verified_by":"moderator"}
