@@ -1,27 +1,27 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "accepted": {
-    "total": 239846,
+    "total": 239841,
     "by_source": {
-      "community": 9605,
+      "community": 9611,
       "curated": 102,
-      "llm": 167246,
-      "morphology": 62893
+      "llm": 167238,
+      "morphology": 62890
     },
     "by_classification_pass": {
-      "double-pass-agree": 134438,
-      "tiebreaker": 32808
+      "double-pass-agree": 134434,
+      "tiebreaker": 32804
     },
     "length_distribution": {
       "2": 74,
-      "3": 711,
+      "3": 710,
       "4": 3377,
-      "5": 9310,
-      "6": 19330,
-      "7": 32938,
-      "8": 51505,
-      "9": 75508,
-      "10": 27162,
+      "5": 9308,
+      "6": 19325,
+      "7": 32939,
+      "8": 51507,
+      "9": 75507,
+      "10": 27163,
       "11": 17029,
       "12": 2068,
       "13": 434,
@@ -39,10 +39,10 @@
   },
   "oracle": {
     "reference_total": 184243,
-    "precision_pct": 72.7567,
-    "recall_pct": 75.769,
-    "true_positives": 139599,
-    "false_positives": 52272,
-    "false_negatives": 44644
+    "precision_pct": 72.7621,
+    "recall_pct": 75.7722,
+    "true_positives": 139605,
+    "false_positives": 52260,
+    "false_negatives": 44638
   }
 }
