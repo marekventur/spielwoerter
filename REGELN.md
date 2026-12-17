@@ -28,8 +28,8 @@ Als Maßstab für die Zulässigkeit von Wörtern auf spielwoerter.de dienen folg
 3. Zulässig sind auch Eigennamen von Personen, sofern sie einen eigenen Stichworteintrag haben. Auch die im Stichworteintrag aufgeführten Vornamen sind zulässig, sofern sie nicht nach Regel 1 unzulässig sind.   
 4. Alle Interjektionen sind zulässig, eventuelle Satzzeichen wie das Ausrufezeichen werden dabei ignoriert (siehe auch 1.c.).
 5. Alle grammatisch korrekten Beugungsformen der unter 1. bis 4. genannten zulässigen Wörter sind zulässig, maßgeblich für die Zulässigkeit sind die Beugungsregeln unter II.
-6. Sollte ein Wort nach den Regeln 1. bis 5. in einem der zugelassenen Wörterbücher zulässig sein, ist es auch dann zulässig, wenn dieses Wort in einem anderen der zugelassenen Wörterbücher als falsch aufgeführt wird.
-7. Ergibt sich für ein Wort aus den Regeln 1. bis 6. keine klare Zulässigkeit, so ist von seiner Zulässigkeit auszugehen.
+6. Sollte ein Wort nach den Regeln 1. bis 5. in einem der zugelassenen Wörterbücher zulässig sein, ist es auch dann zulässig, wenn dieses Wort in einem anderen der zugelassenen Wörterbücher gar nicht oder als falsch aufgeführt wird.
+7. Ergibt sich für ein Wort aus den Regeln 1. bis 6. keine klare Zulässigkeit oder Unzulässigkeit, so ist von seiner Zulässigkeit auszugehen.
 8. Beispiele für die Zulässigkeit von Wörtern, deren Stichworteinträge mit Satz-, Sonder- oder diakritischen Zeichen versehen sind, sowie ihre Transponierung in die Datenbank:
     - **Diakritische Zeichen**: "Cœur" ↦ "Coeur"; "Chloë" ↦ "Chloe"; "Piñata" ↦ "Pinata"
     - **Ausrufezeichen**: "bst!" ↦ "bst"; "eh!" ↦ "eh"
