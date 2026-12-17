@@ -36,7 +36,7 @@ Als Maßstab für die Zulässigkeit von Wörtern auf spielwoerter.de dienen folg
     - **Kommata**: "Adenauer, Konrad" ↦ "Adenauer" und "Konrad"; „Einstein, Albert“ ↦ „Einstein“ und „Albert“
     - **Schrägstriche**: "Mühlhausen/Thürigen" ↦ "Mühlhausen" und "Thüringen";
     - **Warenzeichen**: "Cadillac®" ↦ "Cadillac"; "Rollerblade®" ↦ "Rollerblade"
-9. Beispiele für die Unzulässigkeit von Wörtern, deren Stichworteinträge aus einem oder mehreren Großbuchstaben sowie Satz- und Sonderzeichen bestehen:
+9. Beispiele für die Unzulässigkeit von Wörtern, deren Stichworteinträge aus einem oder mehreren Großbuchstaben und/oder Satz- und Sonderzeichen bestehen:
     - **Großbuchstaben**: "GmbH"; "McCarthyismus"; "WLAN"
     - **Satzzeichen**: "A-Dur-Tonleiter"; "Baden-Württemberg"; "bzw."; "Dipl.-Volksw."; "Ku'­damm"; "Rock 'n' Roll"
     - **Sonderzeichen**: "CO₂"; "LGBTQ+"
