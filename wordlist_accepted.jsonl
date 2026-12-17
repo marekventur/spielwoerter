@@ -16723,7 +16723,6 @@
 {"word":"armzug","description":"Subst. — Zugbewegung mit dem Arm (z.B. beim Schwimmen)","base":null,"corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"arnheimer","description":"Subst. — Einwohner von Arnheim","base":null,"corpus_sources":["hunspell","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"arni","description":"Subst., m. — Wasserbüffel","base":null,"source":"community","verified_by":"moderator"}
-{"word":"arnica","description":"Subst. (f.) — Arnika, Heilpflanze (Arnica montana)","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"arnika","description":"Subst. — Pflanzengattung (Arnica), Heilpflanze","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"arnikas","description":"Genitiv Singular von Arnika","base":"arnika","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"arnis","description":"Gen. Sg. & Pl. von Arni","base":"arni","source":"community","verified_by":"moderator"}
@@ -105930,8 +105929,25 @@
 {"word":"horrendesten","description":"Superlativ, dekliniert von horrend","base":"horrend","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"horrendester","description":"Superlativ, dekliniert von horrend","base":"horrend","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"horrendestes","description":"Superlativ, dekliniert von horrend","base":"horrend","source":"morphology","verified_by":"wiktionary-de"}
-{"word":"horrible","description":"Adj. — schrecklich, entsetzlich; aus dem Französischen entlehnt","base":null,"corpus_sources":["wiktionary","gutenberg"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"horrido","description":"Interjektion — Jäger- und Schützengruß","base":null,"corpus_sources":["hunspell","wikipedia","wortschatz"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"horribel","description":"Adj. — 1. schrecklich, grauenhaft, furchtbar 2. übermäßig, enorm, horrend","base":null,"source":"community","verified_by":"moderator"}
+{"word":"horribelst","description":"Abs. Superlativ (Elativ) von horribel","base":"horribel","source":"community","verified_by":"moderator"}
+{"word":"horribelste","description":"Dekl. Superl. von horribel","base":"horribel","source":"community","verified_by":"moderator"}
+{"word":"horribelstem","description":"Dekl. Superl. von horribel","base":"horribel","source":"community","verified_by":"moderator"}
+{"word":"horribelsten","description":"Dekl. Superl. von horribel","base":"horribel","source":"community","verified_by":"moderator"}
+{"word":"horribelster","description":"Dekl. Superl. von horribel","base":"horribel","source":"community","verified_by":"moderator"}
+{"word":"horribelstes","description":"Dekl. Superl. von horribel","base":"horribel","source":"community","verified_by":"moderator"}
+{"word":"horrible","description":"Dekl. von horribel","base":null,"corpus_sources":["wiktionary","gutenberg"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"horriblem","description":"Dekl. von horribel","base":"horribel","source":"community","verified_by":"moderator"}
+{"word":"horriblen","description":"Dekl. von horribel","base":"horribel","source":"community","verified_by":"moderator"}
+{"word":"horribler","description":"Dekl. von horribel","base":"horribel","source":"community","verified_by":"moderator"}
+{"word":"horriblere","description":"Dekl. Komp. von horribel","base":"horribel","source":"community","verified_by":"moderator"}
+{"word":"horriblerem","description":"Dekl. Komp. von horribel","base":"horribel","source":"community","verified_by":"moderator"}
+{"word":"horribleren","description":"Dekl. Komp. von horribel","base":"horribel","source":"community","verified_by":"moderator"}
+{"word":"horriblerer","description":"Dekl. Komp. von horribel","base":"horribel","source":"community","verified_by":"moderator"}
+{"word":"horribleres","description":"Dekl. Komp. von horribel","base":"horribel","source":"community","verified_by":"moderator"}
+{"word":"horribles","description":"Dekl. von horribel","base":"horribel","source":"community","verified_by":"moderator"}
+{"word":"horrido","description":"Subst., n. — Hochruf, Ausruf großer Freude","base":null,"corpus_sources":["hunspell","wikipedia","wortschatz"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"horridos","description":"Gen. Sg. und Pl. von Horrido","base":"horrido","source":"community","verified_by":"moderator"}
 {"word":"horror","description":"Subst. — Entsetzen, Grauen, Schrecken","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"horrors","description":"Pl. von Horror","base":"horror","corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"horsche","description":"Imperativ Singular von horchen","base":"horchen","corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
@@ -122594,8 +122610,16 @@
 {"word":"krais","description":"Pl. von Kreis (veraltet/landschaftlich)","base":"kreis","corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"krait","description":"Subst. — Giftschlange (Bungarus)","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kraits","description":null,"base":"krait","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"krakatau","description":"Subst., n. — Vulkaninsel zwischen Sumatra und Java","base":null,"source":"community","verified_by":"moderator"}
+{"word":"krakataus","description":"Gen. Sg. von Krakatau (Insel)","base":"krakatau","source":"community","verified_by":"moderator"}
 {"word":"krakatit","description":"Subst. — fiktiver Sprengstoff aus dem Roman von Karel Čapek","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"krakauer","description":"Subst. — Bewohner von Krakau; auch eine Wurstsorte","base":null,"corpus_sources":["hunspell","wikipedia","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"krakau","description":"Subst., n. — Stadt in Polen","base":null,"source":"community","verified_by":"moderator"}
+{"word":"krakauer","description":"Subst., m. — Bewohner von Krakau; auch Subst, f. — eine Wurstsorte","base":null,"corpus_sources":["hunspell","wikipedia","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"krakauerin","description":"Subst., f. — Einwohnerin der polnischen Stadt Krakau","base":null,"source":"community","verified_by":"moderator"}
+{"word":"krakauerinnen","description":"Pl. von Krakauerin","base":"krakauerin","source":"community","verified_by":"moderator"}
+{"word":"krakauern","description":"Dat. Pl. von Krakauer","base":"krakauer","source":"community","verified_by":"moderator"}
+{"word":"krakauers","description":"Gen. Sg. von Krakauer (Einwohner)","base":"krakauer","source":"community","verified_by":"moderator"}
+{"word":"krakaus","description":"Gen. Sg. von Krakau (Stadt)","base":"krakau","source":"community","verified_by":"moderator"}
 {"word":"krake","description":"Subst. (ugs.) — Tintenfisch; umgangssprachlich auch für ungeschickten Menschen","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"krakeel","description":"Subst. — lauter, erregter Streit, Zank","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"krakeele","description":"Verb — 1. Person Sg. Konj. I von krakeelen; auch Imperativ Sg. (umgangssprachlich)","base":"krakeelen","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -143689,7 +143713,9 @@
 {"word":"mulde","description":"Subst., f. — flache, längliche Vertiefung im Gelände; Wanne, Trog","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"mulden","description":"Verb — in Mulden legen oder formen; auch Pl. von Mulde","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"muldental","description":"Subst. — Tal mit muldenförmigem Querschnitt","base":null,"corpus_sources":["hunspell","wikipedia","wortschatz"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
-{"word":"muli","description":"Subst., n. — Kreuzung aus Pferd und Esel, Maulesel","base":null,"source":"community","verified_by":"moderator"}
+{"word":"mulhouse","description":"Subst., n. — Stadt im Elsass","base":null,"source":"community","verified_by":"moderator"}
+{"word":"mulhouses","description":"Gen. Sg. von Mulhouse","base":"mulhouse","source":"community","verified_by":"moderator"}
+{"word":"muli","description":"Subst., n. — Kreuzung aus Pferd und Esel, Maulesel; auch Plural von Mulus","base":null,"source":"community","verified_by":"moderator"}
 {"word":"mulinier","description":"Imp. Sg. von mulinieren","base":"mulinieren","source":"community","verified_by":"moderator"}
 {"word":"muliniere","description":"1. Pers. Sg. Präs. von mulinieren","base":"mulinieren","source":"community","verified_by":"moderator"}
 {"word":"mulinieren","description":"Verb — Seidenfasern zwirnen; siehe auch moulinieren","base":null,"source":"community","verified_by":"moderator"}
@@ -143764,6 +143790,7 @@
 {"word":"multiplum","description":"Subst. (veraltet) — Vielfaches","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"multipol","description":"Adjektiv (Physik) — mit mehreren Polen","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"multis","description":"Pl. und Gen. Sg. von Multi","base":"multi","source":"community","verified_by":"moderator"}
+{"word":"mulus","description":"Subst., m. — 1. (lat.) Maultier 2. (scherzh., veraltend) Abiturient in der \"Mauleselzeit\" zwischen Abitur und Studium","base":null,"source":"community","verified_by":"moderator"}
 {"word":"mum","description":"Subst., f. — engl. Bezeichnung für Mutter, Mama","base":null,"source":"community","verified_by":"moderator"}
 {"word":"mumbeln","description":"Verb — undeutlich oder leise vor sich hin sprechen","base":null,"corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"mumie","description":"Subst. — einbalsamierter, konservierter Leichnam","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -145326,7 +145353,14 @@
 {"word":"mühlgängen","description":"Dativ Plural von Mühlgang","base":"mühlgang","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"mühlhaus","description":"Subst. — Gebäude, in dem sich die Mühle befindet; Mühlengebäude","base":null,"corpus_sources":["hunspell","wikipedia","wortschatz"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"mühlhause","description":"Dativ Singular von Mühlhaus","base":"mühlhaus","corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"mühlhausen","description":"Subst., n. — Stadt in Thüringen","base":null,"source":"community","verified_by":"moderator"}
+{"word":"mühlhausens","description":"Gen. Sg. von Mühlhausen","base":"mühlhausen","source":"community","verified_by":"moderator"}
 {"word":"mühlholz","description":"Subst. — Holz, das in einer Mühle verarbeitet wird oder für den Mühlenbau bestimmt ist","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"mühlhäuser","description":"Subst., m. — Einwohner von Mühlhausen","base":null,"source":"community","verified_by":"moderator"}
+{"word":"mühlhäuserin","description":"Subst., f. — Einwohnerin von Mühlhausen","base":null,"source":"community","verified_by":"moderator"}
+{"word":"mühlhäuserinnen","description":"Pl. von Mühlhäuserin","base":"mühlhäuserin","source":"community","verified_by":"moderator"}
+{"word":"mühlhäusern","description":"Dat. Pl. von Mühlhäuser","base":"mühlhäuser","source":"community","verified_by":"moderator"}
+{"word":"mühlhäusers","description":"Gen. Sg. von Mühlhäuser","base":"mühlhäuser","source":"community","verified_by":"moderator"}
 {"word":"mühlig","description":"Adj. — staubig, wie von Mehlstaub; mühlenartig","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"mühlkanal","description":"Subst. — Kanal, der Wasser zu einer Mühle leitet","base":null,"corpus_sources":["hunspell","wikipedia","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"mühlmann","description":"Subst. — Müller; Mühlenarbeiter","base":null,"corpus_sources":["wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
@@ -145491,7 +145525,9 @@
 {"word":"münchener","description":"Subst. — Einwohner von München; Adj. — aus München stammend","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"münchenern","description":"Dativ Plural von Münchener","base":"münchener","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"müncheners","description":"Genitiv Singular von Münchener","base":"münchener","source":"morphology","verified_by":"wiktionary-de"}
-{"word":"münchner","description":"Subst. — Einwohner von München","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz","ne_contracted"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"münchner","description":"Subst., m. — Einwohner von München","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz","ne_contracted"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"münchnerin","description":"Subst., f. — Einwohnerin der Stadt München","base":null,"source":"community","verified_by":"moderator"}
+{"word":"münchnerinnen","description":"Pl. von Münchnerin","base":"münchnerin","source":"community","verified_by":"moderator"}
 {"word":"münchnern","description":"Dativ Plural von Münchner","base":"münchner","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"münchners","description":"Genitiv Singular von Münchner","base":"münchner","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"mündchen","description":"Subst. (Diminutiv) — kleines Mundwerk, kleiner Mund","base":null,"corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -167407,6 +167443,13 @@
 {"word":"regenrohres","description":"Genitiv Singular von Regenrohr","base":"regenrohr","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"regenrohrs","description":"Genitiv Singular von Regenrohr","base":"regenrohr","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"regens","description":"Genitiv Singular von Regen","base":"regen","corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"regensburg","description":"Subst., n. — bayerische Stadt an der Donau","base":null,"source":"community","verified_by":"moderator"}
+{"word":"regensburger","description":"Subst., m. — Einwohner der Stadt Regensburg; auch Subst., f. — eine Wurstsorte","base":null,"source":"community","verified_by":"moderator"}
+{"word":"regensburgerin","description":"Subst., f. — Einwohnerin der Stadt Regensburg","base":null,"source":"community","verified_by":"moderator"}
+{"word":"regensburgerinnen","description":"Pl. von Regensburgerin","base":"regensburgerin","source":"community","verified_by":"moderator"}
+{"word":"regensburgern","description":"Dat. Pl. von Regensburger","base":"regensburger","source":"community","verified_by":"moderator"}
+{"word":"regensburgers","description":"Gen. Sg. von Regensburger","base":"regensburger","source":"community","verified_by":"moderator"}
+{"word":"regensburgs","description":"Gen. Sg. von Regensburg (Stadt)","base":"regensburg","source":"community","verified_by":"moderator"}
 {"word":"regent","description":"Subst., Mask. — Herrscher, Fürst","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"regentag","description":"Subst., Mask. — Tag, an dem es regnet","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"regentage","description":"Pl. von Regentag — Tag, an dem es regnet","base":"regentag","corpus_sources":["wiktionary","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -175620,7 +175663,7 @@
 {"word":"satirischer","description":"deklinierte Form von satirisch","base":"satirisch","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"satirisches","description":"deklinierte Form von satirisch","base":"satirisch","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"satnav","description":"Subst. (Kurzwort) — Satellitennavigationssystem","base":null,"corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
-{"word":"satori","description":"Subst. (Buddhismus) — plötzliche Erleuchtungserfahrung","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"satori","description":"Subst., n. — (Buddhismus) plötzliche Erleuchtungserfahrung","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"satoris","description":"Pl. von Satori","base":"satori","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"satrap","description":"Subst. (hist.) — Statthalter im alten Perserreich","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"satrapen","description":"Pl. von Satrap; auch Genitiv/Dativ Singular","base":"satrap","corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -195693,7 +195736,11 @@
 {"word":"säumtet","description":"2. Person Pl. Präteritum von säumen (zögern)","base":"säumen","corpus_sources":["wiktionary","hunspell"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"säure","description":"Subst. — chemische Verbindung mit pH-Wert < 7","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"säurearm","description":"Adj. — wenig Säure enthaltend","base":null,"corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"säurearme","description":"Deklinierte Form von säurearm","base":"säurearm","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"säurearme","description":"Dekl. von säurearm","base":"säurearm","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"säurearmem","description":"Dekl. von säurearm","base":"säurearm","source":"community","verified_by":"moderator"}
+{"word":"säurearmen","description":"Dekl. von säurearm","base":"säurearm","source":"community","verified_by":"moderator"}
+{"word":"säurearmer","description":"Dekl. von säurearm","base":"säurearm","source":"community","verified_by":"moderator"}
+{"word":"säurearmes","description":"Dekl. von säurearm","base":"säurearm","source":"community","verified_by":"moderator"}
 {"word":"säurebad","description":"Subst. — Bad aus Säure (z.B. in der Galvanotechnik)","base":null,"corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"säurebads","description":"Genitiv Singular von Säurebad","base":"säurebad","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"säurefass","description":"Subst. — Fass zur Aufbewahrung von Säure","base":null,"corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
@@ -195704,6 +195751,17 @@
 {"word":"säurerest","description":"Subst. — bei einer chemischen Reaktion verbleibender saurer Anteil","base":null,"corpus_sources":["hunspell","wikipedia"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"säurewert","description":"Subst. — Messwert für den Säuregrad, z.B. pH-Wert","base":null,"corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"säurezahl","description":"Subst. — chemische Kennzahl für freie Säuren in Fetten/Ölen","base":null,"corpus_sources":["hunspell","wikipedia"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"säureärmer","description":"dekl. Komp. von säurearm","base":"säurearm","source":"community","verified_by":"moderator"}
+{"word":"säureärmere","description":"Dekl. Komp. von säurearm","base":"säurearm","source":"community","verified_by":"moderator"}
+{"word":"säureärmerem","description":"Dekl. Komp. von säurearm","base":"säurearm","source":"community","verified_by":"moderator"}
+{"word":"säureärmeren","description":"Dekl. Komp. von säurearm","base":"säurearm","source":"community","verified_by":"moderator"}
+{"word":"säureärmerer","description":"Dekl. Komp. von säurearm","base":"säurearm","source":"community","verified_by":"moderator"}
+{"word":"säureärmeres","description":"Dekl. Komp. von säurearm","base":"säurearm","source":"community","verified_by":"moderator"}
+{"word":"säureärmst","description":"Abs. Superl. (Elativ) von säurearm","base":"säurearm","source":"community","verified_by":"moderator"}
+{"word":"säureärmste","description":"dekl. Superl. von säurearm","base":"säurearm","source":"community","verified_by":"moderator"}
+{"word":"säureärmstem","description":"Dekl. Superl. von säurearm","base":"säurearm","source":"community","verified_by":"moderator"}
+{"word":"säureärmsten","description":"Dekl. Superl. von säurearm","base":"säurearm","source":"community","verified_by":"moderator"}
+{"word":"säureärmster","description":"Dekl. Superl. von säurearm","base":"säurearm","source":"community","verified_by":"moderator"}
 {"word":"säusel","description":"Subst. (ugs.) — sanftes, leises Rauschen oder Summen","base":null,"corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"säusele","description":"Verb — 1. Person Sg. Konj. I / Imperativ Sg. von säuseln","base":"säuseln","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"säuseln","description":"Verb — leise, sanft rauschen oder summen","base":null,"corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -205705,7 +205763,7 @@
 {"word":"ulktest","description":"Präteritum 2. Person Singular von ulken","base":"ulken","corpus_sources":["wiktionary","hunspell"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"ulktet","description":"Verb — Präteritum von ulken (scherzen, Spaß machen)","base":"ulken","corpus_sources":["wiktionary","hunspell"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"ulkus","description":"Subst. (Med.) — Geschwür, Wunde","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"ulm","description":"Subst., f. — seitliche Fläche im Bergwerksgang","base":"ulms","source":"community","verified_by":"moderator"}
+{"word":"ulm","description":"Subst., f. — 1. Stadt an der Donau 2. seitliche Fläche im Bergwerksgang","base":null,"source":"community","verified_by":"moderator"}
 {"word":"ulme","description":"Subst. — Laubbaum der Gattung Ulmus","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"ulmen","description":"Pl. von Ulme (Baumart) und Ulm (Fläche eines Bergwerkgangs)","base":"ulme","corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"ulmenholz","description":"Subst. — Holz der Ulme","base":null,"corpus_sources":["hunspell","wikipedia"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -205714,6 +205772,7 @@
 {"word":"ulmerinnen","description":"Plural von Ulmerin","base":"ulmerin","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"ulmern","description":"Pl. von Ulmer (männl. Einwohner von Ulm) oder Dativ Pl. von Ulmer/Ulmerin","base":"ulmer","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"ulmers","description":null,"base":"ulmer","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"ulms","description":"Gen. Sg. von Ulm (Stadt)","base":"ulm","source":"community","verified_by":"moderator"}
 {"word":"ulna","description":"Subst. (anat.) — Elle (Knochen des Unterarms)","base":null,"corpus_sources":["wiktionary","wikipedia","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"ulnae","description":"Plural von Ulna","base":null,"source":"community","verified_by":"moderator"}
 {"word":"ulnar","description":"Adj. (anat.) — die Elle betreffend, zur Elle gehörend","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -229716,11 +229775,19 @@
 {"word":"würstles","description":"Genitiv Singular von Würstle (südwestdt. Diminutiv von Wurst)","base":"würstle","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"würstlin","description":null,"base":"wurst","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"würz","description":"Subst. (veraltet, geh.) — Würze, Gewürz; auch poet. für Reiz, Anmut","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"würzburg","description":"Subst., n. — Stadt in Unterfranken","base":null,"source":"community","verified_by":"moderator"}
 {"word":"würzburger","description":"Subst., m. — Einwohner der Stadt Würzburg","base":null,"source":"community","verified_by":"moderator"}
 {"word":"würzburgerin","description":"Subst., f. — Einwohnerin der Stadt Würzburg","base":null,"source":"community","verified_by":"moderator"}
 {"word":"würzburgerinnen","description":"Pl. von Würzburgerin","base":"würzburgerin","source":"community","verified_by":"moderator"}
 {"word":"würzburgern","description":"Dat. Pl. von Würzburger","base":"würzburger","source":"community","verified_by":"moderator"}
 {"word":"würzburgers","description":"Gen. Sg. von Würzburger","base":"würzburger","source":"community","verified_by":"moderator"}
+{"word":"würzburgisch","description":"Adj. — Würzburg betreffend, aus Würzburg stammend","base":null,"source":"community","verified_by":"moderator"}
+{"word":"würzburgische","description":"Dekl. von würzburgisch","base":"würzburgisch","source":"community","verified_by":"moderator"}
+{"word":"würzburgischem","description":"Dekl. von würzburgisch","base":"würzburgisch","source":"community","verified_by":"moderator"}
+{"word":"würzburgischen","description":"Dekl. von würzburgisch","base":"würzburgisch","source":"community","verified_by":"moderator"}
+{"word":"würzburgischer","description":"Dekl. von würzburgisch","base":"würzburgisch","source":"community","verified_by":"moderator"}
+{"word":"würzburgisches","description":"Dekl. von würzburgisch","base":"würzburgisch","source":"community","verified_by":"moderator"}
+{"word":"würzburgs","description":"Pl. von Würzburg","base":"würzburg","source":"community","verified_by":"moderator"}
 {"word":"würze","description":"Subst. — Geschmacksstoff, Gewürz","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"würzen","description":"Verb — mit Gewürzen versehen, Geschmack geben","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"würzend","description":"Partizip I von würzen","base":"würzen","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
