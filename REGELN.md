@@ -22,18 +22,25 @@ Als Maßstab für die Zulässigkeit von Wörtern auf spielwoerter.de dienen folg
 1. Zulässig sind alle Wörter, welche in einer der o. a. Publikationen als eigene Stichworteinträge angegeben sind und folgende Kriterien erfüllen:
    - a. sie bestehen aus einem einzigen zusammengeschriebenen Wort
    - b. sie bestehen maximal aus einem führenden Großbuchstaben
-   - c. sie enthalten keine Satz- oder Sonderzeichen (Ausnahmen: diakritische Zeichen an Buchstaben und Buchstabenverschmelzungen; Ausrufezeichen bei Interjektionen)
+   - c. sie enthalten keine Satz- oder Sonderzeichen (Ausnahmen: diakritische Zeichen an Buchstaben und Buchstabenverschmelzungen; Ausrufezeichen bei Interjektionen; Kommata bei Eigennamen; Schrägstriche bei der geografischen Zuordnung; Warenzeichen ®).    
    - d. sie werden nicht ausschließlich als Abkürzung aufgeführt
 2. Ebenso zulässig sind in den Stichworteinträgen von zulässigen Wörtern aufgeführte alternative Schreibweisen, auch wenn diese keinen eigenen Stichworteintrag haben.
-3. Zulässig sind auch Eigennamen von Personen, sofern sie einen eigenen Stichworteintrag haben. Auch die im Stichworteintrag aufgeführten Vornamen sind zulässig, sofern sie nicht nach Regel 1 unzulässig sind.
-   - Beispiel „Einstein, Albert“: Sowohl „Einstein“ als auch „Albert“ sind gültige Wörter.
-   - Beispiel „Rousseau, Jean-Jacques“: „Rousseau“ ist gültig, „Jean-Jacques“ nicht, da der Vorname einen Bindestrich enthält.
-   - Beispiel „Lessing, Gotthold Ephraim“: Sowohl „Lessing“ als auch „Gotthold“ als auch „Ephraim“ sind gültige Wörter.
+3. Zulässig sind auch Eigennamen von Personen, sofern sie einen eigenen Stichworteintrag haben. Auch die im Stichworteintrag aufgeführten Vornamen sind zulässig, sofern sie nicht nach Regel 1 unzulässig sind.   
 4. Alle Interjektionen sind zulässig, eventuelle Satzzeichen wie das Ausrufezeichen werden dabei ignoriert (siehe auch 1.c.).
 5. Alle grammatisch korrekten Beugungsformen der unter 1. bis 4. genannten zulässigen Wörter sind zulässig, maßgeblich für die Zulässigkeit sind die Beugungsregeln unter II.
 6. Sollte ein Wort nach den Regeln 1. bis 5. in einem der zugelassenen Wörterbücher zulässig sein, ist es auch dann zulässig, wenn dieses Wort in einem anderen der zugelassenen Wörterbücher als falsch aufgeführt wird.
 7. Ergibt sich für ein Wort aus den Regeln 1. bis 6. keine klare Zulässigkeit, so ist von seiner Zulässigkeit auszugehen.
-
+8. Beispiele für die Zulässigkeit von Wörtern, deren Stichworteinträge mit Satz-, Sonder- oder diakritischen Zeichen versehen sind, sowie ihre Transponierung in die Datenbank:
+    - **Diakritische Zeichen**: "Cœur" ↦ "Coeur"; "Chloë" ↦ "Chloe"; "Piñata" ↦ "Pinata"
+    - **Ausrufezeichen**: "bst!" ↦ "bst"; "eh!" ↦ "eh"
+    - **Kommata**: "Adenauer, Konrad" ↦ "Adenauer" und "Konrad"; „Einstein, Albert“ ↦ „Einstein“ und „Albert“
+    - **Schrägstriche**: "Mühlhausen/Thürigen" ↦ "Mühlhausen" und "Thüringen";
+    - **Warenzeichen**: "Cadillac®" ↦ "Cadillac"; "Rollerblade®" ↦ "Rollerblade"
+9. Beispiele für die Unzulässigkeit von Wörtern, deren Stichworteinträge aus einem oder mehreren Großbuchstaben sowie Satz- und Sonderzeichen bestehen:
+    - **Großbuchstaben**: "GmbH"; "McCarthyismus"; "WLAN"
+    - **Satzzeichen**: "A-Dur-Tonleiter"; "Baden-Württemberg"; "bzw."; "Dipl.-Volksw."; "Ku'­damm"; "Rock 'n' Roll"
+    - **Sonderzeichen**: "CO₂"; "LGBTQ+"
+    - **Schrägstriche**: "c/o"; "km/h" 
 ---
 
 ## II. Beugungsregeln
