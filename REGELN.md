@@ -103,9 +103,9 @@ Da die Regeln für die Beugung von Eigennamen, Vor- und Familiennamen in den Scr
 - **Fremdwörtliche Adjektive**: Grundsätzlich deklinier- und steigerbar, AUSSER als indeklinabel gekennzeichnet (z.B. clean, crazy, halal, haram).
 - **trendy, happy, sexy, unsexy**: Steigerung erlaubt (trendyer, sexysten), aber KEINE Deklination in keiner Stufe.
 - **Farbadjektive**: Nur blau, blond, braun, gelb, grau, grün, rot, schwarz, weiß dürfen gesteigert werden. Fremdwörtliche und zusammengesetzte Farbadjektive nicht.
-- **Elativformen**: Der unflektierte, absolute Superlativ kann für alle Adjektive, die steigerbar sind, gebildet werden. Beispiele: finsterst, brutalst. **Achtung: Dies ist eine Ausnahme von den Scrabble-Regeln!**
 - **Zahlenadjektive**: Ordinalzahlen von jeder Kardinalzahl ableitbar; Zusammensetzungen mit -fach, -jährig, -mal, -malig, -teilig für 2–12; Zehner 20–90 substantivierbar; Adverbien mit -tens/-stens gültig.
-
+- **Herkunftsadjektive**: Adjektive, die sich von Ländern, Regionen, Städten, Völkern, Volksstämmen, Ethnien etc. ableiten, sind grundsätzlich steigerbar. Beispiele: französischte, britischster, schwäbischere, münchnerischere. **Achtung: Dies ist eine Ausnahme von den Scrabble-Regeln!**
+- **Elativformen**: Der unflektierte, absolute Superlativ kann für alle Adjektive, die steigerbar sind, gebildet werden. Beispiele: finsterst, brutalst. **Achtung: Dies ist eine Ausnahme von den Scrabble-Regeln!**
 ### e-Tilgung bei Adjektiven
 
 - **Endung -el**: e MUSS bei Deklination entfallen (z.B. eitle, nicht eitele; dunkle, nicht dunkele).
