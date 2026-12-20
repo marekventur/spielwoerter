@@ -1,15 +1,15 @@
 {
   "generated": "2026-12-20",
   "accepted": {
-    "total": 240019,
+    "total": 240018,
     "by_source": {
       "community": 9835,
       "curated": 102,
-      "llm": 167199,
+      "llm": 167198,
       "morphology": 62883
     },
     "by_classification_pass": {
-      "double-pass-agree": 134408,
+      "double-pass-agree": 134407,
       "tiebreaker": 32791
     },
     "length_distribution": {
@@ -20,7 +20,7 @@
       "6": 19328,
       "7": 32940,
       "8": 51529,
-      "9": 75531,
+      "9": 75530,
       "10": 27196,
       "11": 17057,
       "12": 2093,
@@ -39,10 +39,10 @@
   },
   "oracle": {
     "reference_total": 184243,
-    "precision_pct": 72.7548,
+    "precision_pct": 72.7552,
     "recall_pct": 75.7923,
     "true_positives": 139642,
-    "false_positives": 52293,
+    "false_positives": 52292,
     "false_negatives": 44601
   }
 }
