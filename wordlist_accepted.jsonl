@@ -36375,7 +36375,6 @@
 {"word":"biosprits","description":null,"base":"biosprit","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"biostoffe","description":"Pl. von Biostoff","base":"biostoff","corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"biostrom","description":"Subst. — aus Biomasse erzeugter elektrischer Strom","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
-{"word":"biota","description":"Subst. (Pl.) — Gesamtheit der Lebewesen eines Gebiets","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"biotech","description":"Subst. (Kurzwort) — Kurzform für Biotechnologie","base":null,"corpus_sources":["hunspell","wikipedia","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"biotee","description":"Subst. — Tee aus ökologischem Anbau","base":null,"corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"biotees","description":null,"base":"biotee","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
@@ -41906,6 +41905,7 @@
 {"word":"bundestagen","description":"Dativ Plural von Bundestag","base":"bundestag","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"bundestages","description":"Genitiv Singular von Bundestag","base":"bundestag","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"bundestags","description":"Genitiv Singular von Bundestag","base":"bundestag","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"bundeswehr","description":"Subst., f. — die Streitkräfte der Bundesrepublik Deutschland","base":null,"source":"community","verified_by":"moderator"}
 {"word":"bundesämter","description":"Nominativ/Genitiv/Akkusativ Plural von Bundesamt","base":"bundesamt","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"bundesämtern","description":"Dativ Plural von Bundesamt","base":"bundesamt","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"bundfalte","description":"Subst. — Falte in einem Stoff oder Papier","base":null,"corpus_sources":["hunspell","wikipedia"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -47814,6 +47814,8 @@
 {"word":"deklarant","description":"Subst. — Person, die eine Erklärung abgibt (z.B. Steuererklärung)","base":null,"corpus_sources":["hunspell","wikipedia"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"deklarier","description":"Verb — 1. Person Sg. Indikativ Präsens von deklarieren","base":"deklarieren","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"deklassen","description":"Verb — jmdn. in eine niedrigere Klasse einstufen, deutlich übertreffen","base":null,"corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"deklination","description":"Subst., f. — 1. Beugung von Substantiven, Adjektiven, Pronomen und Numerales 2. (Astron.) Abweichung vom Himmelsäquator 3. (Physik) Abweichung der Kompassnadel von der Nordrichtung","base":null,"source":"community","verified_by":"moderator"}
+{"word":"deklinationen","description":"Pl. von Deklination","base":"deklination","source":"community","verified_by":"moderator"}
 {"word":"deklinier","description":"Verb — (Grammatik) ein Wort nach Fall, Zahl und Geschlecht beugen","base":"deklinieren","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"deko","description":"Subst. (ugs., kurz für) — Dekoration","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"dekodier","description":"Verb — Imperativ Singular von dekodieren","base":"dekodieren","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -52457,7 +52459,6 @@
 {"word":"dung","description":"Subst. (engl. Lehnwort) — Dünger, Mist","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"dunge","description":null,"base":"dung","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"dungeon","description":"Subst. (aus dem Engl.) — Verlies, Kerker (als Lehnwort etabliert)","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","wortschatz"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
-{"word":"dunger","description":"Subst. (landsch., veraltet) — Dünger, Mist","base":null,"corpus_sources":["wikipedia","gutenberg"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"dunges","description":"Genitiv Singular von Dung (Mist, Dünger)","base":"dung","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"dunggabel","description":"Subst. — Gabel zum Verteilen von Dung","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"dunggrube","description":"Subst. — Grube zur Lagerung von Dung","base":null,"corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -55703,6 +55704,12 @@
 {"word":"eingelegten","description":"deklinierte Form von eingelegt","base":"eingelegt","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"eingelegter","description":"deklinierte Form von eingelegt","base":"eingelegt","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"eingelegtes","description":"deklinierte Form von eingelegt","base":"eingelegt","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"eingeleimt","description":"Part. II von einleimen","base":"einleimen","source":"community","verified_by":"moderator"}
+{"word":"eingeleimte","description":"dekl. Part. II von einleimen","base":"einleimen","source":"community","verified_by":"moderator"}
+{"word":"eingeleimtem","description":"dekl. Part. II von einleimen","base":"einleimen","source":"community","verified_by":"moderator"}
+{"word":"eingeleimten","description":"dekl. Part. II von einleimen","base":"einleimen","source":"community","verified_by":"moderator"}
+{"word":"eingeleimter","description":"dekl. Part. II von einleimen","base":"einleimen","source":"community","verified_by":"moderator"}
+{"word":"eingeleimtes","description":"dekl. Part. II von einleimen","base":"einleimen","source":"community","verified_by":"moderator"}
 {"word":"eingeleitet","description":"Partizip II von einleiten","base":"einleiten","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"eingelenkt","description":"Partizip II von einlenken","base":"einlenken","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"eingelernt","description":"Partizip II von einlernen","base":"einlernen","source":"morphology","verified_by":"wiktionary-de"}
@@ -56370,6 +56377,23 @@
 {"word":"einlegten","description":"Verb — 1./3. Person Plural Präteritum von einlegen","base":"einlegen","corpus_sources":["wiktionary","hunspell","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"einlegtet","description":"Verb — 2. Person Plural Präteritum von einlegen","base":"einlegen","corpus_sources":["wiktionary","hunspell"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"einlegung","description":"Subst. — das Einlegen; Vorgang oder Ergebnis des Einlegens","base":null,"corpus_sources":["hunspell","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"einleime","description":"1. Pers. Sg. Präs. (Nebensatz) von einleimen","base":"einleimen","source":"community","verified_by":"moderator"}
+{"word":"einleimen","description":"Verb — mit Leim bestreichen oder durch Leimen in etwas befestigen","base":null,"source":"community","verified_by":"moderator"}
+{"word":"einleimend","description":"Part. I von einleimen","base":"einleimen","source":"community","verified_by":"moderator"}
+{"word":"einleimende","description":"dekl. Part. I von einleimen","base":"einleimen","source":"community","verified_by":"moderator"}
+{"word":"einleimendem","description":"dekl. Part. I von einleimen","base":"einleimen","source":"community","verified_by":"moderator"}
+{"word":"einleimenden","description":"dekl. Part. I von einleimen","base":"einleimen","source":"community","verified_by":"moderator"}
+{"word":"einleimender","description":"dekl. Part. I von einleimen","base":"einleimen","source":"community","verified_by":"moderator"}
+{"word":"einleimendes","description":"dekl. Part. I von einleimen","base":"einleimen","source":"community","verified_by":"moderator"}
+{"word":"einleimens","description":"Genitiv des substantivierten Infinitivs von einleimen","base":"einleimen","source":"community","verified_by":"moderator"}
+{"word":"einleimest","description":"Konj. I, 2. Pers. Sg. von einleimen","base":"einleimen","source":"community","verified_by":"moderator"}
+{"word":"einleimet","description":"Konj. I, 2. Pers. Pl. von einleimen","base":"einleimen","source":"community","verified_by":"moderator"}
+{"word":"einleimst","description":"2. Pers. Sg. Präs. (Nebensatz) von einleimen","base":"einleimen","source":"community","verified_by":"moderator"}
+{"word":"einleimt","description":"3. Pers. Sg. Präs. (Nebensatz) von einleimen","base":"einleimen","source":"community","verified_by":"moderator"}
+{"word":"einleimte","description":"Prät. (Nebensatz) von einleimen","base":"einleimen","source":"community","verified_by":"moderator"}
+{"word":"einleimten","description":"Prät. Pl. (Nebensatz) von einleimen","base":"einleimen","source":"community","verified_by":"moderator"}
+{"word":"einleimtest","description":"2. Pers. Sg. Prät. von einleimen","base":"einleimen","source":"community","verified_by":"moderator"}
+{"word":"einleimtet","description":"2. Pers. Pl. Prät. von einleimen","base":"einleimen","source":"community","verified_by":"moderator"}
 {"word":"einleit","description":"2. Person Sg. Imperativ von einleiten","base":"einleiten","corpus_sources":["gutenberg"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"einleite","description":"1. Person Singular Konjunktiv I von einleiten","base":"einleiten","corpus_sources":["wiktionary","hunspell","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"einleiten","description":"Verb — etwas beginnen, in Gang setzen","base":null,"corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -57722,6 +57746,7 @@
 {"word":"einzulangen","description":"Infinitiv mit zu von einlangen","base":"einlangen","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"einzulassen","description":"Infinitiv mit zu von einlassen","base":"einlassen","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"einzulegen","description":"Infinitiv mit zu von einlegen","base":"einlegen","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"einzuleimen","description":"Inf. mit zu von einleimen","base":"einleimen","source":"community","verified_by":"moderator"}
 {"word":"einzuleiten","description":"Infinitiv mit zu von einleiten","base":"einleiten","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"einzulenken","description":"Infinitiv mit zu von einlenken","base":"einlenken","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"einzulernen","description":"Infinitiv mit zu von einlernen","base":"einlernen","source":"morphology","verified_by":"wiktionary-de"}
@@ -58888,7 +58913,6 @@
 {"word":"elidierst","description":null,"base":"elidiere","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"elidiert","description":"Partizip II von elidieren — ausgelassen, weggelassen","base":"elidieren","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"elidierte","description":"Präteritum/konjugierte Form von elidieren — ließ aus, ließ weg","base":"elidieren","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"elimine","description":"Verb (1./3. Person Sg. Konj. I) — entfernen, ausschalten","base":"eliminieren","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"eliminier","description":"Verb — Imperativ Singular von eliminieren","base":"eliminieren","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"elinvar","description":"Subst. — nickelhaltige, temperaturunempfindliche Stahllegierung","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"elision","description":"Subst. (f.) — das Auslassen eines Vokals oder einer Silbe","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -66934,7 +66958,7 @@
 {"word":"eventuellen","description":"deklinierte Form von eventuell","base":"eventuell","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"eventueller","description":"deklinierte Form von eventuell","base":"eventuell","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"eventuelles","description":"deklinierte Form von eventuell","base":"eventuell","source":"morphology","verified_by":"wiktionary-de"}
-{"word":"ever","description":"Subst. (veraltet, poet.) — Eber, männliches Wildschwein","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"ever","description":"Adv. — überhaupt, in jeder Hinsicht","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"evergreen","description":"Subst. — immergrüne Pflanze; zeitlos beliebter Song/Film","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"evergreens","description":"Genitiv Singular, Plural von Evergreen","base":"evergreen","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"eversion","description":"Subst. (Med.) — Auswärtsdrehung, Ausstülpung","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -71371,7 +71395,6 @@
 {"word":"feze","description":null,"base":"fes","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"fezen","description":null,"base":"fes","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"fezes","description":null,"base":"fes","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"fiacre","description":"Subst. (veraltet) — einspänniger, leichter Mietwagen; historische Droschke","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"fiaker","description":"Subst. (m.) — Pferdedroschke, Mietkutsche","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"fiakern","description":"Verb — mit einem Fiaker fahren; umgangssprachlich auch: herumfahren, umherfahren","base":null,"corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"fiakers","description":"Pl. von Fiaker (veraltet) oder Genitiv Singular von Fiaker","base":"fiaker","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
@@ -91879,7 +91902,6 @@
 {"word":"glaubhafter","description":"deklinierte Form von glaubhaft","base":"glaubhaft","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"glaubhaftes","description":"deklinierte Form von glaubhaft","base":"glaubhaft","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"glaubig","description":"Adj. — gläubig (veraltete/landschaftliche Schreibweise)","base":"gläubig","corpus_sources":["gutenberg"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"glaubn","description":"Verb (ugs., dial.) — 1. Person Sg. Präsens oder Infinitiv von glauben (e-Tilgung)","base":"glauben","corpus_sources":["gutenberg","wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"glaubst","description":"Verb — 2. Person Singular Indikativ Präsens von glauben","base":"glauben","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"glaubt","description":"Verb — 3. Person Singular Indikativ Präsens von glauben","base":"glauben","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"glaubte","description":"Verb — 1./3. Person Singular Präteritum von glauben","base":"glauben","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -95548,7 +95570,6 @@
 {"word":"gummösen","description":null,"base":"gummose","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"gummöser","description":null,"base":"gummose","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"gummöses","description":null,"base":"gummose","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"gump","description":"Subst. (m., südd., österr., schweiz.) — kleiner Teich, Tümpel","base":null,"corpus_sources":["wikipedia","gutenberg","wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gumpe","description":"Subst. (f., südd., österr., schweiz.) — kleiner Teich, Tümpel","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gumpel","description":"Subst. (m., südd., österr., schweiz.) — kleiner Teich, Tümpel","base":null,"corpus_sources":["wikipedia","gutenberg","kaikki_forms"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gumpen","description":"Verb (südd., österr., schweiz.) — hüpfen, springen","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
@@ -96393,7 +96414,10 @@
 {"word":"haarenden","description":"Dekliniertes Partizip I von haaren (versch. Kasus/Genera Pl., Dativ Mask./Neut. Sg.)","base":"haaren","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"haarender","description":"Dekliniertes Partizip I von haaren (Gen./Dat. Fem. Sg., Gen. Pl., Nom. Mask. Sg.)","base":"haaren","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"haarendes","description":null,"base":"haarend","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"haarens","description":"Gen. Sg. des substantivierten Infinitivs von haaren","base":"haaren","source":"community","verified_by":"moderator"}
 {"word":"haares","description":"Genitiv Singular von Haar","base":"haar","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"haarest","description":"Konj. I, 2. Pers. Sg. von haaren","base":"haaren","source":"community","verified_by":"moderator"}
+{"word":"haaret","description":"Konj. I, 2. Pers. Pl. von haaren","base":"haaren","source":"community","verified_by":"moderator"}
 {"word":"haarfarbe","description":"Subst. — Farbe der Kopfhaare","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"haarfarben","description":"Plural von Haarfarbe","base":"haarfarbe","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"haarfein","description":"Adj. — sehr fein, dünn wie ein Haar","base":null,"corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -98052,7 +98076,6 @@
 {"word":"hannovers","description":"Adjektiv — auf Hannover bezogen, aus Hannover stammend","base":"hannoversch","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"hans","description":"Gen. Sg. & Pl. von Han (Herberge)","base":"han","source":"community","verified_by":"moderator"}
 {"word":"hansa","description":"Subst. — historische Bezeichnung für Kaufmanns- oder Städtebund (z.B. Hanse)","base":null,"corpus_sources":["hunspell","wikipedia","gutenberg","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"hansard","description":"Subst. — amtliches Protokoll der Parlamentsdebatten im britischen Unterhaus","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"hansas","description":"Pl. von Hansa (historischer Städtebund)","base":"hansa","corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"hanse","description":"Subst. (hist.) — mittelalterlicher Kaufmannsbund","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"hanseat","description":"Subst. — Angehöriger der Hanse","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -111928,7 +111951,6 @@
 {"word":"jenischster","description":"Superlativ, dekliniert von jenisch","base":"jenisch","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"jenischstes","description":"Superlativ, dekliniert von jenisch","base":"jenisch","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"jenkka","description":"Subst. (finn.) — finnischer Paartanz","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
-{"word":"jenot","description":"Subst. — Marderhund (Nyctereutes procyonoides)","base":null,"corpus_sources":["wiktionary","wikipedia"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"jens","description":"Gen. Sg. & Pl. von Jen (jap. Währungseinheit)","base":"jen","source":"community","verified_by":"moderator"}
 {"word":"jenseitig","description":"Adj. — auf der anderen Seite befindlich; diesseitig entgegengesetzt","base":null,"corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"jenseitige","description":"deklinierte Form von jenseitig","base":"jenseitig","source":"morphology","verified_by":"wiktionary-de"}
@@ -111943,7 +111965,6 @@
 {"word":"jerk","description":"Subst. (engl. Lehnwort) — ruckartige Bewegung; umg. für unsympathischen Menschen","base":null,"corpus_sources":["wiktionary","wikipedia"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"jerks","description":"Pl. von Jerk","base":"jerk","corpus_sources":["wiktionary","wikipedia","wortschatz"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"jeroboam","description":"Subst. — große Wein- oder Sektflasche (ca. 3 Liter)","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"jerrican","description":"Subst. (auch Jerrycan) — blecherne, rechteckige Kraftstoffkanister","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"jerrycan","description":"Subst. (Lehnwort) — fassförmiger Benzinkanister","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"jersey","description":"Subst. (Textilw.) — ein Strickstoff; Pullover aus diesem Stoff","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"jerseys","description":"Pl. von Jersey","base":"jersey","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -115511,6 +115532,7 @@
 {"word":"kaufkurses","description":"Genitiv Singular von Kaufkurs","base":"kaufkurs","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"kaufladen","description":"Subst., m. — Spielzeugladen für Kinder","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kaufladens","description":"Genitiv Singular von Kaufladen","base":"kaufladen","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"kauflaune","description":"Subst., f. — Bereitschaft oder Lust, Geld für Einkäufe auszugeben","base":null,"source":"community","verified_by":"moderator"}
 {"word":"kaufleute","description":"Pl. von Kaufmann","base":"kaufmann","corpus_sources":["wiktionary","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kaufleuten","description":"Dativ Plural von Kaufleute","base":"kaufleute","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"kaufliste","description":"Subst. (f.) — Liste von Dingen, die gekauft werden sollen oder wurden","base":null,"corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -124152,7 +124174,6 @@
 {"word":"krügchens","description":"Genitiv Singular von Krügchen (Diminutiv von Krug)","base":"krügchen","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"krüge","description":"Pl. von Krug","base":"krug","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"krügel","description":"Subst., Neutr. — Diminutiv von Krug; kleines Gefäß","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"krügele","description":"Dativ Singular von Krügel","base":"krügel","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"krügeln","description":"Verb — (regional/schweiz.) aus einem Krug trinken; schlürfen","base":null,"corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"krügels","description":null,"base":"krügel","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"krügen","description":"Verb — (selten) in Krüge füllen; auch: sich krümmen","base":null,"corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -209255,6 +209276,7 @@
 {"word":"ungarischen","description":"deklinierte Form von ungarisch","base":"ungarisch","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"ungarischer","description":"deklinierte Form von ungarisch","base":"ungarisch","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"ungarisches","description":"deklinierte Form von ungarisch","base":"ungarisch","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"ungarn","description":"Subst., n. — Staat in Südosteuropa; auch Pl. von Ungar (Einwohner Ungarns)","base":"hu","source":"community","verified_by":"moderator"}
 {"word":"ungarns","description":null,"base":"hu","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"ungaro","description":"Subst. (veraltet) — Einwohner Ungarns, Ungar","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"ungeahnt","description":"Adj. — nicht geahnt, nicht erwartet, überraschend groß","base":null,"corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
