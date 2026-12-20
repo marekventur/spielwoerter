@@ -15446,6 +15446,12 @@
 {"word":"anzuführen","description":"Infinitiv mit zu von anführen","base":"anführen","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"anzufüllen","description":"Infinitiv mit zu von anfüllen","base":"anfüllen","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"anzufüttern","description":"Infinitiv mit zu von anfüttern","base":"anfüttern","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"anzufütternd","description":"Gerundiv von anfüttern","base":"anfüttern","source":"community","verified_by":"moderator"}
+{"word":"anzufütternde","description":"dekl. Gerundiv von anfüttern","base":"anfüttern","source":"community","verified_by":"moderator"}
+{"word":"anzufütterndem","description":"dekl. Gerundiv von anfüttern","base":"anfüttern","source":"community","verified_by":"moderator"}
+{"word":"anzufütternden","description":"dekl. Gerundiv von anfüttern","base":"anfüttern","source":"community","verified_by":"moderator"}
+{"word":"anzufütternder","description":"dekl. Gerundiv von anfüttern","base":"anfüttern","source":"community","verified_by":"moderator"}
+{"word":"anzufütterndes","description":"dekl. Gerundiv von anfüttern","base":"anfüttern","source":"community","verified_by":"moderator"}
 {"word":"anzug","description":"Subst. — formelle Bekleidung für Herren, bestehend aus Jackett und Hose","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"anzugaffen","description":"Infinitiv mit zu von angaffen","base":"angaffen","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"anzuge","description":null,"base":"anzug","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
@@ -57747,6 +57753,12 @@
 {"word":"einzulassen","description":"Infinitiv mit zu von einlassen","base":"einlassen","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"einzulegen","description":"Infinitiv mit zu von einlegen","base":"einlegen","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"einzuleimen","description":"Inf. mit zu von einleimen","base":"einleimen","source":"community","verified_by":"moderator"}
+{"word":"einzuleimend","description":"Gerundiv von einleimen","base":"einleimen","source":"community","verified_by":"moderator"}
+{"word":"einzuleimende","description":"dekl. Gerundiv von einleimen","base":"einleimen","source":"community","verified_by":"moderator"}
+{"word":"einzuleimendem","description":"dekl. Gerundiv von einleimen","base":"einleimen","source":"community","verified_by":"moderator"}
+{"word":"einzuleimenden","description":"dekl. Gerundiv von einleimen","base":"einleimen","source":"community","verified_by":"moderator"}
+{"word":"einzuleimender","description":"dekl. Gerundiv von einleimen","base":"einleimen","source":"community","verified_by":"moderator"}
+{"word":"einzuleimendes","description":"dekl. Gerundiv von einleimen","base":"einleimen","source":"community","verified_by":"moderator"}
 {"word":"einzuleiten","description":"Infinitiv mit zu von einleiten","base":"einleiten","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"einzulenken","description":"Infinitiv mit zu von einlenken","base":"einlenken","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"einzulernen","description":"Infinitiv mit zu von einlernen","base":"einlernen","source":"morphology","verified_by":"wiktionary-de"}
@@ -70254,15 +70266,17 @@
 {"word":"fender","description":"Subst., m. — Seewesen: Schutzpolster an Schiffen oder Booten","base":null,"source":"community","verified_by":"moderator"}
 {"word":"fendern","description":"Dat. Pl. von Fender","base":"fender","source":"community","verified_by":"moderator"}
 {"word":"fenders","description":"Gen. Sg. von Fender","base":"fender","source":"community","verified_by":"moderator"}
-{"word":"fenek","description":"Subst. — Wüstenfuchs (Fennek)","base":null,"corpus_sources":["kaikki_forms"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"feneks","description":"Genitiv von Fenek","base":null,"source":"community","verified_by":"moderator"}
+{"word":"fenek","description":"Subst., m. — Wüstenfuchs, ein kleines, fuchsartiges Raubtier","base":null,"corpus_sources":["kaikki_forms"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"feneke","description":"Dat. Pl. von Fenek (Wüstenfuchs)","base":"fenek","source":"community","verified_by":"moderator"}
+{"word":"feneken","description":"Dat. Pl. von Fenek (Wüstenfuchs)","base":"fenek","source":"community","verified_by":"moderator"}
+{"word":"feneks","description":"Gen. Sg. von Fenek (Wüstenfuchs)","base":"fenek","source":"community","verified_by":"moderator"}
 {"word":"fenestra","description":"Subst. (medizinisch/anatomisch) — Fenster, Öffnung","base":null,"corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"fengshui","description":"Subst. (n.) — chinesische Harmonielehre zur Raumgestaltung","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"fenichel","description":"Subst. — (selten/veraltet) Fenchel (Pflanze)","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"fenland","description":"Subst. — Feuchtgebiet, Sumpfland","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"fenn","description":"Subst. — Sumpf, Moor","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"fenne","description":"Subst. (landsch.) — Sumpf, Moor","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"fennek","description":null,"base":"fenek","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"fennek","description":"Subst., m. — Wüstenfuchs, ein kleines, fuchartiges Raubtier","base":null,"corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"fenneke","description":null,"base":"fenek","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"fenneken","description":null,"base":"fenek","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"fenneks","description":null,"base":"fenek","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
