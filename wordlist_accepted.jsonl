@@ -131661,6 +131661,7 @@
 {"word":"linalool","description":"Subst. (Chemie) — ein farbloses, duftendes Terpenalkohol in ätherischen Ölen","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"lind","description":"Adj. — sanft, mild, weich (veraltet/gehoben)","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"lindan","description":"Subst., n. — Handelsname für ein Insektizid, heute weitgehend verboten","base":null,"source":"community","verified_by":"moderator"}
+{"word":"lindans","description":"Gen. Sg. von Lindan (Insektizid)","base":"lindan","source":"community","verified_by":"moderator"}
 {"word":"lindauer","description":"Subst. — Einwohner von Lindau","base":null,"corpus_sources":["hunspell","wikipedia","gutenberg","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"linde","description":"Subst. — Laubbaum der Gattung Tilia","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"lindem","description":null,"base":"lind","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
@@ -188884,6 +188885,7 @@
 {"word":"spuler","description":"Subst. — Person oder Gerät, das etwas aufspult","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"spulerei","description":"Subst. — umgangssprachlich für unnötiges oder lästiges Spulen","base":null,"corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"spulern","description":"Dat. Pl. von Spuler","base":"spuler","source":"community","verified_by":"moderator"}
+{"word":"spulers","description":"Gen. Sg. von Spuler","base":"spuler","source":"community","verified_by":"moderator"}
 {"word":"spulest","description":"2. Person Singular Konjunktiv I von spulen","base":"spulen","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"spulet","description":"2. Person Plural Konjunktiv I von spulen","base":"spulen","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"spulrad","description":"Subst. — Rad zum Aufspulen von Draht, Garn o.Ä","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
