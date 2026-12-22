@@ -83585,6 +83585,7 @@
 {"word":"gekackten","description":"Partizip II von kacken, adjektivisch dekliniert (Genitiv/Dativ/Akkusativ Singular maskulin, Genitiv Singular/Dativ Plural aller Genera, Akkusativ Plural)","base":"kacken","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gekackter","description":"Partizip II von kacken, adjektivisch dekliniert (Nominativ Singular maskulin, Genitiv/Dativ Singular feminin, Genitiv Plural)","base":"kacken","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gekacktes","description":"Partizip II von kacken, adjektivisch dekliniert (Nominativ/Akkusativ Singular neutrum)","base":"kacken","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"gekahmt","description":"Part. II von kahmen","base":"kahmen","source":"community","verified_by":"moderator"}
 {"word":"gekakelt","description":"Partizip II von kakeln (ugs. für schwatzen, plappern)","base":"kakeln","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gekalauert","description":"Partizip II von kalauern","base":"kalauern","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"gekalbt","description":"Partizip II von kalben (ein Kalb gebären)","base":"kalben","corpus_sources":["wiktionary","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -113397,19 +113398,36 @@
 {"word":"kahlsten","description":"Superlativ von kahl, deklinierte Form (Dativ Pl., alle Gen. Pl.)","base":"kahl","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kahlster","description":"Superlativ von kahl, deklinierte Form (Gen. Fem. Sg., Gen. Pl.)","base":"kahl","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kahlstes","description":"Superlativ von kahl, deklinierte Form (Nom./Akk. Neutr. Sg.)","base":"kahl","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"kahm","description":"Adj. — mit einem dünnen, weißen Belag -Bakterien- (z.B. von Wein, Bier)","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"kahme","description":"1. Person Sg. Konjunktiv I von kahmen (veraltet für 'kommen')","base":"kahmen","corpus_sources":["wiktionary","wikipedia","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
-{"word":"kahmes","description":null,"base":"kahm","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"kahmhaut","description":"Subst., f. — Haut, die sich auf gegorenen Flüssigkeiten bildet","base":null,"corpus_sources":["hunspell","wikipedia","gutenberg"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"kahm","description":"Subst., m. — Gesamtheit der Mikroorkanismen, welche die Kahmhaut bilden","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"kahme","description":"1. Pers. Sg. Präs. von kahmen","base":"kahmen","corpus_sources":["wiktionary","wikipedia","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"kahmend","description":"Part. I von kahmen","base":"kahmen","source":"community","verified_by":"moderator"}
+{"word":"kahmende","description":"dekl. Part. I von kahmen","base":"kahmen","source":"community","verified_by":"moderator"}
+{"word":"kahmendem","description":"dekl. Part. I von kahmen","base":"kahmen","source":"community","verified_by":"moderator"}
+{"word":"kahmenden","description":"dekl. Part. I von kahmen","base":"kahmen","source":"community","verified_by":"moderator"}
+{"word":"kahmender","description":"dekl. Part. I von kahmen","base":"kahmen","source":"community","verified_by":"moderator"}
+{"word":"kahmendes","description":"dekl. Part. I von kahmen","base":"kahmen","source":"community","verified_by":"moderator"}
+{"word":"kahmens","description":"Gen. Sg. des subst. Infinitivs von kahmen","base":"kahmen","source":"community","verified_by":"moderator"}
+{"word":"kahmes","description":"Gen. Sg. von Kahm (Biofilm)","base":"kahm","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"kahmest","description":"Konj. I, 2. Pers. Sg. von kahmen","base":"kahmen","source":"community","verified_by":"moderator"}
+{"word":"kahmet","description":"Konj. I, 2. Pers. Pl. von kahmen","base":"kahmen","source":"community","verified_by":"moderator"}
+{"word":"kahmhaut","description":"Subst., f. — Biofilm aus Mikroorganismen, der sich an den Grenzflächen vom Medien, beispielsweise Wasser und Luft, bildet","base":null,"corpus_sources":["hunspell","wikipedia","gutenberg"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kahmhefe","description":"Subst., f. — Hefe, die eine Kahmhaut bildet","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kahmhefen","description":"Pl. von Kahmhefe","base":"kahmhefe","corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"kahmhäute","description":"Nom. Pl. von Kahmhaut","base":"kahmhaut","source":"community","verified_by":"moderator"}
+{"word":"kahmhäuten","description":"Dat. Pl. von Kahmhaut","base":"kahmhaut","source":"community","verified_by":"moderator"}
 {"word":"kahmig","description":"Adj. — mit einer Kahmhaut bedeckt; schmierig","base":null,"corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kahmige","description":"Deklinierte Form von kahmig (z.B. eine kahmige Oberfläche)","base":"kahmig","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kahmigem","description":"Deklinierte Form von kahmig (Adjektiv) — mit Kahm bedeckt, schimmelartig","base":"kahmig","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kahmigen","description":"Deklinierte Form von kahmig (Adjektiv) — mit Kahm bedeckt, schimmelartig","base":"kahmig","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kahmiger","description":"Deklinierte Form von kahmig (nom. m. sg., gen./dat. f. sg., gen. pl.)","base":"kahmig","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kahmiges","description":"Deklinierte Form von kahmig (Adjektiv) — mit Kahm bedeckt, schimmelartig","base":"kahmig","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
-{"word":"kahms","description":"Genitiv Singular von Kahm (Subst.) — dünne Schicht aus Hefen und Bakterien auf Flüssigkeiten","base":"kahm","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"kahms","description":"Gen. Sg. von Kahm (Biofilm)","base":"kahm","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"kahmst","description":"2. Pers. Sg. Präs. von kahmen","base":"kahmen","source":"community","verified_by":"moderator"}
+{"word":"kahmt","description":"3. Pers. Sg. Präs. von kahmen","base":"kahmen","source":"community","verified_by":"moderator"}
+{"word":"kahmte","description":"1. & 3. Pers. Sg. Prät. von kahmen","base":"kahmen","source":"community","verified_by":"moderator"}
+{"word":"kahmten","description":"1. & 3. Pers. Pl. Prät. von kahmen","base":"kahmen","source":"community","verified_by":"moderator"}
+{"word":"kahmtest","description":"2. Pers. Sg. Prät. von kahmen","base":"kahmen","source":"community","verified_by":"moderator"}
+{"word":"kahmtet","description":"2. Pers. Pl. Prät. von kahmen","base":"kahmen","source":"community","verified_by":"moderator"}
 {"word":"kahn","description":"Subst. (m.) — kleines Boot, Nachen","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kahnbein","description":"Subst. (n.) — einer der Handwurzelknochen (Os scaphoideum)","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kahnbeine","description":"Pl. von Kahnbein","base":"kahnbein","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -113957,6 +113975,12 @@
 {"word":"kameruner","description":"Subst. — Einwohner, Staatsbürger von Kamerun","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kamerunern","description":"Dativ Plural von Kameruner","base":"kameruner","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"kameruners","description":"Genitiv Singular von Kameruner","base":"kameruner","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"kamig","description":"Adj. — eine Kahmhaut bildend; schimmelig","base":null,"source":"community","verified_by":"moderator"}
+{"word":"kamige","description":"Dekl. von kamig","base":"kamig","source":"community","verified_by":"moderator"}
+{"word":"kamigem","description":"Dekl. von kamig","base":"kamig","source":"community","verified_by":"moderator"}
+{"word":"kamigen","description":"Dekl. von kamig","base":"kamig","source":"community","verified_by":"moderator"}
+{"word":"kamiger","description":"Dekl. von kamig","base":"kamig","source":"community","verified_by":"moderator"}
+{"word":"kamiges","description":"Dekl. von kamig","base":"kamig","source":"community","verified_by":"moderator"}
 {"word":"kamikaze","description":"Subst. — japanischer Selbstmordpilot im Zweiten Weltkrieg; übertragen: selbstzerstörerische Aktion","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kamikazes","description":"Pl. von Kamikaze","base":"kamikaze","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kamille","description":"Subst., f. — Heil- und Gewürzpflanze (Matricaria)","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -204890,6 +204914,9 @@
 {"word":"tzatziki","description":"Subst. — griechische Joghurtsoße mit Gurke und Knoblauch","base":null,"corpus_sources":["wiktionary","wikipedia","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"tzaziki","description":"Subst. — griechische Joghurtsoße mit Gurke und Knoblauch","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"täcks","description":"Subst., m. — kleiner keilförmiger Nagel zur Verbindung von Oberleder und Brandsohle","base":null,"source":"community","verified_by":"moderator"}
+{"word":"täckse","description":"Nom. Pl. von Täcks","base":"täcks","source":"community","verified_by":"moderator"}
+{"word":"täcksen","description":"Dat. Pl. von Täcks","base":"täcks","source":"community","verified_by":"moderator"}
+{"word":"täckses","description":"Gen. Sg. von Täcks","base":"täcks","source":"community","verified_by":"moderator"}
 {"word":"täfel","description":"Verb — Imperativ Singular von täfeln (mit Täfelung versehen)","base":"täfeln","corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"täfelchen","description":"Subst. — Verkleinerungsform von Tafel","base":null,"corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"täfelchens","description":"Genitiv Singular von Täfelchen","base":"täfelchen","source":"morphology","verified_by":"wiktionary-de"}
@@ -237883,6 +237910,7 @@
 {"word":"ähre","description":"Subst., Fem. — Fruchtstand bei Getreide und Gräsern","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"ähren","description":"Subst., Fem. — Plural von Ähre","base":"ähre","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"ährenlese","description":"Subst. — das Sammeln von Ähren nach der Ernte","base":null,"corpus_sources":["hunspell","wikipedia","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"äks","description":"Interj. — Ausruf des Ekels oder Abscheus","base":null,"source":"community","verified_by":"moderator"}
 {"word":"älchen","description":"Subst. (ugs., veraltet) — kleiner Aal","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"älchens","description":null,"base":"älchen","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"älpler","description":"Subst. (schweiz., süddt.) — Bergbewohner, Alpenbewohner","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
