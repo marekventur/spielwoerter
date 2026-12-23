@@ -22,7 +22,7 @@ Als Maßstab für die Zulässigkeit von Wörtern auf spielwoerter.de dienen folg
 1. Zulässig sind alle Wörter, welche in einer der o. a. Publikationen als eigene Stichworteinträge angegeben sind und folgende Kriterien erfüllen:
    - a. sie bestehen aus einem einzigen zusammengeschriebenen Wort
    - b. sie bestehen maximal aus einem führenden Großbuchstaben
-   - c. sie enthalten keine Satz- oder Sonderzeichen (Ausnahmen: diakritische Zeichen an Buchstaben und Buchstabenverschmelzungen; Ausrufezeichen bei Interjektionen; Kommata bei Eigennamen; Schrägstriche bei der geografischen Zuordnung; Warenzeichen ®).    
+   - c. sie enthalten keine Satz- oder Sonderzeichen (Ausnahmen: diakritische Zeichen an Buchstaben und Buchstabenverschmelzungen; Ausrufezeichen bei Interjektionen; Kommata, z. B. bei Eigennamen oder aLternativen Schreibweisen; Schrägstriche, z. B. bei der geografischen Zuordnung; Warenzeichen).    
    - d. sie werden nicht ausschließlich als Abkürzung aufgeführt
 2. Ebenso zulässig sind in den Stichworteinträgen von zulässigen Wörtern aufgeführte alternative Schreibweisen, auch wenn diese keinen eigenen Stichworteintrag haben.
 3. Zulässig sind auch Eigennamen von Personen, sofern sie einen eigenen Stichworteintrag haben. Auch die im Stichworteintrag aufgeführten Vornamen sind zulässig, sofern sie nicht nach Regel 1 unzulässig sind.   
@@ -45,7 +45,7 @@ Als Maßstab für die Zulässigkeit von Wörtern auf spielwoerter.de dienen folg
 
 ## II. Beugungsregeln
 
-Die Beugungsregeln von Wörtern richten sich bis auf wenige Ausnahmen nach den „Erläuterungen zur Grammatik“ aus den [„Offiziellen Regeln zur Zulässigkeit von Wörtern bei Scrabble“](https://scrabble-info.de/wp-content/uploads/2026/03/ORZ-20260315.pdf) des Scrabble Deutschland e. V., Stand 15.03.2026, im Folgenden zitiert als „Scrabble-Regeln“.
+Die Beugungsregeln von Wörtern richten sich bis auf wenige Ausnahmen nach den „Erläuterungen zur Grammatik“ aus den [„Offiziellen Regeln zur Zulässigkeit von Wörtern bei Scrabble“](https://scrabble-info.de/wp-content/uploads/2026/03/ORZ-20260315.pdf) des Scrabble Deutschland e. V., Stand 15.03.2026, im Folgenden zitiert als „Scrabble-Regeln“.
 
 Die folgende Übersicht fasst die wichtigsten Punkte und Ausnahmen in eigenen Worten zusammen. Sie dient nur der Orientierung; bei Abweichungen gelten die verlinkten Erläuterungen, sofern sie nicht durch die Ausnahmen aufgehoben oder ergänzt werden.
 
@@ -53,19 +53,20 @@ Die folgende Übersicht fasst die wichtigsten Punkte und Ausnahmen in eigenen Wo
 
 - Alle grammatisch korrekten Konjugationsformen sind zulässig, einschließlich Konjunktiv.
 - Umgangssprachliche, veraltete und landschaftliche Beugungsformen sind gültig, wenn durch einen Wörterbucheintrag belegbar.
-- Einträge mit „meist nur im Infinitiv gebräuchlich" o.Ä. erlauben dennoch Konjugation.
+- Einträge mit „meist nur im Infinitiv gebräuchlich" o. Ä. erlauben dennoch die Konjugation.
 - Einträge mit „nur in [Wendung]" — das Wort selbst ist gültig, Beugung ggf. eingeschränkt.
-- **Trennbare Verben**: Getrennte Elemente in konjugierten Formen gültig; Partizipien nur in zusammengesetzter Form (z.B. „ausixen" → „ix aus!" gültig, „ausgeixt" gültig, aber „geixt" allein nicht).
+- **Trennbare Verben**: Getrennte Elemente in konjugierten Formen gültig; Partizipien nur in zusammengesetzter Form (z. B. „ausixen" → „ix aus!" gültig, „ausgeixt" gültig, aber „geixt" allein nicht).
 - **Defektive Verben**: Teils nur 3. Person + Partizip; unpersönliche Verben nur 3. Person Singular + Partizip II.
-- **Substantivierte Infinitive**: Alle Infinitive können substantiviert werden mit Genitiv-s (z.B. Trauerns, Freuens — auch bei defektiven Verben).
+- **Substantivierte Infinitive**: Alle Infinitive können substantiviert werden mit Genitiv-s (z. B. Trauerns, Freuens — auch bei defektiven Verben).
 - **Partizip I**: Darf adjektivisch dekliniert werden.
 - **Partizip II**: Adjektivisch deklinierbar bei (a) transitiven Verben, (b) intransitiven Verben mit Perfekt auf „sein", (c) reflexiven Verben mit „sein"-Zustandskonstruktion.
 - **Steigerung von Partizipien**: Nur wenn adjektivisch verwendbar und sinngemäß steigerbar.
 - **Gerundiv (zu-Partizip)**: Nur von transitiven Verben, nur attributiv mit Adjektivendung (z.B. abzugebende, anzusäende).
-- **e-Tilgung**: Schluss-e darf entfallen in 1. Person Sg. Indikativ/Konjunktiv, Imperativ Sg., 3. Person Sg. Konjunktiv. NICHT bei Verben mit Stammende auf c oder Konsonant+m/n (wenn untypische Konsonantenfolge entsteht). NICHT bei Modalverben (dürf, könn, müss usw. sind ungültig). NICHT bei Verben auf -jen oder knien.
-- **Englischstämmige Verben**: e-Tilgung ungültig, wenn englischer Infinitiv auf -e endet (z.B. „tim" von „timen" ungültig, aber „kok" von „koken" gültig wegen Konsonantenwechsel).
-- **Endung -en nach Vokal**: e darf entfallen in Infinitiv, Partizip II, 1./3. Person Plural (z.B. freun, gesehn, sän). NICHT beim Partizip I oder bei Beugung des substantivierten Infinitivs.
-- **Verben auf -el/-er**: Verkürzung erlaubt in 1. Person Sg. und Imperativ Sg. (z.B. wandre, schüttle). Verkürzte Formen dürfen nicht wieder verlängert werden.
+- **e-Tilgung**: Schluss-e darf entfallen in 1. Person Sg. Indikativ/Konjunktiv, Imperativ Sg., 3. Person Sg. Konjunktiv. NICHT bei Verben mit Stammende auf c oder Konsonant+m/n (wenn untypische Konsonantenfolge entsteht). NICHT bei Modalverben (dürf, könn, müss usw. sind ungültig). NICHT bei Verben auf -jen oder knien. Im Konjunktiv II der starken Verben darf bei den Personalendungen -et und -est das e getilgt werden. Nicht
+zulässig ist die Tilgung bei Formen, bei denen dann die Buchstabenfolgen dt, ss, sss oder tt, ttt oder stst entstünden.
+- **Englischstämmige Verben**: e-Tilgung ungültig, wenn englischer Infinitiv auf -e endet (z. B. „tim" von „timen" ungültig, aber „kok" von „koken" gültig wegen Konsonantenwechsel).
+- **Endung -en nach Vokal**: e darf entfallen in Infinitiv, Partizip II, 1./3. Person Plural (z. B. freun, gesehn, sän). NICHT beim Partizip I oder bei Beugung des substantivierten Infinitivs.
+- **Verben auf -el/-er**: Verkürzung erlaubt in 1. Person Sg. und Imperativ Sg. (z. B. wandre, schüttle). Verkürzte Formen dürfen nicht wieder verlängert werden.
 
 ### Substantive
 
@@ -106,7 +107,7 @@ Da die Regeln für die Beugung von Eigennamen, Vor- und Familiennamen in den Scr
 
 - Alle Deklinationsformen zulässig. Steigerung nur, wenn sinngemäß vergleichbar.
 - **Nicht steigerbar**: Adjektive mit absolutem Grad (einzig, minimal), Endzustände (eisfrei, final), nur attributiv (obig), nur prädikativ (quitt, baff), oder mit verstärkendem Bestimmungswort (sauteuer).
-- **un-/-los-Adjektive**: Steigerbar bei übertragener Bedeutung (z.B. lieblosere gültig, aber nicht obdachlosere).
+- **un-/-los-Adjektive**: Steigerbar bei übertragener Bedeutung (z. B. lieblosere gültig, aber nicht obdachlosere).
 - **Fremdwörtliche Adjektive**: Grundsätzlich deklinier- und steigerbar, AUSSER als indeklinabel gekennzeichnet (z.B. clean, crazy, halal, haram).
 - **trendy, happy, sexy, unsexy**: Steigerung erlaubt (trendyer, sexysten), aber KEINE Deklination in keiner Stufe.
 - **Farbadjektive**: Nur blau, blond, braun, gelb, grau, grün, rot, schwarz, weiß dürfen gesteigert werden. Fremdwörtliche und zusammengesetzte Farbadjektive nicht.
@@ -115,9 +116,9 @@ Da die Regeln für die Beugung von Eigennamen, Vor- und Familiennamen in den Scr
 - **Elativformen**: Der unflektierte, absolute Superlativ kann für alle Adjektive, die steigerbar sind, gebildet werden. Beispiele: finsterst, brutalst. **Achtung: Dies ist eine Ausnahme von den Scrabble-Regeln!**
 ### e-Tilgung bei Adjektiven
 
-- **Endung -el**: e MUSS bei Deklination entfallen (z.B. eitle, nicht eitele; dunkle, nicht dunkele).
-- **Endung -en**: e KANN entfallen (z.B. trock[e]ne, gefror[e]ne). NICHT bei Stamm auf -nen.
-- **Deutsche Endung -er**: e KANN entfallen (z.B. finstrem, finstren). Stets nur ein e tilgen.
-- **Lateinische/romanische Endung -er**: e KANN entfallen (z.B. makabrem, propre). NICHT bei englisch- oder hebräischstämmigen Adjektiven.
+- **Endung -el**: e MUSS bei Deklination entfallen (z. B. eitle, nicht eitele; dunkle, nicht dunkele).
+- **Endung -en**: e KANN entfallen (z. B. trock[e]ne, gefror[e]ne). NICHT bei Stamm auf -nen.
+- **Deutsche Endung -er**: e KANN entfallen (z. B. finstrem, finstren). Stets nur ein e tilgen.
+- **Lateinische/romanische Endung -er**: e KANN entfallen (z. B. makabrem, propre). NICHT bei englisch- oder hebräischstämmigen Adjektiven.
 - **Endung -auer/-euer**: e KANN beibehalten werden (teueres neben teures).
 - **Adjektive auf -ere**: KEINE e-Tilgung (vordere bleibt, nicht vordre).
