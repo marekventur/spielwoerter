@@ -22,7 +22,7 @@ Als Maßstab für die Zulässigkeit von Wörtern auf spielwoerter.de dienen folg
 1. Zulässig sind alle Wörter, welche in einer der o. a. Publikationen als eigene Stichworteinträge angegeben sind und folgende Kriterien erfüllen:
    - a. sie bestehen aus einem einzigen zusammengeschriebenen Wort
    - b. sie bestehen maximal aus einem führenden Großbuchstaben
-   - c. sie enthalten keine Satz- oder Sonderzeichen (Ausnahmen: diakritische Zeichen an Buchstaben und Buchstabenverschmelzungen; Ausrufezeichen bei Interjektionen; Kommata, z. B. bei Eigennamen oder aLternativen Schreibweisen; Schrägstriche, z. B. bei der geografischen Zuordnung; Warenzeichen).    
+   - c. sie enthalten keine Satz- oder Sonderzeichen (Ausnahmen: diakritische Zeichen an Buchstaben und Buchstabenverschmelzungen; Ausrufezeichen bei Interjektionen; Kommata, z. B. bei Eigennamen oder alternativen Schreibweisen; Schrägstriche, z. B. bei der geografischen Zuordnung; Warenzeichen).    
    - d. sie werden nicht ausschließlich als Abkürzung aufgeführt
 2. Ebenso zulässig sind in den Stichworteinträgen von zulässigen Wörtern aufgeführte alternative Schreibweisen, auch wenn diese keinen eigenen Stichworteintrag haben.
 3. Zulässig sind auch Eigennamen von Personen, sofern sie einen eigenen Stichworteintrag haben. Auch die im Stichworteintrag aufgeführten Vornamen sind zulässig, sofern sie nicht nach Regel 1 unzulässig sind.   
