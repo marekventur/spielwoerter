@@ -89039,6 +89039,12 @@
 {"word":"gestricks","description":"Genitiv Singular von Gestrick","base":"gestrick","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gestrickt","description":"Partizip II von stricken — mit Nadeln aus Wolle hergestellt","base":"stricken","corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gestriegelt","description":"Partizip II von striegeln","base":"striegeln","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"gestriezt","description":"Part. II von striezen","base":"striezen","source":"community","verified_by":"moderator"}
+{"word":"gestriezte","description":"dekl. Part. II von striezen","base":"striezen","source":"community","verified_by":"moderator"}
+{"word":"gestrieztem","description":"dekl. Part. II von striezen","base":"striezen","source":"community","verified_by":"moderator"}
+{"word":"gestriezten","description":"dekl. Part. II von striezen","base":"striezen","source":"community","verified_by":"moderator"}
+{"word":"gestriezter","description":"dekl. Part. II von striezen","base":"striezen","source":"community","verified_by":"moderator"}
+{"word":"gestrieztes","description":"dekl. Part. II von striezen","base":"striezen","source":"community","verified_by":"moderator"}
 {"word":"gestrig","description":"Adj. — von gestern, vergangen","base":null,"corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gestrige","description":"Deklinierte Form von gestrig (z.B. die gestrige Sitzung)","base":"gestrig","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gestrigem","description":"Deklinierte Form von gestrig (Dativ Mask./Neutr. Sg.)","base":"gestrig","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -192654,10 +192660,27 @@
 {"word":"strieme","description":"Subst., f. — schmale, längliche Narbe oder Hautrötung; Streifen","base":null,"corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"striemen","description":"Pl. von Strieme; auch Subst., m. — Strieme, schmale Narbe","base":"strieme","corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"striemens","description":null,"base":"striemen","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"striez","description":"Imperativ Sg. von striezen","base":"striezen","source":"community","verified_by":"moderator"}
+{"word":"strieze","description":"1. Pers. Sg. Präs. von striezen","base":"striezen","source":"community","verified_by":"moderator"}
 {"word":"striezel","description":"Subst. (österr., süddt.) — Hefegebäck, Zopf","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"striezeln","description":"Verb (landschaftl.) — in Streifen schneiden, zerzausen","base":null,"corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"striezels","description":"Genitiv Singular von Striezel","base":"striezel","corpus_sources":["wiktionary","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"striezen","description":"Verb — quälen, schikanieren, piesacken","base":null,"source":"community","verified_by":"moderator"}
+{"word":"striezend","description":"Part. I von striezen","base":"striezen","source":"community","verified_by":"moderator"}
+{"word":"striezende","description":"dekl. Part. I von striezen","base":"striezen","source":"community","verified_by":"moderator"}
+{"word":"striezendem","description":"dekl. Part. I von striezen","base":"striezen","source":"community","verified_by":"moderator"}
+{"word":"striezenden","description":"dekl. Part. I von striezen","base":"striezen","source":"community","verified_by":"moderator"}
+{"word":"striezender","description":"dekl. Part. I von striezen","base":"striezen","source":"community","verified_by":"moderator"}
+{"word":"striezendes","description":"dekl. Part. I von striezen","base":"striezen","source":"community","verified_by":"moderator"}
+{"word":"striezens","description":"Gen. Sg. des subst. Infinitivs von striezen","base":"striezen","source":"community","verified_by":"moderator"}
+{"word":"striezest","description":"2. Pers. Sg. Konj. I von striezen","base":"striezen","source":"community","verified_by":"moderator"}
+{"word":"striezet","description":"Konj. I, 2. Pers. Pl. von striezen","base":"striezen","source":"community","verified_by":"moderator"}
+{"word":"striezetest","description":"2. Pers. Sg. Prät. von striezen","base":"striezen","source":"community","verified_by":"moderator"}
 {"word":"striezt","description":"3. Pers. Sg. & 2. Pers. Pl. Präs. von striezen","base":"striezen","source":"community","verified_by":"moderator"}
+{"word":"striezte","description":"1. & 3. Pers. Sg. Prät. von striezen","base":"striezen","source":"community","verified_by":"moderator"}
+{"word":"striezten","description":"1. & 3. Pers. Präs. Prät. von striezen","base":"striezen","source":"community","verified_by":"moderator"}
+{"word":"strieztest","description":"2. Pers. Sg. Prät. von striezen","base":"striezen","source":"community","verified_by":"moderator"}
+{"word":"strieztet","description":"2. Pers. Pl. Prät. von striezen","base":"striezen","source":"community","verified_by":"moderator"}
 {"word":"strike","description":"Subst. (Sport, Bowling) — Wurf, bei dem alle Pins fallen","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"striken","description":"Verb — mit Stricknadeln Maschen herstellen; stricken","base":null,"corpus_sources":["gutenberg"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"striker","description":"Subst. (Sport) — Stürmer, Angreifer","base":null,"corpus_sources":["wiktionary","wikipedia","wortschatz"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
