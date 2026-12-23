@@ -58698,6 +58698,8 @@
 {"word":"elb","description":"Subst., m. — kleiner Naturgeist; Elf","base":null,"source":"community","verified_by":"moderator"}
 {"word":"elbdamm","description":"Subst. — Damm an der Elbe","base":null,"corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"elbdeich","description":"Subst. — Deich an der Elbe","base":null,"corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"elbe","description":"Subst., f. — Fluss in Mitteleuropa","base":"elben","source":"community","verified_by":"moderator"}
+{"word":"elben","description":"Pl. sowie Gen., Dat., Akk. Sg. von Elb (Naturgeist)","base":"elb","source":"community","verified_by":"moderator"}
 {"word":"elbhang","description":"Subst. — Hang an der Elbe","base":null,"corpus_sources":["hunspell","wortschatz"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"elbhanges","description":"Genitiv Singular von Elbhang","base":"elbhang","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"elbhangs","description":"Genitiv Singular von Elbhang","base":"elbhang","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
