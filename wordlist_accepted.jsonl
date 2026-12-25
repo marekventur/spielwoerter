@@ -42943,6 +42943,11 @@
 {"word":"bücherei","description":"Subst. — Bibliothek, Sammlung von Büchern","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"büchereien","description":"Plural von Bücherei","base":"bücherei","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"büchern","description":"Dativ Plural von Buch","base":"buch","corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"bücherwurm","description":"Subst., m. — Jemand, der gerne und viel liest","base":null,"source":"community","verified_by":"moderator"}
+{"word":"bücherwurmes","description":"Gen. Sg. von Bücherwurm","base":"bücherwurm","source":"community","verified_by":"moderator"}
+{"word":"bücherwurms","description":"Gen. Sg. von Bücherwurm","base":"bücherwurm","source":"community","verified_by":"moderator"}
+{"word":"bücherwürmer","description":"Pl. von Bücherwurm","base":"bücherwurm","source":"community","verified_by":"moderator"}
+{"word":"bücherwürmern","description":"Dat. Pl. von Bücherwurm","base":"bücherwurm","source":"community","verified_by":"moderator"}
 {"word":"büchig","description":"Adj. — mit Büschen bewachsen, buschig","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"büchle","description":"Subst. (südd., schweiz.) — Diminutiv von Buch (Buchstabe) oder kleine Schachtel","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"büchlein","description":"Subst., n. — kleines Buch","base":"büchlein","corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
@@ -47340,6 +47345,7 @@
 {"word":"dealerin","description":null,"base":"dealer","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"dealern","description":"Dativ Plural von Dealer","base":"dealer","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"dealers","description":"Genitiv Singular von Dealer","base":"dealer","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"dealet","description":"2. Pers. Pl. Konj. I von dealen","base":"dealen","source":"community","verified_by":"moderator"}
 {"word":"deals","description":"Pl. von Deal oder 3. Pers. Sg. Präsens von dealen","base":"deal","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"dealst","description":null,"base":"deal","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"dealt","description":null,"base":"deal","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
@@ -78963,7 +78969,6 @@
 {"word":"galizisches","description":"deklinierte Form von galizisch","base":"galizisch","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"galjass","description":null,"base":"galeasse","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"gall","description":"Imp. Sg. & 1. Pers. Sg. Präs. mit e-Tilgung von gallen","base":"gallen","corpus_sources":["wiktionary","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"gallant","description":"Adj. (veraltet/frz. Lehnwort) — galant, höflich, ritterlich","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gallantes","description":"Deklinierte Form von gallant (z.B. mask./neutr. Genitiv Sg.)","base":"gallant","corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gallapfel","description":"Subst. — durch Gallwespen verursachte Wucherung an Pflanzen, besonders Eichen","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gallapfels","description":"Genitiv Singular von Gallapfel","base":"gallapfel","source":"morphology","verified_by":"wiktionary-de"}
@@ -103342,7 +103347,6 @@
 {"word":"hinsahst","description":"Verb — 2. Person Singular Präteritum von hinsehen","base":"hinsehen","corpus_sources":["wiktionary","hunspell"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"hinsaht","description":"2. Person Plural Präteritum von hinsehen","base":"hinsehen","source":"morphology","verified_by":"rule:sehen-saeen"}
 {"word":"hinsandte","description":"Präteritum von hinsenden (trennbar: hin+senden)","base":"hinsenden","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"hinsang","description":"Präteritum von hinsingen (trennbar: hin+singen)","base":"hinsingen","corpus_sources":["gutenberg"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"hinsank","description":"Präteritum von hinsinken (trennbar: hin+sinken)","base":"hinsinken","corpus_sources":["hunspell","gutenberg"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"hinsanken","description":"Präteritum 1./3. Person Plural von hinsinken","base":"hinsinken","corpus_sources":["hunspell","gutenberg","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"hinsankst","description":"Verb — 2. Person Singular Präteritum von 'hinsinken' (trennbar)","base":"hinsinken","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
@@ -186597,6 +186601,9 @@
 {"word":"sonnenort","description":"Subst. — ein Ort mit viel Sonnenschein","base":null,"corpus_sources":["gutenberg"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sonnenrad","description":"Subst. — 1. Radsymbol für die Sonne; 2. historisches Folterinstrument","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sonnens","description":"Gen. v. substantiviertem Verb »sonnen«","base":"sonnen","source":"community","verified_by":"moderator"}
+{"word":"sonnenschein","description":"Subst., m. — Licht und Wärme der scheinenden Sonne","base":null,"source":"community","verified_by":"moderator"}
+{"word":"sonnenscheines","description":"Gen. Sg. von Sonnenschein","base":"sonnenschein","source":"community","verified_by":"moderator"}
+{"word":"sonnenscheins","description":"Gen. Sg. von Sonnenschein","base":"sonnenschein","source":"community","verified_by":"moderator"}
 {"word":"sonnentag","description":"Subst. — ein Tag mit Sonnenschein","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sonnentage","description":"Dativ Singular, Nominativ/Genitiv/Akkusativ Plural von Sonnentag","base":"sonnentag","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"sonnentagen","description":"Dativ Plural von Sonnentag","base":"sonnentag","source":"morphology","verified_by":"wiktionary-de"}
@@ -196210,7 +196217,6 @@
 {"word":"sühnungen","description":"Pl. von Sühnung","base":"sühnung","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sülz","description":"Subst. (ugs., regional) — Sülze, Aspik","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sülze","description":"Subst., f. — 1. Aspik, Gallert; 2. gepökeltes und geliertes Fleischstück","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"sülzem","description":"Dativ Singular von Sülze","base":"sülze","corpus_sources":["gutenberg"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sülzen","description":"Verb — 1. in Aspik einlegen; 2. zu Aspik werden/gelieren","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sülzend","description":"Partizip I von sülzen","base":"sülzen","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sülzende","description":"Deklinierte Form des Partizips I (sülzend)","base":"sülzen","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -204492,6 +204498,14 @@
 {"word":"tunten","description":"Pl. von Tunte","base":"tunte","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"tuntest","description":"2. Pers. Sg. Prät. von tunen","base":"tunen","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"tuntet","description":"2. Pers. Pl. Prät. von tunen","base":"tunen","source":"community","verified_by":"moderator"}
+{"word":"tuntig","description":"Adj. — (ugs., abw.) 1. tantenhaft, betulich, zimperlich 2. tuntenhaft, besonders von Homosexuellen","base":null,"source":"community","verified_by":"moderator"}
+{"word":"tuntige","description":"Dekl. von tuntig","base":"tuntig","source":"community","verified_by":"moderator"}
+{"word":"tuntigem","description":"Dekl. von tuntig","base":"tuntig","source":"community","verified_by":"moderator"}
+{"word":"tuntigen","description":"Dekl. von tuntig","base":"tuntig","source":"community","verified_by":"moderator"}
+{"word":"tuntiger","description":"Dekl. von tuntig","base":"tuntig","source":"community","verified_by":"moderator"}
+{"word":"tuntiges","description":"Dekl. von tuntig","base":"tuntig","source":"community","verified_by":"moderator"}
+{"word":"tuntigste","description":"dekl. Superl. von tuntig","base":"tuntig","source":"community","verified_by":"moderator"}
+{"word":"tuntigsten","description":"dekl. Superl. von tuntig","base":"tuntig","source":"community","verified_by":"moderator"}
 {"word":"tupeln","description":null,"base":"tupel","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"tupelo","description":"Subst. (Botanik) — nordamerikanischer Laubbaum (Gattung Nyssa)","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"tupels","description":"Subst. — Genitiv Singular von Tupel","base":"tupel","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
