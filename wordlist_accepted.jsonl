@@ -42944,6 +42944,7 @@
 {"word":"büchereien","description":"Plural von Bücherei","base":"bücherei","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"büchern","description":"Dativ Plural von Buch","base":"buch","corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"bücherwurm","description":"Subst., m. — Jemand, der gerne und viel liest","base":null,"source":"community","verified_by":"moderator"}
+{"word":"bücherwurme","description":"Dat. Sg. von Bücherwurm","base":"bücherwurm","source":"community","verified_by":"moderator"}
 {"word":"bücherwurmes","description":"Gen. Sg. von Bücherwurm","base":"bücherwurm","source":"community","verified_by":"moderator"}
 {"word":"bücherwurms","description":"Gen. Sg. von Bücherwurm","base":"bücherwurm","source":"community","verified_by":"moderator"}
 {"word":"bücherwürmer","description":"Pl. von Bücherwurm","base":"bücherwurm","source":"community","verified_by":"moderator"}
@@ -88833,6 +88834,11 @@
 {"word":"gestammel","description":"Subst. — das Stammeln; unartikulierte Laute","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gestammels","description":"Genitiv Singular von Gestammel","base":"gestammel","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"gestammelt","description":"Partizip II von stammeln","base":"stammeln","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"gestammelte","description":"dekl. Part. II von stammeln","base":"stammeln","source":"community","verified_by":"moderator"}
+{"word":"gestammeltem","description":"dekl. Part. II von stammeln","base":"stammeln","source":"community","verified_by":"moderator"}
+{"word":"gestammelten","description":"dekl. Part. II von stammeln","base":"stammeln","source":"community","verified_by":"moderator"}
+{"word":"gestammelter","description":"dekl. Part. II von stammeln","base":"stammeln","source":"community","verified_by":"moderator"}
+{"word":"gestammeltes","description":"dekl. Part. II von stammeln","base":"stammeln","source":"community","verified_by":"moderator"}
 {"word":"gestammert","description":"Part. II von stammern","base":"stammern","source":"community","verified_by":"moderator"}
 {"word":"gestammerte","description":"dekl. Part. II von stammern","base":"stammern","source":"community","verified_by":"moderator"}
 {"word":"gestammertem","description":"dekl. Part. II von stammern","base":"stammern","source":"community","verified_by":"moderator"}
@@ -173192,9 +173198,13 @@
 {"word":"räfen","description":"Dat. Pl. von Räf","base":"räf","source":"community","verified_by":"moderator"}
 {"word":"räfes","description":"Gen. Sg. von Räf","base":"räf","source":"community","verified_by":"moderator"}
 {"word":"räfs","description":"Gen. Sg. von Räf","base":"räf","source":"community","verified_by":"moderator"}
-{"word":"rähm","description":"Subst. - waagerechter Teil des Dachstuhls","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"rähm","description":"Subst., m. — waagerechter Teil des Dachstuhls","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"rähmchen","description":"Subst. — Diminutiv von Rahmen oder Rähm (Imkerei)","base":null,"corpus_sources":["hunspell","wikipedia","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"rähmchens","description":"Genitiv Singular von Rähmchen","base":"rähmchen","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"rähme","description":"Nom. Pl. von Rähm (Teil des Dachstuhls)","base":"rähm","source":"community","verified_by":"moderator"}
+{"word":"rähmen","description":"Dat. Pl. von Rähm (Teil des Dachstuhls)","base":"rähm","source":"community","verified_by":"moderator"}
+{"word":"rähmes","description":"Gen. Sg. von Rähm (Teil des Dachstuhls)","base":"rähm","source":"community","verified_by":"moderator"}
+{"word":"rähms","description":"Gen. Sg. von Rähm (Teil des Dachstuhls)","base":"rähm","source":"community","verified_by":"moderator"}
 {"word":"räkel","description":"Verb (ugs., regional) — sich langsam, träge bewegen oder strecken; faulenzen","base":"räkeln","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"räkele","description":"1. Person Singular Konjunktiv I von räkeln","base":"räkeln","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"räkeln","description":"Verb (ugs., regional) — sich langsam, träge bewegen oder strecken; faulenzen","base":null,"corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -186602,6 +186612,7 @@
 {"word":"sonnenrad","description":"Subst. — 1. Radsymbol für die Sonne; 2. historisches Folterinstrument","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sonnens","description":"Gen. v. substantiviertem Verb »sonnen«","base":"sonnen","source":"community","verified_by":"moderator"}
 {"word":"sonnenschein","description":"Subst., m. — Licht und Wärme der scheinenden Sonne","base":null,"source":"community","verified_by":"moderator"}
+{"word":"sonnenscheinen","description":"Dat. Pl. von Sonnenschein","base":"sonnenschein","source":"community","verified_by":"moderator"}
 {"word":"sonnenscheines","description":"Gen. Sg. von Sonnenschein","base":"sonnenschein","source":"community","verified_by":"moderator"}
 {"word":"sonnenscheins","description":"Gen. Sg. von Sonnenschein","base":"sonnenschein","source":"community","verified_by":"moderator"}
 {"word":"sonnentag","description":"Subst. — ein Tag mit Sonnenschein","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
@@ -189766,17 +189777,25 @@
 {"word":"stammele","description":"Verb — 1. Person Sg. Konj. I von stammeln oder 1. Person Sg. Ind. Präs. von stammeln (e-Tilgung)","base":"stammeln","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"stammeln","description":"Verb — undeutlich, stockend sprechen","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"stammelnd","description":"Partizip I von stammeln, adjektivisch verwendbar","base":"stammeln","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"stammelns","description":"Genitiv Singular des substantivierten Infinitivs von stammeln","base":"stammeln","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"stammelnde","description":"dekl. Part. I von stammeln","base":"stammeln","source":"community","verified_by":"moderator"}
+{"word":"stammelndem","description":"dekl. Part. I von stammeln","base":"stammeln","source":"community","verified_by":"moderator"}
+{"word":"stammelnden","description":"dekl. Part. I von stammeln","base":"stammeln","source":"community","verified_by":"moderator"}
+{"word":"stammelnder","description":"dekl. Part. I von stammeln","base":"stammeln","source":"community","verified_by":"moderator"}
+{"word":"stammelndes","description":"dekl. Part. I von stammeln","base":"stammeln","source":"community","verified_by":"moderator"}
+{"word":"stammelns","description":"Gen. Sg. des subst. Infinitivs von stammeln","base":"stammeln","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"stammelst","description":"2. Person Singular Indikativ Präsens von stammeln","base":"stammeln","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"stammelt","description":"3. Person Singular Indikativ Präsens von stammeln","base":"stammeln","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"stammelte","description":"Präteritum (1./3. Person Singular) von stammeln","base":"stammeln","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"stammelten","description":"1. & 3. Pers. Pl. Prät. von stammeln","base":"stammeln","source":"community","verified_by":"moderator"}
+{"word":"stammeltest","description":"2. Pers. Sg. Prät. von stammeln","base":"stammeln","source":"community","verified_by":"moderator"}
+{"word":"stammeltet","description":"2. Pers. Pl. Prät. von stammeln","base":"stammeln","source":"community","verified_by":"moderator"}
 {"word":"stammen","description":"Verb — seinen Ursprung haben, abstammen","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"stammend","description":"Partizip I von stammen, adjektivisch verwendbar","base":"stammen","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"stammende","description":"Deklinierte Form des Partizips I (stammend)","base":"stammen","corpus_sources":["wiktionary","hunspell","gutenberg","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"stammer","description":"Imper. Sg. & 1. Pers. Sg. mit e-Tilgung von stammern","base":"stammern","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"stammere","description":"Verb — 1. Person Singular Konjunktiv I von stammeln oder verkürzte Form (stamm[e]re)","base":"stammeln","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
-{"word":"stammern","description":"Verb — mit Unterbrechungen, stockend sprechen; stottern","base":null,"corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"stammernd","description":"Partizip I von stammern, adjektivisch verwendbar","base":"stammern","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"stammere","description":"Imp. Sg. oder 1. Pers. Sg. Präs. von stammern (stottern)","base":"stammern","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"stammern","description":"Verb — mit Unterbrechungen, stockend sprechen; stottern; stammeln","base":null,"corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"stammernd","description":"Part. I von stammern (stottern)","base":"stammern","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"stammernde","description":"dekl. Part. I von stammern","base":"stammern","source":"community","verified_by":"moderator"}
 {"word":"stammerndem","description":"dekl. Part. I von stammern","base":"stammern","source":"community","verified_by":"moderator"}
 {"word":"stammernden","description":"dekl. Part. I von stammern","base":"stammern","source":"community","verified_by":"moderator"}
@@ -189820,7 +189839,7 @@
 {"word":"stammlose","description":"Deklinierte Form von stammlos","base":"stammlos","corpus_sources":["gutenberg"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"stammländer","description":"Nominativ/Genitiv/Akkusativ Plural von Stammland","base":"stammland","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"stammländern","description":"Dativ Plural von Stammland","base":"stammland","source":"morphology","verified_by":"wiktionary-de"}
-{"word":"stammre","description":"Verb — 1. Person Singular Konjunktiv I von stammen","base":"stammen","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"stammre","description":"Imp. Sg. von stammern (stottern)","base":"stammern","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"stamms","description":"Subst. — Genitiv Singular von Stamm","base":"stamm","corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"stammsitz","description":"Subst. — Hauptsitz, Zentrale","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"stammsitze","description":"Dativ Singular, Nominativ/Genitiv/Akkusativ Plural von Stammsitz","base":"stammsitz","source":"morphology","verified_by":"wiktionary-de"}
@@ -204503,7 +204522,13 @@
 {"word":"tuntigem","description":"Dekl. von tuntig","base":"tuntig","source":"community","verified_by":"moderator"}
 {"word":"tuntigen","description":"Dekl. von tuntig","base":"tuntig","source":"community","verified_by":"moderator"}
 {"word":"tuntiger","description":"Dekl. von tuntig","base":"tuntig","source":"community","verified_by":"moderator"}
+{"word":"tuntigere","description":"dekl. Komp. von tuntig","base":"tuntig","source":"community","verified_by":"moderator"}
+{"word":"tuntigerem","description":"dekl. Komp. von tuntig","base":"tuntig","source":"community","verified_by":"moderator"}
+{"word":"tuntigeren","description":"dekl. Komp. von tuntig","base":"tuntig","source":"community","verified_by":"moderator"}
+{"word":"tuntigerer","description":"dekl. Komp. von tuntig","base":"tuntig","source":"community","verified_by":"moderator"}
+{"word":"tuntigeres","description":"dekl. Komp. von tuntig","base":"tuntig","source":"community","verified_by":"moderator"}
 {"word":"tuntiges","description":"Dekl. von tuntig","base":"tuntig","source":"community","verified_by":"moderator"}
+{"word":"tuntigst","description":"Abs. Superl. (Elativ) von tuntig","base":"tuntig","source":"community","verified_by":"moderator"}
 {"word":"tuntigste","description":"dekl. Superl. von tuntig","base":"tuntig","source":"community","verified_by":"moderator"}
 {"word":"tuntigsten","description":"dekl. Superl. von tuntig","base":"tuntig","source":"community","verified_by":"moderator"}
 {"word":"tupeln","description":null,"base":"tupel","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
