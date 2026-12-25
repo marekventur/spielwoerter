@@ -24390,7 +24390,6 @@
 {"word":"bahnender","description":"Deklinierte Form des Partizips I (gen./dat. Sg. f., gen. Pl.)","base":"bahnen","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"bahnendes","description":"Deklinierte Form des Partizips I (nom./akk. Sg. n.)","base":"bahnen","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"bahner","description":"Subst. — Person, die im Bahnbetrieb arbeitet; Eisenbahner","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"bahnes","description":"Genitiv Singular von Bahn","base":"bahn","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"bahnest","description":"2. Person Singular Konjunktiv I von bahnen","base":"bahnen","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"bahnet","description":"2. Person Plural Konjunktiv I von bahnen","base":"bahnen","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"bahnfahrt","description":"Subst. — Fahrt mit der Eisenbahn","base":null,"corpus_sources":["wiktionary","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -24427,7 +24426,6 @@
 {"word":"bahnreisen","description":"Plural von Bahnreise","base":"bahnreise","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"bahnriss","description":"Subst. — Riss in einer Bahn oder Fahrbahn","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"bahnrunde","description":"Subst. — eine Runde auf einer Rennbahn oder Strecke","base":null,"corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"bahns","description":"Genitiv Singular von Bahn","base":"bahn","corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"bahnsport","description":"Subst. — Sportarten, die auf Bahnen ausgeübt werden (z.B. Leichtathletik, Radsport)","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"bahnst","description":null,"base":"bahn","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"bahnsteig","description":"Subst. — erhöhte Plattform an einem Bahnhof zum Ein- und Aussteigen","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -94692,8 +94690,6 @@
 {"word":"grottigstes","description":"Superlativ, dekliniert von grottig","base":"grottig","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"grotto","description":"Subst., m. — tessinische Bezeichnung für Weinschenke","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"grottos","description":"Gen. Sg. & Pl. von Grotto (Weinschenke)","base":"grotto","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"grouper","description":"Subst. (engl. Lehnwort) — Zackenbarsch (Fisch)","base":null,"corpus_sources":["wiktionary","wikipedia"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
-{"word":"groupers","description":"Pl. von Grouper","base":"grouper","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"groupie","description":"Subst. (ugs.) — begeisterter Fan, der Stars nachreist","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"groupies","description":null,"base":"groupie","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"grovemann","description":null,"base":"griebel","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
@@ -186614,6 +186610,7 @@
 {"word":"sonnenrad","description":"Subst. — 1. Radsymbol für die Sonne; 2. historisches Folterinstrument","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"sonnens","description":"Gen. v. substantiviertem Verb »sonnen«","base":"sonnen","source":"community","verified_by":"moderator"}
 {"word":"sonnenschein","description":"Subst., m. — Licht und Wärme der scheinenden Sonne","base":null,"source":"community","verified_by":"moderator"}
+{"word":"sonnenscheine","description":"Dat. Sg. von Sonnenschein","base":"sonnenschein","source":"community","verified_by":"moderator"}
 {"word":"sonnenscheinen","description":"Dat. Pl. von Sonnenschein","base":"sonnenschein","source":"community","verified_by":"moderator"}
 {"word":"sonnenscheines","description":"Gen. Sg. von Sonnenschein","base":"sonnenschein","source":"community","verified_by":"moderator"}
 {"word":"sonnenscheins","description":"Gen. Sg. von Sonnenschein","base":"sonnenschein","source":"community","verified_by":"moderator"}
