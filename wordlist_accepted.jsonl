@@ -23465,7 +23465,7 @@
 {"word":"aveline","description":"Subst. (veraltet/fachspr.) — Haselnuss, speziell eine längliche Sorte","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"avellana","description":"Subst. (f.) — Haselnuss; spanische Bezeichnung, als Fremdwort im Deutschen belegt","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"avemaria","description":"Subst. (kath.) — Gebet (Ave Maria); auch als Ausruf des Erstaunens","base":null,"corpus_sources":["kaikki_forms","wortschatz"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
-{"word":"avena","description":"Subst. (bot., lat.) — Gattungsname der Haferpflanzen; in deutscher Fachsprache verwendet","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","wortschatz"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"avena","description":"Subst., f. — Gattungsname der Haferpflanzen","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","wortschatz"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"aventiure","description":"Subst. (veraltet) — Abenteuer, Erlebnis","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"aventiuren","description":"Plural von Aventiure","base":"aventiure","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"aventurin","description":"Subst. — Mineral, Quarzvarietät mit Glitzereffekt","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -84718,7 +84718,8 @@
 {"word":"gekreist","description":"Partizip II von kreisen — sich im Kreis bewegt haben","base":"kreisen","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gekreißt","description":null,"base":"kreissen","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"gekrempelt","description":"Partizip II von krempeln","base":"krempeln","source":"morphology","verified_by":"wiktionary-de"}
-{"word":"gekrengt","description":"Partizip II von krenge (krenken) — (seemännisch) ein Schiff krängen, zur Seite neigen","base":"krenge","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"gekrengelt","description":"Part. II von krengeln (sich winden)","base":"krengeln","source":"community","verified_by":"moderator"}
+{"word":"gekrengt","description":"Part. II von krengen (seitlich neigen)","base":"krengen","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gekreucht","description":"Partizip II von kreuchen (veraltet/landschaftl. für kriechen)","base":"kreuchen","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gekreuzigt","description":"Partizip II von kreuzigen","base":"kreuzigen","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"gekreuzt","description":"Partizip II von kreuzen","base":"kreuzen","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -84744,6 +84745,7 @@
 {"word":"gekräftet","description":"Partizip II von kräften — (selten) stärken, kräftigen","base":"kräften","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gekräftigt","description":"Partizip II von kräftigen","base":"kräftigen","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"gekräht","description":"Partizip II von krähen (Verb — wie ein Hahn rufen)","base":"krähen","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"gekrängt","description":"Part. II von krängen (seitlich neigen)","base":"krängen","source":"community","verified_by":"moderator"}
 {"word":"gekränkt","description":"Partizip II von kränken (Verb — beleidigen, verletzen)","base":"kränken","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gekränkte","description":"Dekliniertes Partizip II von kränken (beleidigt)","base":"kränken","corpus_sources":["wiktionary","hunspell","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gekränzt","description":"Partizip II von kränzen (veraltet — bekränzen)","base":"kränzen","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -94718,7 +94720,7 @@
 {"word":"grebert","description":null,"base":"graber","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"grebler","description":null,"base":"graber","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"grebner","description":null,"base":"graber","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"green","description":"Adj. (engl. Lehnwort) — umweltfreundlich, ökologisch","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"green","description":"Subst. n. — kurz gemähte Spielfläche beim Golf","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"greenback","description":"Subst. (engl. Lehnwort) — umgangssprachlich für US-Dollar","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"greenbacks","description":"Genitiv Singular, Plural von Greenback","base":"greenback","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"greenbelt","description":"Subst. (engl. Lehnwort) — Grüngürtel, Grünzone um eine Stadt","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -123932,6 +123934,22 @@
 {"word":"krefelder","description":"Subst. — Einwohner von Krefeld","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"krefeldern","description":"Dativ Plural von Krefelder","base":"krefelder","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"krefelders","description":"Genitiv Singular von Krefelder","base":"krefelder","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"kregel","description":"Adj. — (landsch., bes. norddt.) munter, lebhaft, vital","base":null,"source":"community","verified_by":"moderator"}
+{"word":"kregelst","description":"Abs. Superlativ (Elativ) von kregel (munter)","base":"kregel","source":"community","verified_by":"moderator"}
+{"word":"kregelste","description":"dekl. Superl. von kregel (munter)","base":"kregel","source":"community","verified_by":"moderator"}
+{"word":"kregelstem","description":"dekl. Superl. von kregel (munter)","base":"kregel","source":"community","verified_by":"moderator"}
+{"word":"kregelsten","description":"dekl. Superl. von kregel (munter)","base":"kregel","source":"community","verified_by":"moderator"}
+{"word":"kregelster","description":"dekl. Superl. von kregel (munter)","base":"kregel","source":"community","verified_by":"moderator"}
+{"word":"kregelstes","description":"dekl. Superl. von kregel (munter)","base":"kregel","source":"community","verified_by":"moderator"}
+{"word":"kregle","description":"Dekl. von kregel (munter)","base":"kregel","source":"community","verified_by":"moderator"}
+{"word":"kreglem","description":"Dekl. von kregel (munter)","base":"kregel","source":"community","verified_by":"moderator"}
+{"word":"kreglen","description":"Dekl. von kregel (munter)","base":"kregel","source":"community","verified_by":"moderator"}
+{"word":"kregler","description":"Dekl. von kregel (munter)","base":"kregel","source":"community","verified_by":"moderator"}
+{"word":"kreglere","description":"dekl. Komp. von kregel (munter)","base":"kregel","source":"community","verified_by":"moderator"}
+{"word":"kregleren","description":"dekl. Komp. von kregel (munter)","base":"kregel","source":"community","verified_by":"moderator"}
+{"word":"kreglerer","description":"dekl. Komp. von kregel (munter)","base":"kregel","source":"community","verified_by":"moderator"}
+{"word":"kregleres","description":"dekl. Komp. von kregel (munter)","base":"kregel","source":"community","verified_by":"moderator"}
+{"word":"kregles","description":"Dekl. von kregel (munter)","base":"kregel","source":"community","verified_by":"moderator"}
 {"word":"kreid","description":null,"base":"gekreidet","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"kreide","description":"Subst. — weiches, weißes Sedimentgestein; Schreibmaterial","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kreiden","description":"Verb — mit Kreide zeichnen oder markieren","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -124115,12 +124133,41 @@
 {"word":"kremt","description":"3. Pers. Sg. Präs. von kremen","base":"kremen","source":"community","verified_by":"moderator"}
 {"word":"kren","description":"Subst. (bes. österr., süddt., schweiz.) — Meerrettich","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"krenes","description":null,"base":"kren","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"krenge","description":null,"base":"gekrengt","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"kreng","description":"Imperativ Sg. von krengen (seitlich neigen)","base":"krengen","source":"community","verified_by":"moderator"}
+{"word":"krenge","description":"1. Pers. Sg. Präs. von krengen (seitlich neigen)","base":"krengen","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"krengel","description":null,"base":"kringel","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"krengen","description":null,"base":"gekrengt","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"krengend","description":null,"base":"gekrengt","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"krengt","description":null,"base":"gekrengt","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"krengte","description":null,"base":"gekrengt","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"krengele","description":"Imper. Sg. & 1. Pers. Sg. Präs. von krengeln (sich winden)","base":"krengeln","source":"community","verified_by":"moderator"}
+{"word":"krengeln","description":"Verb — 1. sich winden, sich herumdrücken 2. umherschlendern","base":null,"source":"community","verified_by":"moderator"}
+{"word":"krengelnd","description":"Part. I von krengeln (sich winden)","base":"krengeln","source":"community","verified_by":"moderator"}
+{"word":"krengelnde","description":"dekl. Part. I von krengeln (sich winden)","base":"krengeln","source":"community","verified_by":"moderator"}
+{"word":"krengelndem","description":"dekl. Part. I von krengeln (sich winden)","base":"krengeln","source":"community","verified_by":"moderator"}
+{"word":"krengelnden","description":"dekl. Part. I von krengeln (sich winden)","base":"krengeln","source":"community","verified_by":"moderator"}
+{"word":"krengelnder","description":"dekl. Part. I von krengeln (sich winden)","base":"krengeln","source":"community","verified_by":"moderator"}
+{"word":"krengelndes","description":"dekl. Part. I von krengeln (sich winden)","base":"krengeln","source":"community","verified_by":"moderator"}
+{"word":"krengelns","description":"Gen. Sg. des subst. Infinitivs von krengeln (sich winden)","base":"krengeln","source":"community","verified_by":"moderator"}
+{"word":"krengelst","description":"2. Pers. Sg. Präs. von krengeln (sich winden)","base":"krengeln","source":"community","verified_by":"moderator"}
+{"word":"krengelt","description":"3. Pers. Sg. / 2. Pers. Pl. Präs. von krengeln (sich winden)","base":"krengeln","source":"community","verified_by":"moderator"}
+{"word":"krengelte","description":"1. & 3. Pers. Pl. Prät. von krengeln (sich winden)","base":"krengeln","source":"community","verified_by":"moderator"}
+{"word":"krengelten","description":"1. & 3. Pers. Pl. Prät. von krengeln (sich winden)","base":"krengeln","source":"community","verified_by":"moderator"}
+{"word":"krengeltest","description":"2. Pers. Sg. Prät. von krengeln (sich winden)","base":"krengeln","source":"community","verified_by":"moderator"}
+{"word":"krengeltet","description":"2. Pers. Pl. Prät. von krengeln (sich winden)","base":"krengeln","source":"community","verified_by":"moderator"}
+{"word":"krengen","description":"Verb — sich seitlich neigen, besonders von Schiffen","base":null,"corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"krengend","description":"Part. I von krengen (seitlich neigen)","base":"krengen","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"krengende","description":"dekl. Part. I von krengen (seitlich neigen)","base":"krengen","source":"community","verified_by":"moderator"}
+{"word":"krengendem","description":"dekl. Part. I von krengen (seitlich neigen)","base":"krengen","source":"community","verified_by":"moderator"}
+{"word":"krengenden","description":"dekl. Part. I von krengen (seitlich neigen)","base":"krengen","source":"community","verified_by":"moderator"}
+{"word":"krengender","description":"dekl. Part. I von krengen (seitlich neigen)","base":"krengen","source":"community","verified_by":"moderator"}
+{"word":"krengendes","description":"dekl. Part. I von krengen (seitlich neigen)","base":"krengen","source":"community","verified_by":"moderator"}
+{"word":"krengens","description":"Gen. Sg. des subst. Infinitivs von krengen (seitlich neigen)","base":"krengen","source":"community","verified_by":"moderator"}
+{"word":"krengest","description":"Konj. I, 2. Pers. Sg. von krengen (seitlich neigen)","base":"krengen","source":"community","verified_by":"moderator"}
+{"word":"krenget","description":"Konj. I, 2. Pers. Pl. von krengen (seitlich neigen)","base":"krengen","source":"community","verified_by":"moderator"}
+{"word":"krengle","description":"Imper. Sg. & 1. Pers. Sg. Präs. von krengeln (sich winden)","base":"krengeln","source":"community","verified_by":"moderator"}
+{"word":"krengst","description":"2. Pers. Sg. Präs. von krengen (seitlich neigen)","base":"krengen","source":"community","verified_by":"moderator"}
+{"word":"krengt","description":"3. Pers. Sg. & 2. Pers. Pl. Präs. von krengen (seitlich neigen)","base":"krengen","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"krengte","description":"1. & 3. Pers. Sg. Prät. von krengen (seitlich neigen)","base":"gekrengt","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"krengten","description":"1. & 3. Pers. Pl. Prät. von krengen (seitlich neigen)","base":"krengen","source":"community","verified_by":"moderator"}
+{"word":"krengtest","description":"2. Pers. Sg. Prät. von krengen (seitlich neigen)","base":"krengen","source":"community","verified_by":"moderator"}
+{"word":"krengtet","description":"2. Pers. Pl. Prät. von krengen (seitlich neigen)","base":"krengen","source":"community","verified_by":"moderator"}
 {"word":"krens","description":null,"base":"kren","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"kreol","description":"Subst. — Person, die eine Kreolsprache spricht; auch Kurzform für Kreolsprache","base":null,"corpus_sources":["hunspell","wikipedia"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kreole","description":"Subst. — weibliche Form von Kreol; Frau, die eine Kreolsprache spricht","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -124812,8 +124859,24 @@
 {"word":"krämpfen","description":"Verb — von Krämpfen befallen sein; sich krampfhaft zusammenziehen","base":null,"corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kräne","description":null,"base":"krahn","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"kränen","description":null,"base":"krahn","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"kräng","description":"Imperativ Sg. von krängen (seitlich neigen)","base":"krängen","source":"community","verified_by":"moderator"}
 {"word":"kränge","description":"1. Pers. Sg. Präs. von krängen","base":"krängen","source":"community","verified_by":"moderator"}
-{"word":"krängen","description":null,"base":"gekrengt","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"krängen","description":"Verb — sich seitlich neigen, besonders von Schiffen","base":"krängen","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"krängend","description":"Part. I von krängen (seitlich neigen)","base":"krängen","source":"community","verified_by":"moderator"}
+{"word":"krängende","description":"dekl. Part. I von krängen (seitlich neigen)","base":"krängen","source":"community","verified_by":"moderator"}
+{"word":"krängendem","description":"dekl. Part. I von krängen (seitlich neigen)","base":"krängen","source":"community","verified_by":"moderator"}
+{"word":"krängenden","description":"dekl. Part. I von krängen (seitlich neigen)","base":"krängen","source":"community","verified_by":"moderator"}
+{"word":"krängender","description":"dekl. Part. I von krängen (seitlich neigen)","base":"krängen","source":"community","verified_by":"moderator"}
+{"word":"krängendes","description":"dekl. Part. I von krängen (seitlich neigen)","base":"krängen","source":"community","verified_by":"moderator"}
+{"word":"krängens","description":"Gen. Sg. des subst. Infinitivs von krängen (seitlich neigen)","base":"krängen","source":"community","verified_by":"moderator"}
+{"word":"krängest","description":"Konj. I, 2. Pers. Sg. von krängen (seitlich neigen)","base":"krängen","source":"community","verified_by":"moderator"}
+{"word":"kränget","description":"Konj. I, 2. Pers. Pl. von krängen (seitlich neigen)","base":"krängen","source":"community","verified_by":"moderator"}
+{"word":"krängst","description":"2. Pers. Sg. Präs. von krängen (seitlich neigen)","base":"krängen","source":"community","verified_by":"moderator"}
+{"word":"krängt","description":"3. Pers. Sg. Präs. von krängen (seitlich neigen)","base":"krängen","source":"community","verified_by":"moderator"}
+{"word":"krängte","description":"1. & 3. Pers. Sg. Prät. von krängen (seitlich neigen)","base":"krängen","source":"community","verified_by":"moderator"}
+{"word":"krängten","description":"1. & 3. Pers. Pl. Prät. von krängen (seitlich neigen)","base":"krängen","source":"community","verified_by":"moderator"}
+{"word":"krängtest","description":"2. Pers. Sg. Prät. von krängen (seitlich neigen)","base":"krängen","source":"community","verified_by":"moderator"}
+{"word":"krängtet","description":"2. Pers. Pl. Prät. von krängen (seitlich neigen)","base":"krängen","source":"community","verified_by":"moderator"}
 {"word":"kränk","description":null,"base":"gekrankt","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"kränkbar","description":"Adj. — verletzlich, leicht zu kränken","base":null,"corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"kränkbare","description":"Deklinierte Form von kränkbar (z.B. Nominativ/Akkusativ Femininum Singular oder Nominativ/Akkusativ Plural)","base":"kränkbar","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
