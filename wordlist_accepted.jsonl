@@ -75054,7 +75054,6 @@
 {"word":"fokussen","description":null,"base":"fokus","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"fokusses","description":"Genitiv Singular von Fokus","base":"fokus","corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"fokussier","description":"Imperativ Singular von fokussieren","base":"fokussieren","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"folat","description":"Subst. (Biochemie) — Salz der Folsäure, Vitamin-B-Komplex","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"folder","description":"Subst. (m.) — (bes. österr., schweiz.) Prospekt, Broschüre; (EDV) Ordner","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","wortschatz"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"folders","description":"Genitiv von Folder","base":"folder","corpus_sources":["wiktionary","hunspell"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"folg","description":null,"base":"folge","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
@@ -157687,7 +157686,7 @@
 {"word":"pest","description":"Subst. — schwere, ansteckende Infektionskrankheit; Plage","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"pestartig","description":"Adj. — der Pest ähnlich, wie bei einer Pest","base":null,"corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"pestbeule","description":"Subst. — charakteristische Beule bei Pestkranken","base":null,"corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"peste","description":"Subst. — veraltete Form von Pest (Seuche)","base":"pest","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"peste","description":"1. & 3. Pers. Sg. Prät. von pesen","base":"pesen","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"pesten","description":"Verb — (ugs./regional) stark riechen, stinken; auch: sich beschweren, nörgeln","base":null,"corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"pestest","description":"Verb — 2. Person Singular Konjunktiv I von pesten (umgangssprachlich: nerven, belästigen)","base":"pesten","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"pestet","description":"Verb — 3. Person Singular Indikativ Präsens von pesten","base":"pesten","corpus_sources":["wiktionary","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -157713,7 +157712,7 @@
 {"word":"pestkreuzes","description":"Genitiv Singular von Pestkreuz","base":"pestkreuz","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"pesto","description":"Subst. (mask.) — italienische Würzpaste aus Basilikum, Pinienkernen, Parmesan und Olivenöl","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"pestos","description":"Pl. von Pesto — italienische Kräutersauce","base":"pesto","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"pests","description":"Genitiv Singular von Pest","base":"pest","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"pests","description":"Genitiv Singular von Pest (Stadtteil von Budapest)","base":"pest","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"pestsäule","description":"Subst. — Denkmal zur Erinnerung an eine Pestepidemie","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"pestsäulen","description":"Plural von Pestsäule","base":"pestsäule","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"pestvogel","description":"Subst. (veraltet) — Seidenschwanz (Vogelart Bombycilla garrulus)","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -160574,11 +160573,20 @@
 {"word":"pofst","description":null,"base":"pof","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"poft","description":null,"base":"pof","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"pofte","description":null,"base":"pof","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"pog","description":"Imperativ Sg. von pogen","base":"pogen","source":"community","verified_by":"moderator"}
 {"word":"pogatsche","description":"Subst. (österr., süddt.) — süßes Hefegebäck, Plundergebäck","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"pogatschen","description":"Plural von Pogatsche","base":"pogatsche","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"poge","description":null,"base":"gepogt","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"pogen","description":null,"base":"gepogt","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"pogend","description":null,"base":"gepogt","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"pogende","description":"dekl. Part. I von pogen","base":"pogen","source":"community","verified_by":"moderator"}
+{"word":"pogendem","description":"dekl. Part. I von pogen","base":"pogen","source":"community","verified_by":"moderator"}
+{"word":"pogenden","description":"dekl. Part. I von pogen","base":"pogen","source":"community","verified_by":"moderator"}
+{"word":"pogender","description":"dekl. Part. I von pogen","base":"pogen","source":"community","verified_by":"moderator"}
+{"word":"pogendes","description":"dekl. Part. I von pogen","base":"pogen","source":"community","verified_by":"moderator"}
+{"word":"pogens","description":"Gen. Sg. des subst. Infinitivs von pogen","base":"pogen","source":"community","verified_by":"moderator"}
+{"word":"pogest","description":"2. Pers. Sg. Konj. I von pogen","base":"pogen","source":"community","verified_by":"moderator"}
+{"word":"poget","description":"Konj. I, 2. Pers. Pl. von pogen","base":"pogen","source":"community","verified_by":"moderator"}
 {"word":"pogge","description":null,"base":"poggen","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"poggen","description":"Verb — (landschaftlich) quaken, wie ein Frosch rufen","base":null,"corpus_sources":["wiktionary","gutenberg","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"pogo","description":"Subst. (ugs.) — 1. Pogo (Tanz). 2. Pogo-Stab (Kinderspielzeug)","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -160589,6 +160597,9 @@
 {"word":"pogst","description":null,"base":"gepogt","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"pogt","description":null,"base":"gepogt","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"pogte","description":null,"base":"gepogt","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"pogten","description":"1. & 3. Pers. Pl. Prät. von pogen","base":"pogen","source":"community","verified_by":"moderator"}
+{"word":"pogtest","description":"2. Pers. Sg. Prät. von pogen","base":"pogen","source":"community","verified_by":"moderator"}
+{"word":"pogtet","description":"2. Pers. Pl. Prät. von pogen","base":"pogen","source":"community","verified_by":"moderator"}
 {"word":"pohlen","description":"Verb — (veraltet/landschaftlich) polieren, blank reiben","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"pohnout","description":"Verb (tschech./slowak. Lehnwort) — bewegen, rühren","base":null,"corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"poilu","description":"Subst., m. — Spitzname für den französischen Soldaten","base":null,"source":"community","verified_by":"moderator"}
@@ -199555,7 +199566,7 @@
 {"word":"teamchef","description":"Subst. — Leiter, Führer eines Teams","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"teamchefs","description":"Pl. von Teamchef","base":"teamchef","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"teamcoach","description":"Subst. — Trainer, Betreuer eines Teams","base":null,"corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"teamer","description":"Subst. (ugs.) — Mitglied eines Teams, Teammitglied","base":null,"corpus_sources":["hunspell","wortschatz"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"teamer","description":"Subst., m. — jemand, der eine Schulung für Gewerkschafter durchführt","base":null,"corpus_sources":["hunspell","wortschatz"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"teamern","description":"Dativ Plural von Teamer","base":"teamer","corpus_sources":["hunspell","wortschatz"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"teamers","description":"Genitiv Singular von Teamer","base":"teamer","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"teamfähig","description":"Adj. — fähig, in einem Team zu arbeiten","base":null,"corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
