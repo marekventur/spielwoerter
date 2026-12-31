@@ -54655,17 +54655,17 @@
 {"word":"ehescheu","description":"Adj. — die Ehe scheuend, ehemeidend","base":null,"corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"ehescheue","description":"Deklinierte Form von ehescheu (z.B. die ehescheue Person)","base":"ehescheu","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"ehesegen","description":"Subst., Mask. — Segen für die Ehe","base":null,"corpus_sources":["wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
-{"word":"ehest","description":"Adv. — Superlativ von ehe (veraltet für 'früher'); am ehesten, am frühesten","base":"ehe","corpus_sources":["hunspell","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"ehest","description":"Adv. — so früh wie möglich, baldigst","base":null,"corpus_sources":["hunspell","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"ehestand","description":"Subst. (veraltet) — Ehe, ehelicher Stand","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"ehestande","description":"Dativ Singular von Ehestand","base":"ehestand","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"ehestandes","description":"Genitiv Singular von Ehestand","base":"ehestand","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"ehestands","description":"Genitiv Singular von Ehestand","base":"ehestand","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"eheste","description":"dekl. Superl. von eher","base":"eher","source":"community","verified_by":"moderator"}
-{"word":"ehestem","description":"Superlativ von ehe, deklinierte Form (am ehesten)","base":"ehe","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
-{"word":"ehesten","description":"Superlativ von 'bald' (am ehesten) oder Deklinationsform von 'ehest'","base":"ehest","corpus_sources":["hunspell","gutenberg","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"ehestem","description":"dekl. Superl. von eher","base":"eher","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"ehesten","description":"dekl. Superl. von eher","base":"eher","corpus_sources":["hunspell","gutenberg","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"ehestens","description":"Adv. — Superlativ von 'bald'; so bald wie möglich, frühestens","base":null,"corpus_sources":["hunspell","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"ehester","description":"Superlativ von 'bald' (der/die/das eheste) oder Komparativform","base":"ehest","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"ehestes","description":"Deklinierte Form des Superlativs von 'bald'","base":"ehest","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"ehester","description":"dekl. Superl. von eher","base":"eher","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"ehestes","description":"dekl. Superl. von eher","base":"eher","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"eheverbot","description":"Subst. — gesetzliches Verbot der Eheschließung","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"eheweib","description":"Subst. (veraltet) — Ehefrau","base":null,"corpus_sources":["wiktionary","gutenberg","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"eheweibe","description":null,"base":"eheweib","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
@@ -76641,11 +76641,15 @@
 {"word":"fresko","description":"Subst. — Wand- oder Deckengemälde auf frischem Putz","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"freskos","description":"Pl. von Fresko","base":"fresko","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"fresnel","description":"Subst. — Maßeinheit für die Frequenz (Physik)","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"fress","description":"Verb (umgangssprachlich) — gierig essen; fressen (e-Tilgung in 2. Person Sg. Imperativ)","base":"fressen","corpus_sources":["hunspell","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"fress","description":"1. Pers. Sg. Präs. mit e-Tilgung von fressen","base":"fressen","corpus_sources":["hunspell","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"fresse","description":"Verb — 1. Person Sg. Konj. I oder Imperativ Sg. von fressen","base":"fressen","corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"fressen","description":"Verb — (von Tieren) Nahrung aufnehmen; umg. gierig essen","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"fressend","description":"Partizip I von fressen","base":"fressen","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"fressende","description":"Deklinierte Form des Partizips I (fressend)","base":"fressen","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"fressendem","description":"dekl. Part. I von fressen","base":"fressen","source":"community","verified_by":"moderator"}
+{"word":"fressenden","description":"dekl. Part. I von fressen","base":"fressen","source":"community","verified_by":"moderator"}
+{"word":"fressender","description":"dekl. Part. I von fressen","base":"fressen","source":"community","verified_by":"moderator"}
+{"word":"fressendes","description":"dekl. Part. I von fressen","base":"fressen","source":"community","verified_by":"moderator"}
 {"word":"fressens","description":"Genitiv des substantivierten Infinitivs (das Fressen)","base":"fressen","corpus_sources":["wiktionary","hunspell","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"fresser","description":"Subst. — jemand, der viel oder gierig isst","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"fresserei","description":"Subst. — anhaltendes, gieriges Essen; Lärm, Aufruhr","base":null,"corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -77350,10 +77354,12 @@
 {"word":"frätzchen","description":"Subst. (ugs.) — freches, vorlautes Kind; Grimasse","base":null,"corpus_sources":["kaikki_forms"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"fräulein","description":"Subst. (veraltend) — Anrede für unverheiratete Frau; junge Dame","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"fräuleins","description":"Pl. von Fräulein","base":"fräulein","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"fräße","description":null,"base":"fraass","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"fräßen","description":null,"base":"frässen","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"fräßest","description":null,"base":"frässest","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"fräßet","description":null,"base":"frässet","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"fräß","description":"1. & 3. Pers. Sg. Konj. II mit e-Tilgung von fressen","base":"fressen","source":"community","verified_by":"moderator"}
+{"word":"fräße","description":"1. & 3. Pers. Sg. Konj. II von fressen","base":"fressen","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"fräßen","description":"1. & 3. Pers. Pl. Konj. II von fressen","base":"fressen","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"fräßest","description":"2. Pers. Sg. Konj. II von fressen","base":"fressen","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"fräßet","description":"2. Pers. Pl. Konj. II von fressen","base":"fressen","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"fräßt","description":"2. Pers. Sg. & 2. Pers. Pl. Konj. II mit e-Tilgung von fressen","base":"fressen","source":"community","verified_by":"moderator"}
 {"word":"fröher","description":"Adjektiv — Komparativ von früh, deklinierte Form","base":"früh","corpus_sources":["gutenberg"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"fröhern","description":"Adjektiv — Dativ Plural des Komparativs von früh","base":"früh","corpus_sources":["gutenberg"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"fröhlich","description":"Adj. — in froher Stimmung, heiter, vergnügt","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -82500,7 +82506,13 @@
 {"word":"gefreites","description":"Deklinierte Form des Partizips II 'gefreit' (veraltet für geheiratet)","base":"freien","corpus_sources":["wiktionary","hunspell"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gefremdelt","description":"Partizip II von fremdeln","base":"fremdeln","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"gefressen","description":"Partizip II von 'fressen' (gierig essen, bei Tieren)","base":"fressen","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"gefressne","description":"Deklinierte Form des Partizips II 'gefressen' mit e-Tilgung (gefress[e]ne)","base":"fressen","corpus_sources":["ne_contracted"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"gefressener","description":"dekl. Part. II von fressen","base":"fressen","source":"community","verified_by":"moderator"}
+{"word":"gefressenes","description":"dekl. Part. II von fressen","base":"fressen","source":"community","verified_by":"moderator"}
+{"word":"gefressne","description":"dekl. Part. II mit e-Tilgung von fressen","base":"fressen","corpus_sources":["ne_contracted"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"gefressnem","description":"dekl. Part. II mit e-Tilgung von fressen","base":"fressen","source":"community","verified_by":"moderator"}
+{"word":"gefressnen","description":"dekl. Part. II mit e-Tilgung von fressen","base":"fressen","source":"community","verified_by":"moderator"}
+{"word":"gefressner","description":"dekl. Part. II mit e-Tilgung von fressen","base":"fressen","source":"community","verified_by":"moderator"}
+{"word":"gefressnes","description":"dekl. Part. II mit e-Tilgung von fressen","base":"fressen","source":"community","verified_by":"moderator"}
 {"word":"gefrettet","description":null,"base":"frette","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"gefreut","description":"Partizip II von freuen (reflexiv)","base":"freuen","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gefreute","description":"Deklinierte Form des Partizips II (gefreut)","base":"freuen","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
@@ -88056,31 +88068,33 @@
 {"word":"gerippten","description":"Deklinierte Form von gerippt (Partizip II von rippen)","base":"rippen","corpus_sources":["wiktionary","hunspell","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gerippter","description":"Genitiv Singular Fem. oder Genitiv Plural der deklinerten Form von gerippt","base":"rippen","corpus_sources":["wiktionary","hunspell","gutenberg"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"geripptes","description":"Nominativ/Akkusativ Singular Neut. der deklinerten Form von gerippt","base":"rippen","corpus_sources":["wiktionary","hunspell","wikipedia","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"gerissen","description":"Partizip II von gerissen (trennbares Verb)","base":null,"corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"gerissene","description":"Deklinierte Form des Partizips II (gerissen)","base":"gerissen","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"gerissenem","description":"deklinierte Form von gerissen","base":"gerissen","source":"morphology","verified_by":"wiktionary-de"}
-{"word":"gerissenen","description":"deklinierte Form von gerissen","base":"gerissen","source":"morphology","verified_by":"wiktionary-de"}
-{"word":"gerissener","description":"Komparativ, deklinierte Form von gerissen","base":"gerissen","source":"morphology","verified_by":"wiktionary-de"}
-{"word":"gerissenere","description":"Komparativ, dekliniert von gerissen","base":"gerissen","source":"morphology","verified_by":"wiktionary-de"}
-{"word":"gerissenerem","description":"Komparativ, dekliniert von gerissen","base":"gerissen","source":"morphology","verified_by":"wiktionary-de"}
-{"word":"gerisseneren","description":"Komparativ, dekliniert von gerissen","base":"gerissen","source":"morphology","verified_by":"wiktionary-de"}
-{"word":"gerissenerer","description":"Komparativ, dekliniert von gerissen","base":"gerissen","source":"morphology","verified_by":"wiktionary-de"}
-{"word":"gerisseneres","description":"Komparativ, dekliniert von gerissen","base":"gerissen","source":"morphology","verified_by":"wiktionary-de"}
-{"word":"gerissenes","description":"deklinierte Form von gerissen","base":"gerissen","source":"morphology","verified_by":"wiktionary-de"}
-{"word":"gerissenste","description":"Superlativ, dekliniert von gerissen","base":"gerissen","source":"morphology","verified_by":"wiktionary-de"}
-{"word":"gerissenstem","description":"Superlativ, dekliniert von gerissen","base":"gerissen","source":"morphology","verified_by":"wiktionary-de"}
-{"word":"gerissensten","description":"Superlativ, dekliniert von gerissen","base":"gerissen","source":"morphology","verified_by":"wiktionary-de"}
-{"word":"gerissenster","description":"Superlativ, dekliniert von gerissen","base":"gerissen","source":"morphology","verified_by":"wiktionary-de"}
-{"word":"gerissenstes","description":"Superlativ, dekliniert von gerissen","base":"gerissen","source":"morphology","verified_by":"wiktionary-de"}
-{"word":"gerissne","description":"Deklinierte Form des Partizips II (gerissen) mit e-Tilgung","base":"gerissen","corpus_sources":["ne_contracted"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"gerissnem","description":"Deklinierte Form des Partizips II (gerissen) mit e-Tilgung (Dativ)","base":"gerissen","corpus_sources":["ne_contracted"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"gerissnen","description":"Adjektiv — dekliniertes Partizip II von reißen (z.B. ein gerissnen Faden)","base":"gerissen","corpus_sources":["ne_contracted"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"gerissner","description":"Partizip II von reißen, dekliniert (Komparativform oder mask. Nom. Sg. mit e-Tilgung)","base":"reißen","corpus_sources":["wiktionary","kaikki_forms","ne_contracted"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"gerissen","description":"Part. II von reißen; auch Adj. — 1. mit allen Wasser gewaschen, raffiniert 2. (abw.) besonders schlau und auf seinen Vorteil bedacht","base":"reißen","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"gerissene","description":"dekl. Part. II von reißen","base":"reißen","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"gerissenem","description":"dekl. Part. II von reißen","base":"reißen","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"gerissenen","description":"dekl. Part. II von reißen","base":"reißen","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"gerissener","description":"dekl. Part. II von reißen","base":"reißen","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"gerissenere","description":"dekl. Komp. von gerissen","base":"gerissen","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"gerissenerem","description":"dekl. Komp. von gerissen","base":"gerissen","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"gerisseneren","description":"dekl. Komp. von gerissen","base":"gerissen","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"gerissenerer","description":"dekl. Komp. von gerissen","base":"gerissen","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"gerisseneres","description":"dekl. Komp. von gerissen","base":"gerissen","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"gerissenes","description":"dekl. Part. II von reißen","base":"reißen","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"gerissenst","description":"Abs. Superl. (Elativ) von gerissen","base":"gerissen","source":"community","verified_by":"moderator"}
+{"word":"gerissenste","description":"dekl. Superl. von gerissen","base":"gerissen","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"gerissenstem","description":"dekl. Superl. von gerissen","base":"gerissen","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"gerissensten","description":"dekl. Superl. von gerissen","base":"gerissen","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"gerissenster","description":"dekl. Superl. von gerissen","base":"gerissen","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"gerissenstes","description":"dekl. Superl. von gerissen","base":"gerissen","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"gerissne","description":"dekl. Part. II mit e-Tilgung von reißen","base":"reißen","corpus_sources":["ne_contracted"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"gerissnem","description":"dekl. Part. II mit e-Tilgung von reißen","base":"reißen","corpus_sources":["ne_contracted"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"gerissnen","description":"dekl. Part. II mit e-Tilgung von reißen","base":"reißen","corpus_sources":["ne_contracted"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"gerissner","description":"dekl. Part. II mit e-Tilgung von reißen","base":"reißen","corpus_sources":["wiktionary","kaikki_forms","ne_contracted"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gerissnere","description":"Komparativ, dekliniert von gerissen","base":"gerissen","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"gerissnerem","description":"Komparativ, dekliniert von gerissen","base":"gerissen","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"gerissneren","description":"Komparativ, dekliniert von gerissen","base":"gerissen","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"gerissnerer","description":"Komparativ, dekliniert von gerissen","base":"gerissen","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"gerissneres","description":"Komparativ, dekliniert von gerissen","base":"gerissen","source":"morphology","verified_by":"wiktionary-de"}
+{"word":"gerissnes","description":"dekl. Part. II mit e-Tilgung von reißen","base":"reißen","source":"community","verified_by":"moderator"}
 {"word":"geritten","description":"Partizip II von reiten","base":"reiten","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gerittene","description":"Adjektiv — dekliniertes Partizip II von reiten (z.B. die gerittene Strecke)","base":"geritten","corpus_sources":["wiktionary","hunspell","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"geritzt","description":"Partizip II von ritzen — mit scharfem Gegenstand eine feine Linie/Ritze ziehen","base":"ritzen","corpus_sources":["wiktionary","hunspell","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -111257,6 +111271,7 @@
 {"word":"iodierung","description":"Subst. — das Iodieren, Jodierung","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"iodit","description":"Subst. (Mineral.) — Mineral, Iodat des Kupfers","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"iodite","description":"Pl. von Iodit","base":"iodit","source":"community","verified_by":"moderator"}
+{"word":"ioditen","description":"Dat. Pl. von Iodit","base":"iodit","source":"community","verified_by":"moderator"}
 {"word":"iodits","description":"Gen. Sg. von Iodit","base":"iodit","source":"community","verified_by":"moderator"}
 {"word":"iodkali","description":"Subst. (Chemie) — Kaliumiodid","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"iodmangel","description":"Subst. — Mangel an Iod (Jod)","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
@@ -134794,6 +134809,7 @@
 {"word":"lutetium","description":"Subst. (Chemie) — chemisches Element (Lu)","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"lutetiums","description":null,"base":"lutetium","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"luther","description":"Eigenname - deutscher Reformator","base":null,"source":"community","verified_by":"moderator"}
+{"word":"luthers","description":"Gen. Sg. von Luther (Eigenname)","base":"luther","source":"community","verified_by":"moderator"}
 {"word":"luthersch","description":"Adjektiv — auf Martin Luther oder seine Lehre bezüglich","base":null,"corpus_sources":["gutenberg"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"luthertum","description":"Subst. — die Lehre Martin Luthers; der Protestantismus","base":null,"corpus_sources":["hunspell","wikipedia","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"lutra","description":"Subst. (Zool.) — wissenschaftlicher Gattungsname der Otter","base":null,"corpus_sources":["wiktionary","wikipedia","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -138068,10 +138084,13 @@
 {"word":"marthas","description":"Gen. Sg. & Pl. von Martha (Vorname)","base":"martha","source":"community","verified_by":"moderator"}
 {"word":"martial","description":"Adj. — kriegerisch, kämpferisch","base":null,"corpus_sources":["wikipedia","gutenberg","wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"martianer","description":null,"base":"marsianer","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"martin","description":"Subst, m. — männlicher Vorname","base":"martini","source":"community","verified_by":"moderator"}
+{"word":"martine","description":"Nom. Pl. von Martin (Vorname)","base":"martin","source":"community","verified_by":"moderator"}
+{"word":"martinen","description":"Dat. Pl. von Martin (Vorname)","base":"martin","source":"community","verified_by":"moderator"}
 {"word":"martingal","description":"Subst. (Reiten) — Riemen zur Zügelverbindung; (Spiel) — Verdoppelungsstrategie","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"martini","description":"Subst. — Cocktail aus Gin und Wermut; (veraltet) — Monatsname (März)","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"martini","description":"Subst., m. — 1. Martinstag 2. klassischer Cocktail aus Gin und Wermut","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"martinis","description":"Pl. von Martini (Cocktail)","base":"martini","corpus_sources":["wiktionary","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
-{"word":"martins","description":"Pl. von Martin; auch Genitiv Singular von Martin","base":"martin","corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"martins","description":"Gen. Sg. & Pl. von Martin (Vorname)","base":"martin","corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"martre","description":null,"base":"gemartert","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"martsch","description":null,"base":"matsch","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"martynia","description":"Subst. (Bot.) — Pflanzengattung der Gemsenhorngewächse","base":null,"corpus_sources":["wikipedia","gutenberg"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
@@ -151207,6 +151226,7 @@
 {"word":"nussigeren","description":"dekl. Komp. von nussig","base":"nussig","source":"community","verified_by":"moderator"}
 {"word":"nussigeres","description":"dekl. Komp. von nussig","base":"nussig","source":"community","verified_by":"moderator"}
 {"word":"nussiges","description":"Deklinierte Form von nussig (mit Nussgeschmack/-aroma)","base":"nussig","corpus_sources":["hunspell"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"nussigst","description":"Abs. Superl. (Elativ) von nussig","base":"nussig","source":"community","verified_by":"moderator"}
 {"word":"nussigste","description":"dekl. Superl. von nussig","base":"nussig","source":"community","verified_by":"moderator"}
 {"word":"nussigsten","description":"dekl. Superl. von nussig","base":"nussig","source":"community","verified_by":"moderator"}
 {"word":"nusskohle","description":"Subst. — Kohle in nussgroßen Stücken","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
@@ -169679,18 +169699,18 @@
 {"word":"reizworts","description":"Gen. Sg. von Reizwort","base":"reizwort","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"reizwörter","description":"Nominativ/Genitiv/Akkusativ Plural von Reizwort","base":"reizwort","source":"morphology","verified_by":"wiktionary-de"}
 {"word":"reizwörtern","description":"Dativ Plural von Reizwort","base":"reizwort","source":"morphology","verified_by":"wiktionary-de"}
-{"word":"reiß","description":null,"base":"gerissen","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"reiß","description":"Imp. Sg. & 1. Pers. Sg. Präs. mit e-Tilgung von reißen","base":"reißen","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"reißaus","description":null,"base":"reissaus","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"reiße","description":null,"base":"gerissen","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"reißen","description":null,"base":"gerissen","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"reiße","description":"1. Pers. Sg. Präs. von reißen","base":"reißen","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"reißen","description":"Verb — 1. auseinandertrennen 2. sich verletzten 3. etwas von einer Stelle abrupt wegziehen 4. sich von einer bestimmten Stelle oder Position befreien 5. das Erlegen von Beute durch Raubtiere","base":null,"corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"reißend","description":null,"base":"reissend","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"reißende","description":null,"base":"reissende","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"reißens","description":null,"base":"gerissen","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"reißest","description":null,"base":"reissest","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"reißens","description":"Gen. Sg. des subst. Infinitivs von reißen","base":"reißen","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"reißest","description":"2. Pers. Sg. Konj. I vo nreißen","base":"reißen","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"reißet","description":null,"base":"reisset","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"reißfest","description":null,"base":"reissfest","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"reißfeste","description":null,"base":"reissfest","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"reißt","description":null,"base":"gerissen","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"reißt","description":"2. & 3. Pers. Sg. & 2. Pers. Pl. Präs. von reißen","base":"reißen","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"reißwolf","description":null,"base":"reisswolf","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"reißwolfe","description":null,"base":"reisswolf","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"reißwolfs","description":null,"base":"reisswolf","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
@@ -198156,7 +198176,7 @@
 {"word":"taigas","description":null,"base":"taiga","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"taikonaut","description":"Subst. — chinesischer Raumfahrer","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"taikonauten","description":"Genitiv/Dativ/Akkusativ Singular, Plural von Taikonaut","base":"taikonaut","source":"morphology","verified_by":"wiktionary-de"}
-{"word":"tailgate","description":"Verb (engl. Lehnwort) — dicht auffahren, drängeln","base":"tailgaten","corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"tailgate","description":"Subst., m. od. n. — spezieller Spielstil für Posaunen, u. a. mit vielen Glissandi, im New-Orleans-Jazz","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"tailgated","description":"Präteritum/Partizip II von tailgaten","base":"tailgaten","corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"tailing","description":"Subst. (engl. Lehnwort) — Bergbau: Abraum, Rückstände","base":null,"corpus_sources":["wiktionary","wikipedia"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"tailings","description":"Pl. von tailing — Rückstände, Abraum (Bergbau)","base":"tailing","corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
