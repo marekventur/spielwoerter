@@ -35609,7 +35609,6 @@
 {"word":"bickert","description":"Verb — 3. Person Sg. Präsens von bicken","base":"bicken","corpus_sources":["wikipedia","gutenberg","wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"bickle","description":null,"base":"bickel","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"bickles","description":null,"base":"bickel","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
-{"word":"bicorne","description":"Subst. (veraltet) — zweihörnige Kopfbedeckung","base":null,"corpus_sources":["wiktionary"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"bidens","description":"Subst. (Bot.) — Pflanzengattung der Korbblütler (Zweizähne)","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"bidental","description":"Adj. — mit zwei Zähnen versehen; zweizähnig","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"bidermann","description":null,"base":"bieder","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
@@ -39959,7 +39958,6 @@
 {"word":"brasseur","description":"Subst. (m.) — (veraltet/franz.) Brauer, Bierbrauer","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"brasso","description":"Subst. (ugs.) — Metallpoliturmittel (Markenname mit Pluralbildung)","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"brasste","description":"Verb — 1./3. Person Singular Präteritum von brassen","base":"brassen","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
-{"word":"brast","description":"Präteritum von bersten (veraltet/gehoben)","base":"bersten","corpus_sources":["wiktionary","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"braste","description":"Präteritum von braten","base":"braten","corpus_sources":["wiktionary","kaikki_forms"],"dict_source_count":2,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"brat","description":"Subst. (ugs., abwertend) — ungezogenes Kind","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"bratapfel","description":"Subst. — im Ofen oder in der Pfanne gebratener Apfel (oft gefüllt)","base":null,"corpus_sources":["wiktionary","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
@@ -83664,6 +83662,12 @@
 {"word":"gehortete","description":"Deklinierte Form des Partizips II (gehortet)","base":"horten","corpus_sources":["wiktionary","hunspell","wortschatz"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gehostet","description":"Partizip II von hosten — als Gastgeber fungieren, im Internet bereitstellen","base":"hosten","corpus_sources":["hunspell","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gehostete","description":"Deklinierte Form des Partizips II von hosten (z.B. die gehostete Datei)","base":"hosten","corpus_sources":["hunspell","wortschatz"],"dict_source_count":1,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
+{"word":"gehottet","description":"Part. II von hotten","base":"hotten","source":"community","verified_by":"moderator"}
+{"word":"gehottete","description":"dekl. Part. II von hotten","base":"hotten","source":"community","verified_by":"moderator"}
+{"word":"gehottetem","description":"dekl. Part. II von hotten","base":"hotten","source":"community","verified_by":"moderator"}
+{"word":"gehotteten","description":"dekl. Part. II von hotten","base":"hotten","source":"community","verified_by":"moderator"}
+{"word":"gehotteter","description":"dekl. Part. II von hotten","base":"hotten","source":"community","verified_by":"moderator"}
+{"word":"gehottetes","description":"dekl. Part. II von hotten","base":"hotten","source":"community","verified_by":"moderator"}
 {"word":"gehr","description":"Verb Imp. 2. Person Sing. - gehren schräg abschneiden","base":"gehren","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"gehre","description":"1. Person Singular Konjunktiv I von gehren (veraltet für begehren)","base":"gehren","corpus_sources":["wiktionary","hunspell","wikipedia","gutenberg","kaikki_forms"],"dict_source_count":3,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"gehrens","description":null,"base":"gehre","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
@@ -106874,9 +106878,23 @@
 {"word":"hotspot","description":"Subst. (m.) — 1. Ort mit besonders hoher Konzentration von etwas. 2. Öffentlicher WLAN-Zugangspunkt","base":null,"corpus_sources":["wiktionary","hunspell","wikipedia","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"hotspots","description":"Pl. von Hotspot","base":"hotspot","corpus_sources":["wiktionary","hunspell","kaikki_forms","wortschatz"],"dict_source_count":3,"classification_pass":"double-pass-agree","source":"llm","verified_by":"deepseek-chat"}
 {"word":"hotte","description":"Subst. (Südwestdeutsch) — Tragekorb","base":null,"corpus_sources":["wiktionary","wikipedia","gutenberg","wortschatz"],"dict_source_count":1,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
+{"word":"hotten","description":"Verb — zu Jazzmusik mit stark rhythmisch akzentuierten Bewegungen tanzen","base":null,"source":"community","verified_by":"moderator"}
+{"word":"hottend","description":"Part. I von hotten","base":"hotten","source":"community","verified_by":"moderator"}
+{"word":"hottende","description":"dekl. Part. I von hotten","base":"hotten","source":"community","verified_by":"moderator"}
+{"word":"hottendem","description":"dekl. Part. I von hotten","base":"hotten","source":"community","verified_by":"moderator"}
+{"word":"hottenden","description":"dekl. Part. I von hotten","base":"hotten","source":"community","verified_by":"moderator"}
+{"word":"hottender","description":"dekl. Part. I von hotten","base":"hotten","source":"community","verified_by":"moderator"}
+{"word":"hottendes","description":"dekl. Part. I von hotten","base":"hotten","source":"community","verified_by":"moderator"}
+{"word":"hottens","description":"Genitiv des substantivierten Infinitivs von hotten","base":"hotten","source":"community","verified_by":"moderator"}
 {"word":"hotter","description":"Verb (regional) — schütteln, rütteln","base":"hottern","corpus_sources":["wiktionary","wikipedia","gutenberg","kaikki_forms","wortschatz"],"dict_source_count":2,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"hottern","description":null,"base":"hotter","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
 {"word":"hotters","description":null,"base":"hotter","corpus_sources":[],"dict_source_count":0,"classification_pass":null,"source":"morphology","verified_by":"kaikki+deepseek-chat"}
+{"word":"hottest","description":"2. Pers. Sg. Präs. von hotten","base":"hotten","source":"community","verified_by":"moderator"}
+{"word":"hottet","description":"3. Pers. Sg. / 2. Pers. Pl. Präs. von hotten","base":"hotten","source":"community","verified_by":"moderator"}
+{"word":"hottete","description":"Prät. von hotten","base":"hotten","source":"community","verified_by":"moderator"}
+{"word":"hotteten","description":"Prät. Pl. von hotten","base":"hotten","source":"community","verified_by":"moderator"}
+{"word":"hottetest","description":"2. Pers. Sg. Prät. von hotten","base":"hotten","source":"community","verified_by":"moderator"}
+{"word":"hottetet","description":"2. Pers. Pl. Prät. von hotten","base":"hotten","source":"community","verified_by":"moderator"}
 {"word":"hotz","description":"Subst. (ugs., südd., österr.) — Klumpen, Brocken; auch für Person","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"hotze","description":"Subst. (ugs., regional) — Hure, Prostituierte","base":null,"corpus_sources":["wikipedia","wortschatz"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
 {"word":"hotzen","description":"Verb (regional) — schütteln, rütteln; auch: sich beeilen","base":null,"corpus_sources":["wikipedia"],"dict_source_count":0,"classification_pass":"tiebreaker","source":"llm","verified_by":"deepseek-chat"}
